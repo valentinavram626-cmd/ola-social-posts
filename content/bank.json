@@ -885,7 +885,9 @@
    "how_to_claim": "penalties are raised automatically at each trigger date. Escaping one is not automatic: Time to Pay must be arranged in advance, and reasonable excuse must be claimed by appeal on form SA370 or through the online appeal service."
   },
   "notes": "Late FILING is a completely separate regime (£100, then £10 a day, then 5% or £300 at 6 and 12 months) and the two must not be mixed. Reasonable excuse, per gov.uk: a close bereavement shortly before the deadline, unexpected hospital stay, serious illness, software failure, HMRC service problems, fire, flood or theft, unpredictable postal delays, disability or mental illness, or relying on someone else who did not file. Not accepted: a failed payment through lack of funds, finding the online service difficult, no reminder from HMRC, or a mistake on the return. Making Tax Digital runs a DIFFERENT late payment regime, but it does not touch the 31 January 2027 payment — for those who joined MTD from April 2026 the new penalties start with the 2026-27 return due 31 January 2028, and gov.uk says that from April 2027 they will apply to everyone filing a personal return. 31 January 2027 is a Sunday and HMRC does not extend it.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "hmrc-budget-payment-plan",
@@ -1797,7 +1799,9 @@
    "how_to_claim": "Not a claim. Deductions are made automatically through payroll from the next available payday once the employer receives an SL1 or PGL1 start notice from HMRC, or where a new employee's P45 shows deductions should continue, or where a new employee tells the employer they are repaying a student loan. If the employee does not know which plan they are on, HMRC says to use Plan 5 until an SL1 notice is received. On an employee leaving, enter 'Y' in P45 box 5 even if the employee had not earned enough to make repayments."
   },
   "notes": "Plan 4 is the Scottish student loan plan — borrowers who applied through the Student Awards Agency Scotland. Plan 5 is the England-only plan for courses starting on or after 1 August 2023. Plan 1 is where Northern Ireland borrowers sit. Plan 2 covers Wales (from 1 September 2012) and the England 2012–2023 cohort. The thresholds and rates themselves are UK-wide payroll figures and apply identically to employers in Birmingham and the West Midlands and to Romanian-speaking employees anywhere in the UK, so the brand tags are correct even though the plan a borrower sits on depends on their funding nation. HMRC's rates page gives a single 9% rate for Plans 1, 2, 4 and 5 rather than a separate rate per plan, and 6% for the Postgraduate Loan. An employee can be repaying a student loan and a postgraduate loan at the same time, in which case both deductions run. Where income tax is relevant, Scotland sets its own income tax rates and bands. The 'which repayment plan you're on' page shows a visible last-updated of 18 October 2024 with page metadata of 10 November 2026; it loads and is live.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "personal-allowance-income-tax-bands",
@@ -4721,7 +4725,9 @@
    "how_to_claim": "Employer NI is calculated and paid automatically through payroll under RTI. The zero-rate reliefs are not claimed separately - they are applied by using the correct National Insurance category letter for the employee, so the category letter is the control point. Employment Allowance is claimed separately through the Employer Payment Summary."
   },
   "notes": "The secondary threshold of £5,000 a year is far lower than people remember - it was cut from £9,100 in April 2025 and has not moved, so employer NI now bites from roughly £96 a week. Paired with the 15% rate, the cost of a low-paid or part-time hire rose sharply and has stayed there. The reliefs are delivered entirely through the category letter, so a payroll running an under-21 or an under-25 apprentice on category A silently overpays 15% from £96 a week instead of from £967 - a very common and very recoverable error worth auditing. Do not confuse the secondary threshold (employer, £96 a week) with the primary threshold (employee) or the lower earnings limit (£129 a week, which gates statutory payments and benefit entitlement but triggers no contributions). Also note there is no upper cap on employer contributions, unlike the employee side. Employment Allowance, which offsets employer NI for eligible employers, is already in the content bank and is deliberately not covered here.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "companies-house-identity-verification-directors-pscs",
@@ -5413,7 +5419,9 @@
    "how_to_claim": "The company works out its associated companies for the accounting period, divides both the £50,000 and £250,000 limits by the number of associated companies plus one, reduces the limits proportionately again if the accounting period is shorter than 12 months, and then calculates marginal relief on profits falling between the adjusted limits. The result is reflected in the Company Tax Return; HMRC publishes a Marginal Relief calculator on its marginal relief guidance page. Where an accounting period straddles two financial years with different limits or fractions, or where the number of associated companies changes during the period, HMRC's worked examples are at CTM03955, CTM03956 and CTM03957."
   },
   "notes": "UK-wide: corporation tax is not devolved, so the rates, limits and associated company rules are the same in England, Wales, Scotland and Northern Ireland. This is the single biggest trap for a client who owns more than one company: a person with four companies does not get £50,000 of small profits band four times - each company's lower limit becomes £12,500 and its upper limit £62,500, so a company making £70,000 pays the full 25% main rate even though £70,000 would attract marginal relief if it stood alone. Commonly confused: the associated companies test from 1 April 2023 is a control test under section 18E CTA 2010, not the 51% group companies test that applied for the quarterly instalment payments and for the 2015-2023 single-rate period - the two are different and the 51% test still matters elsewhere; associated companies are counted even if associated for only part of the period, so incorporating or acquiring a second company mid-year still divides the limits for that period; non-trading and genuinely dormant companies are disregarded in the count, so a dormant holding or shelf company is not automatically a problem; and a non-UK resident company can be an associated company that divides your limits even though it cannot itself claim marginal relief. The lower and upper limits are also reduced for short accounting periods, which stacks with the associated companies division.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "vat-bad-debt-relief-6-month-rule",
@@ -9391,7 +9399,9 @@
    "how_to_claim": "Nothing to claim. The platform collects and reports without you doing anything, and must give you a copy of what it reported to HMRC. What is not automatic is any tax liability or the obligation to register for Self Assessment, which stays with you: if the income is taxable, convert the calendar-year figures to the 6 April to 5 April tax year and report it. HMRC provides a checker for whether you need to tell them about income from online platforms."
   },
   "notes": "The single most useful line, in HMRC's own words: a platform reporting your details to HMRC does not automatically mean you owe tax. A lot of people received a platform report and panicked. The year mismatch is the practical trap: platforms report on the calendar year while HMRC taxes the 6 April to 5 April year, so the figure on the platform statement will never tie to a tax return. The platform's figure is also NET of its fees, commission and taxes deducted, so it is neither your turnover nor your profit - HMRC says these reports do not replace your normal business records or tax calculations. This is a different subject from the trading allowance: that is about whether tax is due, this is about whether you get REPORTED, and the two thresholds are completely different numbers. HMRC will pass the information to the tax authority of your country of residence if you live abroad.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "valid-vat-invoice-requirements-and-250-simplified-invoice",
@@ -10479,7 +10489,9 @@
    "how_to_claim": "Method 1: adjust the VAT account and include the net value in the current return. Method 2: HMRC's online VAT error notification form, s4.5, or in writing to the VAT Error Correction Team, BT VAT, HMRC, BX9 1WR quoting the VAT registration number, s4.6. A method 2 notification must state how each error arose, the period, whether input or output tax, the amounts, how they were calculated, whether an amount not due was paid, and the total to be adjusted."
   },
   "notes": "UK-wide; VAT is not devolved, so there is no Scotland, Wales or Northern Ireland variation. The common confusion is treating the £10,000 as a do-not-bother threshold — it is not, the error still has to be corrected, only the notification route changes. It is also a NET figure: a £30,000 under-declaration and a £25,000 over-declaration net to £5,000. This is not the same as the late submission penalty points regime, and correcting an error under method 1 does not by itself protect against an inaccuracy penalty. Notice 700/45 no longer routes you to a form VAT652; the online notification form is the stated channel.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "vat-pre-registration-input-tax-regulation-111",
@@ -12031,7 +12043,9 @@
    "how_to_claim": "You must register for Self Assessment yourself (deadline 5 October after the end of the tax year), then file online at GOV.UK by 31 January 2027 and pay by the same date. HMRC does not file for you, and not receiving a notice to file does not remove the obligation."
   },
   "notes": "The figure people most often get wrong is the £1,000: it is GROSS self-employed income before any expenses, not profit. The old 'earn over £100,000 (then £150,000) and you must file' rule is gone for people taxed only through PAYE from 2024 to 2025 onwards - that is the change to flag this season, and high earners should check the other criteria instead. Income Tax rates and bands differ in Scotland, but the Self Assessment FILING criteria and the 31 January deadline are identical across England, Wales, Scotland and Northern Ireland, so this subject is safe to state UK-wide; only the amount of tax calculated differs for Scottish taxpayers. This is not the Making Tax Digital for Income Tax rules, which are a separate set of thresholds (over £50,000 for 2024 to 2025, over £30,000 for 2025 to 2026, over £20,000 for 2026 to 2027) for how sole traders and landlords already in Self Assessment must keep records and report quarterly.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "crypto-reporting-to-hmrc-carf",
@@ -16563,7 +16577,9 @@
    "how_to_claim": "No application form. You report the property change through your business rates valuation account; the Valuation Office decides whether the change could qualify and issues a certificate of qualifying improvement works to you and to your council, showing the rateable value effect and when the relief ends. The billing council then confirms the occupation condition and applies the relief to a reduced bill automatically. If you believe you are eligible but the relief is not showing, contact your local council"
   },
   "notes": "ENGLAND ONLY on these sources. Statutory basis: Non-Domestic Rating Act 2023 section 1, inserting a new Schedule 4ZA to the Local Government Finance Act 1988, with detail in the Non-Domestic Rating (Improvement Relief) (England) Regulations 2023. WALES has its own improvement rates relief on the same shape: works completed on or after 1 April 2024, 12 months' relief from completion, the same qualifying works and same-ratepayer occupation conditions, available up to and including 31 March 2029, ending early if the ratepayer vacates. Scotland and Northern Ireland: no equivalent improvement relief was found at primary source, so do not assert one exists. NOT the same as Small Business Rate Relief or retail, hospitality and leisure relief, and NOT a capital allowance - it only freezes the rates bill, it does not give a tax deduction for the spend.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "employment-related-securities-annual-return-6-july",
@@ -17671,7 +17687,9 @@
    "how_to_claim": "The employer should pay it with wages for the workless days. Not paying guarantee pay counts as an unlawful deduction from wages and the employee can make a claim to an employment tribunal. After 4 consecutive weeks, or 6 weeks in a 13-week period, the employee can instead apply for redundancy and claim redundancy pay."
   },
   "notes": "This is the Christmas-shutdown question: a factory, site or workshop closes for two or three weeks and staff are sent home unpaid. Two errors to avoid. First, unpaid lay-off is only lawful if the contract allows unpaid or reduced-pay lay-offs - gov.uk says 'You should get your full pay unless your contract allows unpaid or reduced pay lay-offs', so the default is full pay, and guarantee pay is only the floor where the contract does permit it. Second, the cap is per 3-month period, not per lay-off: £41 x 5 days = £205 is the whole entitlement for a three-month window, so a long Christmas shutdown does not produce more. Copy must not call £41 'the lay-off rate' - it is a maximum, and someone who normally earns less than £41 a day gets their normal daily rate. NATION: gov.uk guidance covers Great Britain and the entitlement sits in the Employment Rights Act 1996. Northern Ireland has its own statute (the Employment Rights (Northern Ireland) Order 1996) and its own limits; I did NOT verify the NI figure, so the copy must not state £41 for Northern Ireland - tag the fact to Great Britain or say NI readers should check nidirect. Not Self Assessment and not a tax calendar item, so no overlap with the January-season bank; the bank holds statutory redundancy pay caps and insolvency payments but nothing on lay-off, short-time working or guarantee pay.",
-  "used": []
+  "used": [
+   "2026-11-29"
+  ]
  },
  {
   "id": "vat-refund-non-uk-business-31-december-2026",
