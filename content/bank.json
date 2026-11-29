@@ -611,7 +611,9 @@
    "how_to_claim": "Sign up through HMRC's service and use compatible software for quarterly updates and a final declaration."
   },
   "notes": "Qualifying income is GROSS, not profit, and the two sources are added together. The look-back is two years, so the 6 April 2027 start is set by the 2025/26 return being filed now. Being exempt does NOT remove the duty to file an ordinary Self Assessment return. Budget 2026 added a penalty easement for the April 2027 cohort and new exemptions, but did not move the thresholds.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "cis-monthly-returns",
@@ -1363,7 +1365,9 @@
    "how_to_claim": "The charge applies automatically where the conditions are met — it is not claimed. To disapply it, the customer must notify the supplier in writing that it is an end user or intermediary supplier: by post, by email, or within a contract the customer agrees to. The notice should be kept with normal business records and should make clear which supplies it covers. An intermediary supplier may describe itself as an end user in that notice. If the notification is invalid, the customer must account for the VAT that should have been charged under the reverse charge."
   },
   "notes": "The start date and the end user / intermediary supplier exceptions are not on the main 'Check when you must use' page — that page's main text gives no effective date and has no end user section, so both are cited to the HMRC VAT domestic reverse charge technical guide. The main page's update history records only that the start was moved from 1 October 2020 to 1 March 2021. The charge is UK-wide including Northern Ireland; no NI-specific difference was found at primary source. Note the interaction with the Cash Accounting Scheme: certain goods and services subject to a domestic reverse charge are outside cash accounting (VAT Notice 731 section 2.8).",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "paye-rti-fps-deadline",
@@ -1951,7 +1955,9 @@
    "how_to_claim": "No claim needed — the £500 allowance is applied automatically in your tax calculation. You must, however, report dividends above your unused Personal Allowance plus the £500 allowance to HMRC. If you already file Self Assessment you include them on your return; otherwise you need to tell HMRC so they can collect the tax, which for smaller amounts can be done through your PAYE tax code."
   },
   "notes": "The dividend ordinary and upper rates rose by 2 percentage points from 6 April 2026 (from 8.75% to 10.75% and from 33.75% to 35.75%); the additional rate stayed at 39.35%. Do not quote the 2025/26 figures of 8.75%/33.75%. The allowance itself is unchanged at £500 and is confirmed at £500 for 2027-28. Dividend taxation is UK-wide and is not affected by the Scottish income tax bands.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "capital-gains-tax-annual-exempt-amount",
@@ -2905,7 +2911,9 @@
    "how_to_claim": "Must be claimed. GOV.UK: \"Claim on your tax return.\" For a company, that is the Company Tax Return (CT600) for the accounting period in which the expenditure was incurred; for a sole trader or partnership, the Self Assessment return. The page links to separate guidance on how to claim capital allowances."
   },
   "notes": "The car exclusion is the single most common client misunderstanding: a van or a lorry is plant and machinery and qualifies, a car does not and goes into a writing down allowance pool instead. Zero-emission and electric cars sit under a separate first-year allowance regime (HMRC CA23153), not AIA — do not blur the two in copy. The common-control rule means a client with several companies has £1 million in total, not £1 million each. GOV.UK also publishes gov.uk/government/publications/legislating-the-annual-investment-allowance-at-1m/legislating-the-annual-investment-allowance-aia-at-1m, which was surfaced in search but not read for this entry.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "dormant-company-accounts",
@@ -2971,7 +2979,9 @@
    "how_to_claim": "Dormancy for Corporation Tax must be notified: tell HMRC using the online service at gov.uk/tell-hmrc-your-company-is-dormant-for-corporation-tax, or by phone or post via HMRC's Corporation Tax enquiries contact page. You need the company name, its 10-digit Unique Taxpayer Reference and the date it stopped trading if it traded; tax agents need an agent code. After telling HMRC, no further Company Tax Return is needed unless HMRC asks for one or the company begins trading again. Dormant accounts are filed with Companies House in the normal way, by the normal deadline."
   },
   "notes": "Two separate tests, two separate bodies, and clients routinely assume one notification covers both — it does not. Telling HMRC the company is dormant does nothing about the Companies House accounts and confirmation statement, which are still due on the normal timetable and attract the normal late filing penalties. The dormancy-breaking trap is that bank charges and bank interest are significant transactions, while the three disregarded items are narrow. The gov.uk/tell-hmrc-your-company-is-dormant-for-corporation-tax page does not itself define dormancy or mention notices to deliver — those come from gov.uk/dormant-company/dormant-for-corporation-tax, which should be the citation for the definition.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "council-tax-single-person-discount",
@@ -3573,7 +3583,9 @@
    "how_to_claim": "Class 4 is not claimed — it is calculated and paid through Self Assessment with your Income Tax. Voluntary Class 2 is a choice: it is paid through the Self Assessment return, or arranged directly with HMRC where Self Assessment does not apply."
   },
   "notes": "The key point for content: Class 2 at the flat compulsory rate no longer bites. Anyone with profits at or above the £7,105 Small Profits Threshold is treated as having paid Class 2 without paying it, and anyone below can pay voluntarily at £3.65 a week to keep a qualifying year. The gov.uk self-employed page itself does not use the terms 'Small Profits Threshold', 'Lower Profits Limit' or 'Upper Profits Limit' — those names and the £7,105 / £12,570 / £50,270 figures are confirmed in HMRC's National Insurance rates and allowances tables. That page also does not address under-16s or people over State Pension age, so no exemption for those groups is claimed here. Two points verified 27 November 2026. First, 'nothing to pay' is not the same as 'year protected': below the £7,105 Small Profits Threshold there is NO credit and the record shows a gap unless contributions are paid voluntarily. Second, the Class 4 age test bites at the start of the tax year, and HMRC's manual is explicit that reaching State Pension age mid-year leaves the whole year liable — nothing pro-rates. Also worth saying plainly: Class 4 buys no benefit entitlement at all, it is a pure tax, and only Class 2 and Class 3 build the contribution record. Do not call Class 2 abolished; the liability went in April 2024 but the contribution and the voluntary route survive. The £12,570 Lower Profits Limit is a Class 4 figure and must never be described as a Class 2 threshold. For 2027-28 the Small Profits Threshold rises to £7,355 and the voluntary Class 2 rate to £3.80 a week.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "full-expensing-capital-allowances",
@@ -4623,7 +4635,9 @@
    "how_to_claim": "Entitlement accrues automatically and does not need claiming, but the worker must request and take the leave. Rolled-up holiday pay must be shown as a separate itemised line on the payslip and paid with wages."
   },
   "notes": "The 12.07% figure is the single most misapplied number in UK payroll. It is lawful ONLY for irregular-hours and part-year workers, and only for leave years beginning on or after 1 April 2024. Applying it to a regular part-time worker under-pays them and is a common tribunal claim. Rolled-up holiday pay is OPTIONAL, not mandatory - the employer may instead use a 52-week reference period - and before switching to it the employer should check the contract for a variation requirement and tell the workers. The 4 weeks at 'normal' pay versus 1.6 weeks at 'basic' pay split matters where a worker gets commission, regular overtime or allowances, because those feed the normal-rate 4 weeks but not necessarily the basic-rate 1.6. Where hours are fixed but unevenly spread, apply the 28-day cap as 28 days of the AVERAGE working day. Nation difference: a West Midlands employer running payroll for Northern Ireland staff cannot use the 12.07% accrual or rolled-up pay rules there.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "statutory-redundancy-pay-cap-2026-27",
