@@ -2587,7 +2587,9 @@
    "how_to_claim": "Must be applied for - open a childcare account through the Tax-Free Childcare application on GOV.UK, then pay money in and the top-up is added. Check first that the childcare provider is signed up to the scheme."
   },
   "notes": "Northern Ireland: Tax-Free Childcare is available - nidirect.gov.uk describes it for NI parents and directs them to apply on GOV.UK, and NI's separate Childcare Subsidy Scheme requires a Tax-Free Childcare claim. Scotland: available, and the GOV.UK eligibility page lists Scottish Child Disability Payment and Adult Disability Payment as qualifying for the disabled-child route. Important interaction for client-facing copy: Tax-Free Childcare cannot be held at the same time as Universal Credit or childcare vouchers, and the £100,000 adjusted net income test applies to each partner individually. The funded childcare hours schemes referred to alongside it are England-only and were not verified here.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "corporation-tax-rates-marginal-relief",
@@ -2869,7 +2871,9 @@
    "how_to_claim": "Not a relief to claim — a penalty imposed on the company. Companies House states that \"the law imposes an automatic late filing penalty\" where accounts are delivered late, so the penalty arises automatically with no discretion exercised at the point of charge. Directors, or an LLP's designated members, are personally responsible for delivering accounts on time. Penalties are paid via gov.uk/pay-penalty-companies-house."
   },
   "notes": "\"automatic\" is set false because the field asks whether the subject is automatic or must be claimed — a penalty is neither claimed nor granted; the accurate statement, quoted above, is that the law imposes it automatically on the company. ECCTA did not change these bands: the page was updated 16 January 2026 and still carries the 2008 amounts. The doubling rule bites hardest on clients who miss two years running — £1,500 becomes £3,000 for a private company more than 6 months late twice. Companies House also publishes its enforcement approach at gov.uk/government/publications/companies-house-approach-to-financial-penalties/companies-house-approach-to-financial-penalties, which was not read for this entry.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "annual-investment-allowance",
@@ -3633,7 +3637,9 @@
    "how_to_claim": "Must be claimed on the Company Tax Return. HMRC also provides an eligibility checker tool on the full expensing guidance page."
   },
   "notes": "Companies only — this is the single most-misstated point in third-party content, and HMRC's wording is unambiguous. The asset must be new and unused: second-hand kit goes to the Annual Investment Allowance or writing-down allowances instead. gov.uk's live guidance states the qualifying window as 'bought from 1 April 2023' with no end date, consistent with full expensing having been made permanent. Two further manual points worth knowing: second-hand components broken down and reformed into a new asset are treated as unused and not second-hand, and computer software is plant but for companies falls within the intangible fixed assets regime unless they elect out. HMRC's manual lists the general exclusions by reference to CAA 2001 s.46(2) and the page read here sets out only exclusions 2, 5 and 6, so no claim is made here about cessation-period expenditure, gifts or connected persons.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "hmrc-interest-rates",
@@ -3989,7 +3995,9 @@
    "how_to_claim": "Online through your HMRC account - open your latest return and select 'Reduce payments on account'. Or complete form SA303 on screen, print it and post it to HMRC. You need your UTR (or employer reference) and the name and address of the HMRC office shown at the top of your statement."
   },
   "notes": "The risk is asymmetric and that is the whole story. Reduce too far and HMRC charges interest on the shortfall - and the interest runs from the original payment on account due dates, not from the day you found out. Reduce too little and any overpayment simply comes back to you with repayment interest. So the cost of being cautious is small and the cost of being optimistic is real. Worse, SALF303 confirms HMRC can charge a penalty where the claim contains an incorrect statement made fraudulently or negligently, capped at the difference between what should have been paid and what was actually paid - so a guessed-low figure is not a free option. A claim must state what you believe the year's liability will be and the grounds for that belief; it is a reasoned estimate, not a wish. Nation differences: none - no Scottish or Welsh variant exists. Commonly confused with: Time to Pay (a payment plan for tax you accept you owe, not a reduction of the liability); the balancing payment, which is not a payment on account and cannot be reduced by SA303; and the 31 July instalment, which many people wrongly believe is optional.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "simple-assessment-pa302",
@@ -5551,7 +5559,9 @@
    "how_to_claim": "Nothing to claim. The installer applies the zero rate to its own invoice for the qualifying installation, so the customer simply pays no VAT on it. The customer makes no application to HMRC. Where a job mixes qualifying installation with unrelated work, the installer must apportion and standard-rate the unrelated element (section 2.5.2)."
   },
   "notes": "The qualifying list in section 2.7 and following is: controls for central heating and hot water systems (2.8), draught stripping (2.9), insulation (2.10), solar panels (2.11), wind turbines (2.12), water turbines (2.13), ground source heat pumps (2.14), permanently fixed air source heat pumps (2.15), micro combined heat and power units (2.16), wood-fuelled boilers (2.17), and from 1 February 2024 water source heat pumps (2.18), batteries storing electricity (2.19) and smart diverters (2.20). Most commonly confused with the separate grant-funded heating supplies relief in section 3 of the same notice, and with the general 5% reduced rate on domestic fuel and power in VAT Notice 701/19, which is a different thing entirely. Also note that installing energy-saving materials during the construction of a new dwelling is zero-rated anyway under section 2.6, through the new-build rules rather than through this relief. Nation point: the relief now runs the same across all four nations, but Northern Ireland reached the zero rate only on 1 May 2023 after a period at 5%, so pre-May-2023 Northern Ireland jobs follow the old treatment.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "vat-margin-scheme-second-hand-goods",
@@ -15851,7 +15861,9 @@
    "how_to_claim": "Not a claim - a charge. Tell HMRC if dividends exceed both the unused personal allowance and the dividend allowance; report through Self Assessment, or ask HMRC to change your tax code for smaller amounts"
   },
   "notes": "The 2 percentage point rise in the ordinary and upper rates took effect 6 April 2026; the additional rate was left alone, so the gap at the top narrowed. HMRC's public page calls them basic, higher and additional; the statutory and Budget wording is ordinary, upper and additional - the same rates. The dividend allowance is banked separately and is an allowance, not a rate. Dividend rates are UK-wide even though earned income rates are devolved in Scotland and Wales, which is a common error.",
-  "used": []
+  "used": [
+   "2026-11-30"
+  ]
  },
  {
   "id": "class-1a-nic-p11db-2026-27",
