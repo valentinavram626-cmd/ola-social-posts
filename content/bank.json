@@ -145,7 +145,7 @@
  },
  {
   "id": "high-income-child-benefit-charge",
-  "verified": "2026-11-21",
+  "verified": "2026-11-30",
   "recheck_after": "2027-03-15",
   "brands": [
    "ola"
@@ -180,8 +180,8 @@
   ],
   "scope": {
    "nation": "UK",
-   "who": "Whichever partner has the higher adjusted net income, where that is over £60,000 and someone in the household receives Child Benefit",
-   "excluded": "Anyone with adjusted net income of £60,000 or less. Where both partners are over £60,000, only the higher earner pays it. A household where nobody receives Child Benefit at all.",
+   "who": "Whichever partner has the higher adjusted net income, where that is over £60,000 and someone in the household receives Child Benefit. It can also catch someone who receives NO Child Benefit at all: the charge may apply if someone else gets Child Benefit for a child living with you and they contribute at least an equal amount towards the child's upkeep, and it does not matter if the child is not your own. 'Partner' means someone you are not permanently separated from, who you are married to, in a civil partnership with, or living with as if you were",
+   "excluded": "Anyone with adjusted net income of £60,000 or less. Where both partners are over £60,000, only the higher earner pays it. A household where nobody receives Child Benefit at all AND where no one else receives it for a child living with you to whose upkeep you contribute at least an equal amount - that second case IS caught, and is the trap.",
    "from_when": "£60,000 threshold applies from 2024/25 onwards, including this year",
    "automatic": false,
    "how_to_claim": "Claim Child Benefit to keep the National Insurance credits, then opt out of the payments to avoid the charge. The charge itself is paid through Self Assessment."
@@ -479,7 +479,7 @@
  },
  {
   "id": "self-assessment-31-january-2027",
-  "verified": "2026-11-13",
+  "verified": "2026-11-30",
   "recheck_after": "2027-02-01",
   "brands": [
    "en"
@@ -510,6 +510,12 @@
     "what": "No payments on account if more than this share of last year's tax was collected at source",
     "source": "https://www.gov.uk/understand-self-assessment-bill/payments-on-account",
     "read": "2026-11-13"
+   },
+   {
+    "value": "11:59pm, 30 December 2026",
+    "what": "Deadline to file online if you want the 2025/26 balancing payment collected through your 2027/28 tax code instead of paying it by 31 January 2027. Miss it and you must pay another way",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+    "read": "2026-11-30"
    }
   ],
   "scope": {
@@ -520,14 +526,14 @@
    "automatic": false,
    "how_to_claim": "File online and pay by 11:59pm on 31 January 2027."
   },
-  "notes": "THREE obligations fall on 31 January 2027, not one: the return, the balancing payment for 2025/26, and the first payment on account for 2026/27. Payments on account include Class 4 National Insurance but not Capital Gains Tax or student loan repayments. Budget 2026 changed nothing here; more frequent in-year payments start only from April 2029.",
+  "notes": "THREE obligations fall on 31 January 2027, not one: the return, the balancing payment for 2025/26, and the first payment on account for 2026/27. Payments on account include Class 4 National Insurance but not Capital Gains Tax or student loan repayments. Budget 2026 changed nothing here; more frequent in-year payments start only from April 2029. A FOURTH date most people miss: 30 December 2026 is the cut-off to file online and have the bill coded out through PAYE instead of paying it in one go on 31 January.",
   "used": [
    "2026-11-24"
   ]
  },
  {
   "id": "vat-registration-deregistration-thresholds",
-  "verified": "2026-11-19",
+  "verified": "2026-11-30",
   "recheck_after": "2027-04-06",
   "brands": [
    "en"
@@ -563,7 +569,7 @@
   "scope": {
    "nation": "UK",
    "who": "Any business whose taxable turnover exceeds £90,000 in any rolling 12-month period, or which expects to exceed it in the next 30 days alone",
-   "excluded": "Businesses selling only goods or services that are VAT exempt or outside the scope of VAT, whatever their turnover. Businesses at £90,000 or below, who may still register voluntarily. Businesses whose supplies are wholly or mainly zero-rated can apply for exemption from registration.",
+   "excluded": "Businesses selling only goods or services that are VAT exempt or outside the scope of VAT, whatever their turnover - BUT they must still register if they buy goods for more than £90,000 in any 12-month period from EU VAT-registered suppliers into Northern Ireland. Businesses at £90,000 or below, who may still register voluntarily - BUT a non-established taxable person must register REGARDLESS of turnover: if you and your business are based outside the UK and you supply any goods or services to the UK, or expect to in the next 30 days, registration is compulsory at any level, and the same condition blocks deregistration below £88,000. Businesses whose supplies are wholly or mainly zero-rated can apply for exemption from registration; separately, a business that goes over the threshold only temporarily can apply for a registration 'exception' - the exemption and the exception are different things and are easily confused.",
    "from_when": "Unchanged since 1 April 2024, and confirmed unchanged for April 2026 and April 2027 at Budget 2026",
    "automatic": false,
    "how_to_claim": "Register online with HMRC within 30 days of the end of the month the test was breached."
@@ -575,7 +581,7 @@
  },
  {
   "id": "making-tax-digital-income-tax",
-  "verified": "2026-11-13",
+  "verified": "2026-11-30",
   "recheck_after": "2027-04-06",
   "brands": [
    "en"
@@ -586,26 +592,26 @@
    {
     "value": "£50,000",
     "what": "Qualifying income in 2024/25 — in scope since 6 April 2026",
-    "source": "https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax",
-    "read": "2026-11-13"
+    "source": "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax",
+    "read": "2026-11-30"
    },
    {
     "value": "£30,000",
     "what": "Qualifying income in 2025/26 — in scope from 6 April 2027",
-    "source": "https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax",
-    "read": "2026-11-13"
+    "source": "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax",
+    "read": "2026-11-30"
    },
    {
     "value": "£20,000",
     "what": "Qualifying income in 2026/27 — in scope from 6 April 2028",
-    "source": "https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax",
-    "read": "2026-11-13"
+    "source": "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax",
+    "read": "2026-11-30"
    }
   ],
   "scope": {
    "nation": "UK",
    "who": "Sole traders and landlords in Self Assessment whose qualifying income — gross self-employment and property income added together, before expenses — exceeds the threshold for the year",
-   "excluded": "Anyone with qualifying income of £20,000 or less is automatically exempt with nothing to apply for. Partnerships are not in yet. Employees and company directors with no self-employment or property income are outside it entirely, and limited company profits stay under Corporation Tax. Various further exemptions exist, including for foster and kinship carers.",
+   "excluded": "Anyone whose qualifying income is at or below the threshold for the relevant year is simply OUT OF SCOPE - there is nothing to apply for. That is not the same as an 'exemption', which is a separate status you must obtain from HMRC (for example if you are digitally excluded) and which does NOT remove the duty to file an ordinary Self Assessment return. Note £20,000 is the 2026/27 test for a 6 April 2028 start; earlier cohorts have higher thresholds. Partnerships are not in yet and HMRC has published no timeline. Employees and company directors with no self-employment or property income are outside it entirely, and limited company profits stay under Corporation Tax. Various further exemptions exist, including for foster and kinship carers.",
    "from_when": "Live since 6 April 2026 for the first tranche",
    "automatic": false,
    "how_to_claim": "Sign up through HMRC's service and use compatible software for quarterly updates and a final declaration."
@@ -831,8 +837,8 @@
  },
  {
   "id": "self-assessment-late-payment-penalties",
-  "verified": "2026-11-27",
-  "recheck_after": "2026-12-18",
+  "verified": "2026-11-30",
+  "recheck_after": "2027-01-05",
   "brands": [
    "bham",
    "en",
@@ -881,7 +887,7 @@
   "scope": {
    "nation": "UK",
    "who": "Self Assessment taxpayers with tax still unpaid after the due date. The penalties apply to balancing payments, determinations, amendments and revenue assessments.",
-   "excluded": "payments on account are expressly outside the penalty regime — a late 31 July payment on account attracts interest but no 5% penalty, and this is the single most mis-stated point. A Time to Pay arrangement agreed before the trigger date prevents the penalty entirely, with partial protection if agreed later; if the arrangement then defaults the penalty is reinstated. Reasonable excuse can cancel a penalty on appeal. No automatic penalty arises in bankruptcy, under an Individual Voluntary Arrangement, on partnership returns, on informal standover or discharge, or on remitted amounts. Interest and late filing penalties are separate and are not themselves penalised.",
+   "excluded": "payments on account are expressly outside the penalty regime — a late 31 July payment on account attracts interest but no 5% penalty, and this is the single most mis-stated point. A Time to Pay arrangement agreed before the trigger date prevents the penalty entirely, with partial protection if agreed later; if the arrangement then defaults the penalty is reinstated. Reasonable excuse can cancel a penalty on appeal. No automatic penalty arises in bankruptcy, under an Individual Voluntary Arrangement, on partnership returns, on informal standover or discharge, or on informal standover or discharge. REMITTED AMOUNTS ARE NOT AN EXCLUSION - SAM61250 says a penalty CAN still be charged where a remission is posted, with remitted amounts excluded from the calculation, except amounts remitted under 'type 16' which are included. Two further exceptions: no penalty issues while the address on the record is RLS (it issues once that clears), and once a late payment penalty has been cancelled no further penalty of that type is raised automatically for that year. Interest and late filing penalties are separate and are not themselves penalised.",
    "from_when": "2010-11 returns onwards; the 2025-26 tax is due 31 January 2027",
    "automatic": true,
    "how_to_claim": "penalties are raised automatically at each trigger date. Escaping one is not automatic: Time to Pay must be arranged in advance, and reasonable excuse must be claimed by appeal on form SA370 or through the online appeal service."
@@ -937,8 +943,8 @@
  },
  {
   "id": "self-assessment-time-to-pay",
-  "verified": "2026-11-14",
-  "recheck_after": "2027-02-01",
+  "verified": "2026-11-30",
+  "recheck_after": "2026-12-15",
   "brands": [
    "bham",
    "en",
@@ -974,7 +980,7 @@
    "automatic": false,
    "how_to_claim": "File the return first, then check eligibility and set the plan up through the 'Set up a Self Assessment payment plan' online service via gov.uk. If you cannot set one up online — because you owe more than £30,000, need longer than 12 months, or are otherwise ineligible — contact HMRC to agree a plan."
   },
-  "notes": "SOURCING CAVEAT the content team must know: the current gov.uk guidance pages (/difficulties-paying-hmrc and /difficulties-paying-hmrc/pay-in-instalments) no longer state the eligibility figures — they defer to the online eligibility checker. The £30,000 ceiling, the filed-return requirement and the 'contact HMRC if you owe more or need longer' rule are taken from HMRC's own gov.uk news release of 9 December 2025; the 12-month maximum is from HMRC's gov.uk release of 10 December 2024. Both are HMRC publications on gov.uk but neither is live guidance, so this entry should be rechecked against the service itself before publication. The HMRC service pages at tax.service.gov.uk (which carry the full refusal reasons) could not be read without a session — they returned server errors. I also could NOT verify at primary source the commonly cited condition that you must be within 60 days of the payment deadline, so that must not appear in copy. One URL was blocked by a permission timeout and not read: https://www.gov.uk/pay-self-assessment-tax-bill/pay-in-instalments",
+  "notes": "SOURCING CAVEAT the content team must know: the current gov.uk guidance pages (/difficulties-paying-hmrc and /difficulties-paying-hmrc/pay-in-instalments) no longer state the eligibility figures — they defer to the online eligibility checker. The £30,000 ceiling, the filed-return requirement and the 'contact HMRC if you owe more or need longer' rule are taken from HMRC's own gov.uk news release of 9 December 2025; the 12-month maximum is from HMRC's gov.uk release of 10 December 2024. Both are HMRC publications on gov.uk but neither is live guidance, so this entry should be rechecked against the service itself before publication. The HMRC service pages at tax.service.gov.uk (which carry the full refusal reasons) could not be read without a session — they returned server errors. I also could NOT verify at primary source the commonly cited condition that you must be within 60 days of the payment deadline, so that must not appear in copy.  RESOLVED 30 November 2026: the previously unread /pay-self-assessment-tax-bill/pay-in-instalments URL returns HTTP 301 to /pay-self-assessment-tax-bill - the sub-page no longer exists and nothing is missing. WATCH: HMRC published a Time to Pay 'spread the cost' release in December in each of the last two years; no 2027-season release exists yet, and it will be the first current-season primary source for the £30,000 ceiling and the 12-month maximum.",
   "used": [
    "2026-11-25"
   ]
@@ -3631,8 +3637,8 @@
  },
  {
   "id": "hmrc-interest-rates",
-  "verified": "2026-11-27",
-  "recheck_after": "2026-12-18",
+  "verified": "2026-11-30",
+  "recheck_after": "2027-01-05",
   "brands": [
    "bham",
    "en",
@@ -3644,8 +3650,8 @@
    {
     "value": "4.00%",
     "what": "Bank of England base rate, raised from 3.75% by the MPC on 5 November 2026",
-    "source": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-    "read": "2026-11-27"
+    "source": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+    "read": "2026-11-30"
    },
    {
     "value": "8.00%",
@@ -3710,7 +3716,7 @@
    "automatic": true,
    "how_to_claim": "nothing to claim; interest is charged or paid automatically by operation of law"
   },
-  "notes": "This is an INCREASE, not a cut. Base rate went up from 3.75% to 4.00% on 5 November 2026, so HMRC's charges rose. Anyone working from a pre-November note has both the wrong number and the wrong direction. Two effective dates come out of the one decision and swapping them is the easiest error here. The spread is wide: 8.00% charged against 3.00% paid. This entry moves on every Bank Rate change, so it must be re-checked after each MPC announcement.",
+  "notes": "This is an INCREASE, not a cut. Base rate went up from 3.75% to 4.00% on 5 November 2026, so HMRC's charges rose. Anyone working from a pre-November note has both the wrong number and the wrong direction. Two effective dates come out of the one decision and swapping them is the easiest error here. The spread is wide: 8.00% charged against 3.00% paid. This entry moves on every Bank Rate change, so it must be re-checked after each MPC announcement. RECHECK TIMING: the 17 December 2026 MPC decision is a JANUARY problem, not a December one. On the November precedent HMRC published new rates the day after the decision, effective ~11 days later for quarterly instalments and ~19 days later for everything else - so a 17 December move lands around 28 December 2026 and 5 January 2027, inside the 31 January peak. Base rate 4.00% confirmed at bankofengland.co.uk on 30 November 2026 ('Current Bank Rate 4%', next due 17 December 2026); the MPC meeting ended 4 November and the decision was announced 5 November.",
   "used": []
  },
  {
@@ -14247,7 +14253,7 @@
  },
  {
   "id": "winter-fuel-payment-on-self-assessment-income-over-35000",
-  "verified": "2026-11-24",
+  "verified": "2026-11-30",
   "recheck_after": "2027-02-01",
   "brands": [
    "bham",
@@ -14255,7 +14261,7 @@
    "ola"
   ],
   "title": "Putting The Winter Fuel Payment On A Self Assessment Return When Income Is Over £35,000",
-  "official_page": "https://www.gov.uk/government/publications/agent-update-issue-149/issue-149-of-agent-update",
+  "official_page": "https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000",
   "figures": [
    {
     "value": "£35,000",
@@ -14268,18 +14274,30 @@
     "what": "the return on which a payment received in winter 2025 belongs - the year of receipt, not the year of claim",
     "source": "https://www.gov.uk/government/publications/agent-update-issue-149/issue-149-of-agent-update",
     "read": "2026-11-24"
+   },
+   {
+    "value": "partner's income does not count",
+    "what": "Only the individual's own total income is tested against £35,000 - the opposite of the High Income Child Benefit Charge household test",
+    "source": "https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "cannot be repaid on the return",
+    "what": "MTD for Income Tax filers cannot pay the Winter Fuel Payment back through their software. HMRC writes afterwards with how much and how to pay, and the taxpayer should wait to be contacted",
+    "source": "https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000",
+    "read": "2026-11-30"
    }
   ],
   "scope": {
    "nation": "UK",
-   "who": "Self Assessment filers who received a Winter Fuel Payment or, in Scotland, a Pension Age Winter Heating Payment, and whose total income for that tax year was over £35,000. The payment goes on the return for the tax year in which it was received.",
-   "excluded": "Anyone whose total income for the year was £35,000 or less - they keep the payment in full and nothing goes on a return. Anyone who did not receive the payment at all. Anyone outside Self Assessment, whose recovery is handled through PAYE rather than a return.",
+   "who": "Self Assessment filers who received a Winter Fuel Payment or, in Scotland, a Pension Age Winter Heating Payment, and whose total income for that tax year was over £35,000. The payment goes on the return for the tax year in which it was received.. Only the individual's OWN total income counts - a partner's income is irrelevant here, unlike the High Income Child Benefit Charge",
+   "excluded": "Anyone whose total income for the year was £35,000 or less - they keep the payment in full and nothing goes on a return. Anyone who did not receive the payment at all. Anyone outside Self Assessment, whose recovery is handled through PAYE rather than a return. MTD for Income Tax filers cannot repay it on the return and must wait for HMRC to write. Where the recipient has died, the payment is usually repaid when settling the estate.",
    "from_when": "Applies to the 2025-26 return, due 31 January 2027, for payments received in winter 2025",
    "automatic": false,
    "how_to_claim": "Not a claim - a reporting duty. In HMRC's online service the payment may be pre-populated as a charge; HMRC says you must check whether it is showing and include it if it is not.",
    "nation_note": "Scotland pays the Pension Age Winter Heating Payment instead of the Winter Fuel Payment; HMRC treats both the same way for this purpose."
   },
-  "notes": "Source is HMRC Agent Update issue 149, published 19 November 2026. This is the REPORTING side, not the payment itself: the payment is made automatically by DWP or Social Security Scotland, and this entry is about getting it onto the tax return where income exceeded £35,000. The trap HMRC flags is that the pre-population is not reliable - if the charge is missing from the online return the filer must add it, and an omission is an inaccurate return. The £35,000 is tested on TOTAL income for the year, from all sources, not on pension income alone. Recheck after 31 January 2027 and again for the 2026-27 return, when the £35,000 threshold could be uprated.",
+  "notes": "Source is HMRC Agent Update issue 149, published 19 November 2026. This is the REPORTING side, not the payment itself: the payment is made automatically by DWP or Social Security Scotland, and this entry is about getting it onto the tax return where income exceeded £35,000. The trap HMRC flags is that the pre-population is not reliable - if the charge is missing from the online return the filer must add it, and an omission is an inaccurate return. The £35,000 is tested on TOTAL income for the year, from all sources, not on pension income alone. Recheck after 31 January 2027 and again for the 2026-27 return, when the £35,000 threshold could be uprated. Do NOT let this cross-contaminate High Income Child Benefit Charge copy: there the HIGHER earner in a couple pays; here a partner's income is irrelevant. HMRC may collect two years at once through the tax code - a tax code changing in January 2027 to start collecting the 2026 payment means roughly £30 to £33 more tax a month where the payment is £200 in both years. Opting out is available.",
   "used": []
  },
  {
@@ -16305,7 +16323,7 @@
  },
  {
   "id": "watersure-water-social-tariffs",
-  "verified": "2026-11-25",
+  "verified": "2026-11-30",
   "recheck_after": "2027-01-05",
   "brands": [
    "bham",
@@ -16315,6 +16333,30 @@
   "title": "WaterSure: capped water bills for high-use households on benefits",
   "official_page": "https://www.legislation.gov.uk/uksi/2015/365/contents",
   "figures": [
+   {
+    "value": "£428",
+    "what": "Current figure - the amount a year off water bills that WaterSure customers get, per gov.uk's 27 November 2026 release. This is the number to lead with",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "around 300,000 households",
+    "what": "Households WaterSure already supports, per the 27 November 2026 release",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "up to 250,000 more households",
+    "what": "Additional households to be identified and contacted using DWP data sharing under the WaterSure expansion",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "fewer than half",
+    "what": "Share of eligible households currently claiming WaterSure - the reason the scheme is being expanded",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-30"
+   },
    {
     "value": "the company's average household bill",
     "what": "The WaterSure cap in law - charges must be based on the water or sewerage undertaker's average charges for household consumers, and adjusted at the end of the entitlement period so the total does not exceed what the consumer would have paid without applying; regulation 3(1), SI 2015/365",
@@ -16335,13 +16377,13 @@
    },
    {
     "value": "£325",
-    "what": "Average annual bill reduction received by WaterSure customers in 2024/25",
+    "what": "SUPERSEDED - average annual bill reduction received by WaterSure customers in 2024/25. Do not lead with this: gov.uk's 27 November 2026 release now states £428 a year",
     "source": "https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform",
     "read": "2026-11-25"
    },
    {
     "value": "260,000 households",
-    "what": "Households that received a WaterSure discount in 2024/25 - about 230,000 in England and 30,000 in Wales",
+    "what": "SUPERSEDED - households that received a WaterSure discount in 2024/25. gov.uk's 27 November 2026 release now states around 300,000 households already supported",
     "source": "https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform",
     "read": "2026-11-25"
    },
@@ -16367,12 +16409,12 @@
   "scope": {
    "nation": "England - statutory. The scheme is mandatory only in England: SI 2015/365 regulation 1(2) provides that the Regulations do not apply to any water or sewerage undertaker whose area is wholly or mainly in Wales. Welsh undertakers operate WaterSure voluntarily, so a household in Wales has no statutory right to it. Scotland and Northern Ireland are outside the instrument entirely.",
    "who": "Metered household customers, or those on an assessed charge because a meter cannot be fitted, where someone in the household receives a qualifying benefit or tax credit - Housing Benefit, Income Support, income-based Jobseeker's Allowance, Pension Credit, Child Tax Credit, Working Tax Credit, income-related Employment and Support Allowance or Universal Credit - AND the household is a high water user, either because child benefit is received for three or more children under 19 living there, or because someone has a medical condition obliging them to use a significant additional volume of water",
-   "excluded": "Anyone with nobody in the household on one of the listed benefits or tax credits. Anyone whose water charges are not volume-based, that is unmetered customers who are not on an assessed charge. Households that are neither high-use for the child benefit reason, with fewer than three children under 19, nor for a qualifying medical reason. Home dialysis patients where the health authority contributes to the cost of the water used in dialysis. Premises that are not the consumer's only or principal home, and premises whose principal use is not as a home. Households that water a garden by any apparatus other than by hand, or that automatically replenish a pond or a swimming pool with a capacity over 10,000 litres - a sprinkler system or an auto-topped pool disqualifies you. Anyone who does not apply, or does not renew every 12 months. Households served by an undertaker whose area is wholly or mainly in Wales have no statutory entitlement - regulation 1(2) - and depend on their company offering WaterSure voluntarily. Households in Scotland and Northern Ireland, which have entirely different water charging arrangements and no WaterSure",
+   "excluded": "Anyone with nobody in the household on one of the listed benefits or tax credits. Anyone whose water charges are not volume-based, that is unmetered customers who are not on an assessed charge. Households that are neither high-use for the child benefit reason, with fewer than three children under 19, nor for a qualifying medical reason. Home dialysis patients where the health authority contributes to the cost of the water used in dialysis. Premises that are not the consumer's only or principal home, and premises whose principal use is not as a home. Households that water a garden by any apparatus other than by hand, or that automatically replenish a pond or a swimming pool with a capacity over 10,000 litres - a sprinkler system or an auto-topped pool disqualifies you. Anyone who does not apply, or does not renew every 12 months. Households served by an undertaker whose area is wholly or mainly in Wales have no statutory entitlement - regulation 1(2) - and depend on their company offering WaterSure voluntarily. Households in Scotland and Northern Ireland, which have entirely different water charging arrangements and no WaterSure Scotland and Northern Ireland are outside WaterSure entirely.",
    "from_when": "Current consolidated rules in force 1 April 2015; reformed eligibility and a reformed cap are set to come into force in early 2027",
    "automatic": false,
    "how_to_claim": "Apply to your water company, or to the sewerage undertaker instead where the water undertaker's area is wholly or mainly in Wales, supplying evidence of the benefit and of the child benefit or medical condition. Must be re-applied for annually; the company must remind you in advance that renewal is needed"
   },
-  "notes": "NATION: an England and Wales scheme only. Scotland and Northern Ireland are outside it entirely and have different charging systems - in Northern Ireland the Department for Infrastructure pays a subsidy to NI Water in lieu of domestic consumers' contributions, so NI households have no separate domestic water bill to cap, and Scotland's household charges are set by Scottish Water. CONFUSIONS: WaterSure is not a social tariff - it is a statutory cap every English company must offer, whereas social tariffs are each company's own discretionary scheme with its own income thresholds and discounts, so two neighbours on opposite sides of a company boundary can get very different help. A company can discharge its WaterSure duty through its social tariff only if that tariff is at least as generous. The cap is on the volumetric charge, and it is not a cap at the national average bill but at that particular company's average household charge. REFORM IN FLIGHT: from early 2027 DLA, Attendance Allowance and PIP join the qualifying benefits list, a £25,745 household income ceiling is added, the medical note requirement is dropped, and the cap moves to whichever is lower of the company's overall or metered average. Ofwat's own website returns HTTP 403 to automated clients, so the statutory instrument is used as the official page here. NATION CORRECTION 29 November 2026: this entry previously recorded the nation as 'England and Wales'. That overstates the position. Regulation 1(2) of SI 2015/365 disapplies the Regulations for any undertaker whose area is wholly or mainly in Wales, and Defra's own wording is that the changes are 'mandatory in England and voluntary in Wales'. Never write that Welsh households have a right to WaterSure. ANNOUNCEMENT 27 November 2026 - READ BEFORE PUBLISHING: gov.uk carried 'Over half a million households to get help with water bills'. This is NOT a new scheme and NOT new money. It is a take-up drive in which water companies use DWP data to contact up to 250,000 households already eligible for the existing statutory scheme, plus a new water watchdog and a Water Charter guidance page (England only). The 'over half a million' figure adds roughly 300,000 existing recipients to the 250,000 being contacted, and gov.uk does not reconcile it with the 260,000 who actually received a discount in 2024/25 or the 'over 220,000' in the consultation outcome - do not add those numbers together in copy. The press release also describes eligibility as families with three or more children or a medical condition, omitting the mandatory qualifying-benefit and metered-charging conditions; repeating that phrasing would mis-state who qualifies. A GBP 428 annual saving is asserted in the release with no published methodology and is not reconcilable to any other gov.uk figure, so prefer the dated March 2026 figures (GBP 325 average reduction in 2024/25). NOT YET LAW, verified at legislation.gov.uk on 29 November 2026: no amending SI has been made against SI 2015/365 beyond its own commencement and the 2020 Isles of Scilly application order. The GBP 25,745 income ceiling, the PIP/DLA/Attendance Allowance routes, the reformed cap and the removal of the application requirement are announced for 'early 2027' but are not in force, and must not be written as current entitlement. For balance: the reforms add about GBP 1.14 a year to every other customer's bill, on top of the existing GBP 2 to GBP 3 cross-subsidy - it is not taxpayer-funded.",
+  "notes": "LEAD WITH £428, NOT £325. The 27 November 2026 gov.uk release states £428 a year and around 300,000 households; the older £325 and 260,000 figures are 2024/25 and are kept here only so nobody re-publishes them by accident. A new Water Watchdog launched the same day with powers to investigate poor customer service. The expansion makes water companies CONTACT eligible people using DWP data - it does NOT make WaterSure automatic: the customer still applies, and the 12-month entitlement still needs annual renewal. NATION: an England and Wales scheme only. Scotland and Northern Ireland are outside it entirely and have different charging systems - in Northern Ireland the Department for Infrastructure pays a subsidy to NI Water in lieu of domestic consumers' contributions, so NI households have no separate domestic water bill to cap, and Scotland's household charges are set by Scottish Water. CONFUSIONS: WaterSure is not a social tariff - it is a statutory cap every English company must offer, whereas social tariffs are each company's own discretionary scheme with its own income thresholds and discounts, so two neighbours on opposite sides of a company boundary can get very different help. A company can discharge its WaterSure duty through its social tariff only if that tariff is at least as generous. The cap is on the volumetric charge, and it is not a cap at the national average bill but at that particular company's average household charge. REFORM IN FLIGHT: from early 2027 DLA, Attendance Allowance and PIP join the qualifying benefits list, a £25,745 household income ceiling is added, the medical note requirement is dropped, and the cap moves to whichever is lower of the company's overall or metered average. Ofwat's own website returns HTTP 403 to automated clients, so the statutory instrument is used as the official page here. NATION CORRECTION 29 November 2026: this entry previously recorded the nation as 'England and Wales'. That overstates the position. Regulation 1(2) of SI 2015/365 disapplies the Regulations for any undertaker whose area is wholly or mainly in Wales, and Defra's own wording is that the changes are 'mandatory in England and voluntary in Wales'. Never write that Welsh households have a right to WaterSure. ANNOUNCEMENT 27 November 2026 - READ BEFORE PUBLISHING: gov.uk carried 'Over half a million households to get help with water bills'. This is NOT a new scheme and NOT new money. It is a take-up drive in which water companies use DWP data to contact up to 250,000 households already eligible for the existing statutory scheme, plus a new water watchdog and a Water Charter guidance page (England only). The 'over half a million' figure adds roughly 300,000 existing recipients to the 250,000 being contacted, and gov.uk does not reconcile it with the 260,000 who actually received a discount in 2024/25 or the 'over 220,000' in the consultation outcome - do not add those numbers together in copy. The press release also describes eligibility as families with three or more children or a medical condition, omitting the mandatory qualifying-benefit and metered-charging conditions; repeating that phrasing would mis-state who qualifies. A GBP 428 annual saving is asserted in the release with no published methodology and is not reconcilable to any other gov.uk figure, so prefer the dated March 2026 figures (GBP 325 average reduction in 2024/25). NOT YET LAW, verified at legislation.gov.uk on 29 November 2026: no amending SI has been made against SI 2015/365 beyond its own commencement and the 2020 Isles of Scilly application order. The GBP 25,745 income ceiling, the PIP/DLA/Attendance Allowance routes, the reformed cap and the removal of the application requirement are announced for 'early 2027' but are not in force, and must not be written as current entitlement. For balance: the reforms add about GBP 1.14 a year to every other customer's bill, on top of the existing GBP 2 to GBP 3 cross-subsidy - it is not taxpayer-funded.",
   "used": []
  },
  {
@@ -17134,8 +17176,8 @@
  },
  {
   "id": "vat-pharmacy-technicians-zero-rating-december-2026",
-  "verified": "2026-11-27",
-  "recheck_after": "2026-12-15",
+  "verified": "2026-11-30",
+  "recheck_after": "2026-12-09",
   "brands": [
    "bham",
    "en",
@@ -17173,6 +17215,12 @@
     "what": "where the welfare exemption is amended so that 'Act' expressly includes a Measure or Act of Senedd Cymru",
     "source": "https://www.legislation.gov.uk/uksi/2026/1217/made",
     "read": "2026-11-27"
+   },
+   {
+    "value": "England, Scotland and Wales",
+    "what": "Territorial application of the pharmacy-technician zero rating, per the Explanatory Memorandum paras 4.4-4.5. It will not apply in Northern Ireland until pharmacy technicians become a registered profession there and further legislation is made",
+    "source": "https://www.legislation.gov.uk/uksi/2026/1217/pdfs/uksiem_20261217_en_001.pdf",
+    "read": "2026-11-30"
    }
   ],
   "scope": {
@@ -17183,7 +17231,7 @@
    "automatic": true,
    "how_to_claim": "nothing to claim — it is an automatic change in VAT liability. Pharmacies should check that till and EPOS VAT treatment follows the new supervision arrangements from that date."
   },
-  "notes": "This is the one fully enacted tax law change in the week to 27 November 2026: a made SI, laid before the Commons, with a fixed commencement. The trap on the Welsh half is reading Revenue and Customs Brief 15 as new relief. It is not — HMRC is explicit that supplies of welfare services in Wales are exempt before, from and after 10 December 2026. It is a drafting fix: 'Act' listed Acts of Parliament, the Scottish Parliament and the Northern Ireland Assembly but omitted Senedd Cymru. No refund claim arises, and treating it as a reclaim opportunity would be wrong. VAT Notice 701/57 and the VAT Health Manual do not reflect the change yet, so do not cite the Notice for it.",
+  "notes": "This is the one fully enacted tax law change in the week to 27 November 2026: a made SI, laid before the Commons, with a fixed commencement. The trap on the Welsh half is reading Revenue and Customs Brief 15 as new relief. It is not — HMRC is explicit that supplies of welfare services in Wales are exempt before, from and after 10 December 2026. It is a drafting fix: 'Act' listed Acts of Parliament, the Scottish Parliament and the Northern Ireland Assembly but omitted Senedd Cymru. No refund claim arises, and treating it as a reclaim opportunity would be wrong. VAT Notice 701/57 and the VAT Health Manual do not reflect the change yet, so do not cite the Notice for it. TENSE: this entry reads 'from 10 December 2026'. On and after 10 December 2026 copy must say 'now in force', not 'from'. The NI exclusion is now verified at primary source (Explanatory Memorandum paras 4.4-4.5), not inferred. Do NOT cite VAT Notice 701/57 for this change - it was last updated 13 August 2026, before the SI, and is silent on the Group 12 dispensing zero rate (live URL: https://www.gov.uk/guidance/health-professionals-pharmaceutical-products-and-vat-notice-70157).",
   "used": []
  },
  {
@@ -17302,7 +17350,7 @@
  },
  {
   "id": "renters-rights-prs-database-west-midlands-first-si-2026-1231",
-  "verified": "2026-11-28",
+  "verified": "2026-11-30",
   "recheck_after": "2027-03-01",
   "brands": [
    "bham",
@@ -17313,9 +17361,9 @@
   "figures": [
    {
     "value": "15 December 2026",
-    "what": "Date the Private Rented Sector Database starts taking landlord entries and dwelling entries for the West Midlands region (reg 2(1) and Schedule 2). The West Midlands region is defined in Schedule 1 and includes Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall and Wolverhampton",
+    "what": "Date the Private Rented Sector Database starts taking landlord entries and dwelling entries for the West Midlands region (reg 2(1) and Schedule 2). The West Midlands region is defined in Schedule 1 as the areas of Birmingham City Council, Coventry City Council, Dudley Metropolitan Borough Council, Herefordshire Council, Sandwell Metropolitan Borough Council, Shropshire Council, Solihull Metropolitan Borough Council, Staffordshire County Council, Stoke-on-Trent City Council, Telford and Wrekin Council, Walsall Metropolitan Borough Council, Warwickshire County Council, Wolverhampton City Council and Worcestershire County Council - fourteen councils, not just the seven metropolitan ones",
     "source": "https://www.legislation.gov.uk/uksi/2026/1231/made",
-    "read": "2026-11-28"
+    "read": "2026-11-30"
    },
    {
     "value": "15 March 2027",
@@ -17356,13 +17404,13 @@
   ],
   "scope": {
    "nation": "England",
-   "who": "Residential landlords in England, as defined by section 63 of the Renters' Rights Act 2025 — a person who is a landlord under a residential tenancy. The duty bites by the region the dwelling is in, not where the landlord lives, so a landlord living elsewhere who lets a property in Birmingham is on the West Midlands timetable",
+   "who": "Residential landlords in England, as defined by section 63 of the Renters' Rights Act 2025 — a person who is a landlord under a residential tenancy. The duty bites by the region the dwelling is in, not where the landlord lives, so a landlord living elsewhere who lets a property in Birmingham is on the West Midlands timetable. Schedule 1 defines West Midlands as fourteen council areas: Birmingham City Council, Coventry City Council, Dudley Metropolitan Borough Council, Herefordshire Council, Sandwell Metropolitan Borough Council, Shropshire Council, Solihull Metropolitan Borough Council, Staffordshire County Council, Stoke-on-Trent City Council, Telford and Wrekin Council, Walsall Metropolitan Borough Council, Warwickshire County Council, Wolverhampton City Council and Worcestershire County Council, so landlords in Herefordshire, Shropshire, Staffordshire, Stoke-on-Trent, Telford and Wrekin, Warwickshire and Worcestershire are on the SAME 15 December 2026 and 15 March 2027 timetable as Birmingham",
    "excluded": "Landlords in Wales, Scotland and Northern Ireland are completely outside this — the Renters' Rights Act 2025 database provisions are headed 'HOUSING, ENGLAND' and these Regulations commence them for English regions only (Welsh landlords register with Rent Smart Wales under separate Welsh law instead). Also excluded for now: people who only intend to become landlords and dwellings only intended to be let, who cannot be entered on the database until 15 September 2027; and landlords in the other eight English regions, who are not caught on the West Midlands dates but on their own later Schedule 1 / Schedule 2 / Schedule 3 dates",
    "from_when": "Regulations made 24 November 2026. The database starts taking West Midlands entries 15 December 2026; the West Midlands landlord duty under section 82(3) starts 15 March 2027; East of England (including Luton) 15 January 2027 and 15 April 2027 respectively; the remaining regions roll out monthly to 15 November 2027",
    "automatic": false,
    "how_to_claim": "Nothing happens automatically. The landlord must create and maintain an active landlord entry for themselves and an active dwelling entry for each let property on the Private Rented Sector Database, pay the entry fee set under section 81, and keep the entries updated. From the region's Schedule 3 date that is a legal duty, backed by the financial penalties in section 91 and the offences in section 92"
   },
-  "notes": "This is law, not a proposal — S.I. 2026/1231 was made on 24 November 2026 and is the fourth commencement instrument under the Renters' Rights Act 2025. The easiest error is to treat it as a single national start date: there are TWO separate regional timetables and they are nine months apart at the ends. Schedule 2 is when the database can accept entries for that region; Schedule 3 is when the landlord's own duty to hold active entries starts, three months later in each case. Copy must not say landlords 'must register from 15 December 2026' — on that date the West Midlands part of the database merely opens; the West Midlands duty starts 15 March 2027. The second easiest error is the region map: Schedule 1 defines 'West Midlands' widely, taking in Herefordshire, Shropshire, Staffordshire, Stoke-on-Trent, Telford and Wrekin, Warwickshire and Worcestershire as well as the seven metropolitan councils, and it fixes the council areas as they existed on 15 December 2026. Luton is in the 'East of England' region, not the South East or East Midlands — a month behind the West Midlands on the database and a month behind on the duty. Do not state a penalty amount: these Regulations commence sections 91 and 92 but do not themselves set any figure, and no penalty figure was verified for this entry. Do not say the database 'bans advertising' — reg 2(2) commences section 82(3) only, which the Regulations head 'restriction on letting dwellings' and the explanatory note describes as the duty to ensure active landlord and dwelling entries exist and are kept updated. England only; never present this as UK-wide.",
+  "notes": "This is law, not a proposal — S.I. 2026/1231 was made on 24 November 2026 and is the fourth commencement instrument under the Renters' Rights Act 2025. The easiest error is to treat it as a single national start date: there are TWO separate regional timetables and they are nine months apart at the ends. Schedule 2 is when the database can accept entries for that region; Schedule 3 is when the landlord's own duty to hold active entries starts, three months later in each case. Copy must not say landlords 'must register from 15 December 2026' — on that date the West Midlands part of the database merely opens; the West Midlands duty starts 15 March 2027. The second easiest error is the region map: Schedule 1 defines 'West Midlands' widely, taking in Herefordshire, Shropshire, Staffordshire, Stoke-on-Trent, Telford and Wrekin, Warwickshire and Worcestershire as well as the seven metropolitan councils, and it fixes the council areas as they existed on 15 December 2026. Luton is in the 'East of England' region, not the South East or East Midlands — a month behind the West Midlands on the database and a month behind on the duty. Do not state a penalty amount: these Regulations commence sections 91 and 92 but do not themselves set any figure, and no penalty figure was verified for this entry. Do not say the database 'bans advertising' — reg 2(2) commences section 82(3) only, which the Regulations head 'restriction on letting dwellings' and the explanatory note describes as the duty to ensure active landlord and dwelling entries exist and are kept updated. England only; never present this as UK-wide. REGION TRAP: the West Midlands region is fourteen councils, not the seven metropolitan boroughs - a landlord in Shrewsbury, Stafford, Stoke, Telford, Warwick, Worcester or Hereford has NO longer than a Birmingham landlord. LUTON is in the East of England region (database opens 15 January 2027, landlord duty 15 April 2027), not the West Midlands. SI 2026/1231 commences the dates only; HOW the database works - fees, what an entry must contain, letting agents - is in the separate Private Rented Sector Database Regulations 2026, SI 2026/1246, made the same day.",
   "used": []
  },
  {
@@ -17810,6 +17858,242 @@
    "how_to_claim": "Nothing to claim - this is a duty on the employer. A worker enforces it by giving the employer a written production notice naming the period; the employer must give reasonable notice of the place and time and produce the records within 14 days, at the worker's place of work or another reasonable or agreed place, and the worker may inspect, examine and copy them and may bring someone with them if the notice says so."
   },
   "notes": "Why this is worth a post in the window: clients clearing down their books over Christmas and New Year routinely bin payroll paperwork at year end, and the minimum wage retention period is six years, not three - it was doubled on 1 April 2021 and plenty of payroll habits never caught up. It is also a different clock from the tax one, so do not merge it with the business-records entry already in the bank: that covers HMRC record-keeping, this is employment law under the National Minimum Wage Regulations 2015. The single-document rule in reg 59(2) is the one that catches people with hours in one system and pay in another. IMPORTANT WARNING FOR THE COPY: do NOT repeat the familiar enforcement line that HMRC can charge 200% of the arrears up to a maximum of £20,000 per worker. Sections 19 to 19H of the National Minimum Wage Act 1998, which contained the notice of underpayment and that financial penalty, were omitted with effect from 7 April 2026 by the Employment Rights Act 2025 (c. 36) s.159(3) and Schedule 10 paragraph 23, commenced by S.I. 2026/323 reg. 4(1)(55)(a) - read on legislation.gov.uk at https://www.legislation.gov.uk/ukpga/1998/39/section/19A on 28 November 2026, where the section now shows as omitted. I did NOT establish what replaced it, so the copy must state no penalty figure at all for minimum wage underpayment until the replacement enforcement regime has been verified at primary source. That replacement is a good subject for a separate research lane.",
+  "used": []
+ },
+ {
+  "id": "prs-database-regulations-2026",
+  "verified": "2026-11-30",
+  "recheck_after": "2027-03-10",
+  "brands": [
+   "bham",
+   "ola"
+  ],
+  "title": "How the Private Rented Sector Database actually works - the rules behind the register",
+  "official_page": "https://www.legislation.gov.uk/uksi/2026/1246/made",
+  "figures": [
+   {
+    "value": "SI 2026 No. 1246",
+    "what": "The Private Rented Sector Database Regulations 2026, made 24 November 2026 after a draft was laid before and approved by Parliament under section 140(5) of the Renters' Rights Act 2025",
+    "source": "https://www.legislation.gov.uk/uksi/2026/1246/made",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "15 December 2026",
+    "what": "Regulations 1 and 3 come into force for the whole of England (reg 1(2))",
+    "source": "https://www.legislation.gov.uk/uksi/2026/1246/made",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "15 September 2027",
+    "what": "The remaining regulations come into force 'for all other purposes' (reg 1(3)(c))",
+    "source": "https://www.legislation.gov.uk/uksi/2026/1246/made",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "no fee is fixed in law",
+    "what": "Regulation 14 leaves the 'relevant fee' to be determined by the database operator. There is NO pound figure anywhere in the instrument - copy must not invent one",
+    "source": "https://www.legislation.gov.uk/uksi/2026/1246/made",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "supported exempt accommodation is carved out",
+    "what": "Regulation 3 inserts section 63(3A) into the Renters' Rights Act 2025 so that, for Chapter 3, 'relevant tenancy' excludes any tenancy of supported exempt accommodation within section 12 of the Supported Housing (Regulatory Oversight) Act 2023",
+    "source": "https://www.legislation.gov.uk/uksi/2026/1246/made",
+    "read": "2026-11-30"
+   }
+  ],
+  "scope": {
+   "nation": "England",
+   "who": "Residential landlords of dwellings in England let under a residential tenancy, by the region the dwelling is in. Letting agents and property managers are defined in regulation 2 and have roles in the scheme",
+   "excluded": "Landlords in Wales (Rent Smart Wales applies instead under separate Welsh law), Scotland and Northern Ireland, which each run their own landlord registration schemes, are entirely outside this. Tenancies of supported exempt accommodation are excluded by regulation 3. Landlords outside the West Midlands are not caught on 15 December 2026 but on their own regional date. People who only intend to become landlords, and dwellings only intended to be let, are outside it until 15 September 2027",
+   "from_when": "Made 24 November 2026; first commencement 15 December 2026; regional roll-out to 15 August 2027; fully in force 15 September 2027",
+   "automatic": false,
+   "how_to_claim": "Neither claimed nor automatic - it is a DUTY. The landlord must create and maintain a landlord entry and a dwelling entry and pay the operator's fee"
+  },
+  "notes": "This is the companion to the commencement instrument SI 2026/1231 and the two are constantly confused: 1231 sets the regional DATES, 1246 sets HOW the database works. There is no fee figure in law yet - regulation 14 leaves it to the operator, so any number in circulation is not from the legislation. England only; Wales, Scotland and Northern Ireland have their own schemes, and because this is a registration duty it has no council tax or domestic rates dimension.",
+  "used": []
+ },
+ {
+  "id": "rcb15-vat-exemption-state-regulated-social-care-wales",
+  "verified": "2026-11-30",
+  "recheck_after": "2026-12-09",
+  "brands": [
+   "en"
+  ],
+  "title": "VAT exemption for state regulated social care in Wales - legislation clarified from 10 December 2026",
+  "official_page": "https://www.gov.uk/government/publications/revenue-and-customs-brief-15-2026-vat-exemption-on-supplies-of-state-regulated-social-care-in-wales/vat-exemption-on-supplies-of-state-regulated-social-care-in-wales",
+  "figures": [
+   {
+    "value": "10 December 2026",
+    "what": "Date the amendment to Group 7, Schedule 9 of the VAT Act 1994 comes into force",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-15-2026-vat-exemption-on-supplies-of-state-regulated-social-care-in-wales/vat-exemption-on-supplies-of-state-regulated-social-care-in-wales",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "Group 7, Schedule 9 VATA 1994",
+    "what": "The provision amended, to add a specific reference to a Measure or Act of Senedd Cymru within the definition of 'state regulated'",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-15-2026-vat-exemption-on-supplies-of-state-regulated-social-care-in-wales/vat-exemption-on-supplies-of-state-regulated-social-care-in-wales",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "no change in policy or liability",
+    "what": "HMRC states expressly that this is not a change to HMRC policy and that supplies of welfare services in Wales made before, from or after this date remain exempt from VAT",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-15-2026-vat-exemption-on-supplies-of-state-regulated-social-care-in-wales/vat-exemption-on-supplies-of-state-regulated-social-care-in-wales",
+    "read": "2026-11-30"
+   }
+  ],
+  "scope": {
+   "nation": "Wales (the UK-wide exemption itself is unchanged)",
+   "who": "Social care providers in Wales that are state regulated by Care Inspectorate Wales, and their VAT advisers",
+   "excluded": "Providers that are NOT state regulated get nothing from this - their supplies are not covered and the clarification does not extend the exemption to them. Providers in England, Scotland and Northern Ireland are unaffected, because the definition already referred to an Act of Parliament, the Scottish Parliament and the Northern Ireland Assembly. And because the supply is exempt, NO input VAT can be recovered on related expenditure - HMRC says so explicitly, and that is the sting for any provider who assumed otherwise",
+   "from_when": "10 December 2026, but retrospectively neutral - supplies before that date remain exempt",
+   "automatic": true,
+   "how_to_claim": "Automatic. It is the statutory VAT treatment and there is nothing to claim"
+  },
+  "notes": "The trap is reading this as NEW relief. It is not - it is a drafting catch-up. The definition of 'state regulated' listed Acts of Parliament, the Scottish Parliament and the Northern Ireland Assembly but not a Measure or Act of Senedd Cymru, so Wales is being named explicitly. The genuinely useful angle for a provider is the other half: exempt means no input VAT recovery. On and after 10 December 2026 copy must say 'now in force', not 'from'.",
+  "used": []
+ },
+ {
+  "id": "promoter-action-notices-pans",
+  "verified": "2026-11-30",
+  "recheck_after": "2027-03-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Promoter Action Notices - HMRC can order your business to stop supplying a tax-avoidance promoter",
+  "official_page": "https://www.gov.uk/government/publications/find-out-how-hmrc-use-promoter-action-notices-pans/promoter-action-notice-pan-altering-the-provision-of-goods-or-services-to-certified-promoters-of-tax-avoidance",
+  "figures": [
+   {
+    "value": "Chapter 2 of Part 6, Finance Act 2026",
+    "what": "The legislation introducing Promoter Action Notices, with HMRC guidance first published 30 November 2026",
+    "source": "https://www.gov.uk/government/publications/find-out-how-hmrc-use-promoter-action-notices-pans/promoter-action-notice-pan-altering-the-provision-of-goods-or-services-to-certified-promoters-of-tax-avoidance",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "section 159 Finance Act 2026 and section 236B Finance Act 2014",
+    "what": "The two routes by which a person becomes a 'certified promoter' - prohibition of promotion of certain tax avoidance arrangements, and stop notices",
+    "source": "https://www.gov.uk/government/publications/find-out-how-hmrc-use-promoter-action-notices-pans/promoter-action-notice-pan-altering-the-provision-of-goods-or-services-to-certified-promoters-of-tax-avoidance",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "daily penalties, publication and regulatory referral",
+    "what": "The consequences of not complying with a PAN without reasonable excuse: daily penalties, publication of the business's details, and referral to regulators or professional bodies. HMRC does not state the penalty amounts on this page",
+    "source": "https://www.gov.uk/government/publications/find-out-how-hmrc-use-promoter-action-notices-pans/promoter-action-notice-pan-altering-the-provision-of-goods-or-services-to-certified-promoters-of-tax-avoidance",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "preliminary notice must be kept confidential",
+    "what": "HMRC may issue a preliminary notice first to request information and allow representations, and the recipient must NOT disclose its existence or contents to the person named in it",
+    "source": "https://www.gov.uk/government/publications/find-out-how-hmrc-use-promoter-action-notices-pans/promoter-action-notice-pan-altering-the-provision-of-goods-or-services-to-certified-promoters-of-tax-avoidance",
+    "read": "2026-11-30"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Any business HMRC reasonably suspects of providing goods or services to a certified promoter, where those goods or services are connected to the promotion of avoidance",
+   "excluded": "Businesses that do not supply a certified promoter are outside it altogether, and HMRC states most businesses are not involved. HMRC also CANNOT require a business to monitor or assess how its services are used in connection with promotion, CANNOT require it to restrict internet access services, and CANNOT require it to restrict the provision of legal or auditing services. Statutory safeguards apply before a PAN issues, including an opportunity to make representations at the certification stage",
+   "from_when": "Guidance published 30 November 2026; the underlying power is in Finance Act 2026",
+   "automatic": false,
+   "how_to_claim": "Neither - this is an enforcement power exercised against a business, not a benefit"
+  },
+  "notes": "DO NOT PUBLISH A PENALTY FIGURE. The guidance says 'daily penalties' and the amounts were not read, so no number is verified. The interesting angle for ordinary businesses is the limits on HMRC: it cannot make you police how your services are used, cannot cut off internet access services, and cannot touch legal or auditing services. Reserved UK tax law, so no nation differences.",
+  "used": []
+ },
+ {
+  "id": "youth-jobs-grant",
+  "verified": "2026-11-30",
+  "recheck_after": "2027-03-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Youth Jobs Grant - up to £3,000 for employers hiring an 18 to 24 year old off Universal Credit",
+  "official_page": "https://www.gov.uk/government/publications/youth-jobs-grant",
+  "figures": [
+   {
+    "value": "up to £3,000",
+    "what": "Grant per job, paid in stages if the scheme conditions are met",
+    "source": "https://www.gov.uk/government/publications/youth-jobs-grant",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "18 to 24",
+    "what": "Age range of the young person the job must be for",
+    "source": "https://www.gov.uk/government/publications/youth-jobs-grant",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "6 months or more",
+    "what": "How long the young person must have been on Universal Credit for the vacancy to qualify",
+    "source": "https://www.gov.uk/government/publications/youth-jobs-grant",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "at least 25 hours a week, lasting at least 4 months",
+    "what": "Minimum hours and duration for a job to qualify",
+    "source": "https://www.gov.uk/government/publications/youth-jobs-grant",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "30 June 2026",
+    "what": "Date the scheme opened for applications; guidance last updated 24 November 2026",
+    "source": "https://www.gov.uk/government/publications/youth-jobs-grant",
+    "read": "2026-11-30"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain only",
+   "who": "Employers of any size, including sole traders intending to employ staff, that operate in Great Britain, are actively trading, are registered with HMRC and pass eligibility checks. Part of the wider Youth Guarantee",
+   "excluded": "NORTHERN IRELAND EMPLOYERS ARE EXCLUDED - the scheme is Great Britain only, and Northern Ireland runs its own employment support through the Department for Communities. Jobs under 25 hours a week, or shorter than 4 months, do not qualify. A role that REPLACES an existing worker does not qualify. Jobs paying less than the applicable minimum wage do not qualify. A young person outside 18 to 24, or on Universal Credit for less than 6 months, does not make a vacancy eligible. Funding is subject to availability",
+   "from_when": "Applications open since 30 June 2026; guidance refreshed 24 November 2026",
+   "automatic": false,
+   "how_to_claim": "Must be claimed. The employer applies online through Find a Grant, DWP assesses, and only then can vacancies be submitted. Usually one application covers further vacancies"
+  },
+  "notes": "Money an employer can actually get, which makes it strong material - but the two exclusions that catch people out are that it is GREAT BRITAIN ONLY (no Northern Ireland) and that a job replacing an existing worker does not qualify. Funding is subject to availability, so the scheme can close.",
+  "used": []
+ },
+ {
+  "id": "aes-phase-1-eu-indirect-exports-northern-ireland-2027",
+  "verified": "2026-11-30",
+  "recheck_after": "2027-02-01",
+  "brands": [
+   "bham",
+   "en"
+  ],
+  "title": "Automated Export System Phase 1 - new step for EU indirect exports leaving through Northern Ireland",
+  "official_page": "https://www.gov.uk/government/publications/agent-update-issue-149/issue-149-of-agent-update",
+  "figures": [
+   {
+    "value": "13 February 2027",
+    "what": "Automated Export System Phase 1 go-live. From that date Economic Operators must supply additional information about EU indirect export movements after submitting the export declaration but before the goods reach an exit location in Northern Ireland",
+    "source": "https://www.gov.uk/government/publications/agent-update-issue-149/issue-149-of-agent-update",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "free to use",
+    "what": "HMRC will launch a free-to-use service and guidance on 13 February 2027",
+    "source": "https://www.gov.uk/government/publications/agent-update-issue-149/issue-149-of-agent-update",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "2 phases",
+    "what": "The Automated Export System is being introduced in two phases; HMRC has not stated the Phase 2 date",
+    "source": "https://www.gov.uk/government/publications/agent-update-issue-149/issue-149-of-agent-update",
+    "read": "2026-11-30"
+   }
+  ],
+  "scope": {
+   "nation": "Affects Northern Ireland exit points specifically, and traders anywhere in the UK or EU whose goods leave through them",
+   "who": "Economic Operators involved in 'EU indirect exports' - exports starting in an EU country and leaving through Northern Ireland to a non-EU destination, including to Great Britain. Any Economic Operator in the movement, agents included, can submit the information, provided they hold a UK EORI or an EU EORI and are subscribed to the Customs Declaration Service",
+   "excluded": "Traders with no EU indirect export movements through Northern Ireland are unaffected. Anyone without a UK or EU EORI cannot use the service at all. Anyone with an EU EORI but NOT subscribed to the Customs Declaration Service cannot use it either and must subscribe first - HMRC says agents not already on CDS 'must subscribe now'. There is no Great Britain equivalent of this step",
+   "from_when": "13 February 2027 (Phase 1); Phase 2 date not stated",
+   "automatic": false,
+   "how_to_claim": "Neither - a mandatory declaration step, not a benefit"
+  },
+  "notes": "This exists only because of Northern Ireland's position in the EU customs arrangements, so there is no Great Britain equivalent. The actionable point ahead of 13 February 2027 is the CDS subscription: an EU EORI alone is not enough, and HMRC is telling agents to subscribe now rather than in February.",
   "used": []
  }
 ]
