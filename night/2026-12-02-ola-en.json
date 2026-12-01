@@ -1,57 +1,57 @@
 [
-  {
-    "id": "ola-en-01-tip",
-    "kind": "tip",
-    "sizes": [
-      "feed"
-    ],
-    "slot": "Thought of the day",
-    "hero": "The <em>quiet weeks</em> are when the good work gets done",
-    "sub": "December slows down. Use it. Tidy the paperwork, look at what the year actually did, and decide what next year looks like while you still get to choose.",
-    "cta": "Message us on WhatsApp 0330 133 1886"
-  },
-  {
-    "id": "ola-en-02-acq",
-    "kind": "acq",
-    "sizes": [
-      "feed"
-    ],
-    "slot": "Come to Ola Accountancy",
-    "hero": "Thinking of changing accountant? We do the handover",
-    "sub": "We write to your old accountant ourselves and collect your records. You tell us once, then we take it from there. We keep an eye on your dates so you don't have to.",
-    "cta": "Message us on WhatsApp 0330 133 1886"
-  },
-  {
-    "id": "ola-en-03-acq",
-    "kind": "acq",
-    "sizes": [
-      "feed"
-    ],
-    "slot": "Come to Ola Accountancy",
-    "hero": "<em>One fixed fee</em> a month, and a person who picks up",
-    "sub": "You know what you pay before the month starts. A quick question never turns into an invoice. First 30 minutes with us are free, and we keep an eye on your dates.",
-    "cta": "Message us on WhatsApp 0330 133 1886"
-  },
-  {
-    "id": "ola-en-04-joke",
-    "kind": "joke",
-    "sizes": [
-      "feed"
-    ],
-    "slot": "Joke of the day",
-    "setup": "I asked a client when he last sorted his receipts.",
-    "punch": "He said December. I said which one.",
-    "hook": "Sorted monthly, receipts take minutes. Left for years they take a weekend, and the faded ones count for nothing.",
-    "cta": "Message us on WhatsApp 0330 133 1886"
-  },
-  {
-    "id": "ola-en-05-quote",
-    "kind": "quote",
-    "sizes": [
-      "feed"
-    ],
-    "slot": "Evening quote",
-    "line": "Waste no more time arguing about what a good man should be. Be one.",
-    "attrib": "Marcus Aurelius"
-  }
+ {
+  "id": "ola-en-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed"
+  ],
+  "slot": "Thought of the day",
+  "hero": "The <em>quiet weeks</em> are when the good work gets done",
+  "sub": "December slows down. Use it. Tidy the paperwork, look at what the year actually did, and decide what next year looks like while you still get to choose.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "ola-en-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed"
+  ],
+  "slot": "Come to Ola Accountancy",
+  "hero": "Thinking of changing accountant? We do the handover",
+  "sub": "We write to your old accountant ourselves and collect your records. You tell us once, then we take it from there. We keep an eye on your dates so you don't have to.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "ola-en-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed"
+  ],
+  "slot": "Come to Ola Accountancy",
+  "hero": "<em>One fixed fee</em> a month, and a person who picks up",
+  "sub": "You know what you pay before the month starts. Quick questions are included. The first 30 minutes with us are free, and we keep an eye on your dates.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "ola-en-04-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed"
+  ],
+  "slot": "Joke of the day",
+  "setup": "Ask when the receipts were last sorted. Answer: December.",
+  "punch": "The question is which December.",
+  "hook": "Sorted monthly, receipts take minutes. Left for years they take a weekend, and the ones you cannot read you cannot claim.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "ola-en-05-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed"
+  ],
+  "slot": "Evening quote",
+  "line": "Waste no more time arguing about what a good man should be. Be one.",
+  "attrib": "Marcus Aurelius"
+ }
 ]
