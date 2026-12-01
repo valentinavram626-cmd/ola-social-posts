@@ -301,7 +301,7 @@
  },
  {
   "id": "household-energy-payment-2027",
-  "verified": "2026-11-27",
+  "verified": "2026-12-01",
   "recheck_after": "2027-01-05",
   "brands": [
    "bham"
@@ -313,60 +313,54 @@
     "value": "£100",
     "what": "one-off payment per eligible household",
     "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities",
-    "read": "2026-11-27"
+    "read": "2026-12-01"
    },
    {
     "value": "bands A to D",
-    "what": "eligible council tax bands, including a band E property with an alternative band D valuation under the disabled band reduction",
+    "what": "eligible council tax bands, including a band E property with an alternative band D valuation under the disabled band reduction scheme (para 15a)",
     "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities",
-    "read": "2026-11-27"
+    "read": "2026-12-01"
    },
    {
-    "value": "over 20 million",
-    "what": "households in England expected to receive it",
-    "source": "https://www.gov.uk/government/news/100-household-energy-payment-factsheet",
-    "read": "2026-11-27"
-   },
-   {
-    "value": "end of 4 January 2027",
-    "what": "the date eligibility is assessed",
+    "value": "end of the day on 4 January 2027",
+    "what": "the point at which eligibility is assessed (para 19)",
     "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities",
-    "read": "2026-11-27"
+    "read": "2026-12-01"
    },
    {
     "value": "4 January 2027",
-    "what": "earliest date payments may start; most expected by 31 March 2027",
+    "what": "earliest date payments may start; the vast majority expected by 31 March 2027 (para 10)",
     "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities",
-    "read": "2026-11-27"
+    "read": "2026-12-01"
    },
    {
     "value": "1 March 2027",
-    "what": "cut-off for providing bank details; after that the council normally credits the £100 to the council tax account instead",
+    "what": "cut-off for providing bank details; after that the billing authority may apply the £100 as a credit to the council tax account, with a refund available through the usual process where no council tax is owed (paras 27, 35, 43-44)",
     "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities",
-    "read": "2026-11-27"
+    "read": "2026-12-01"
    },
    {
     "value": "31 May 2027",
-    "what": "date the scheme closes and no further payments may be made",
+    "what": "date the scheme closes and no further payments may be made, for the core payment and the Discretionary Fund alike (paras 10, 24, 60)",
     "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities",
-    "read": "2026-11-27"
+    "read": "2026-12-01"
    },
    {
     "value": "£100 million",
-    "what": "separate Discretionary Fund, awards capped at £100, councils set their own criteria and publish them by mid-February 2027",
+    "what": "separate Discretionary Fund; awards up to £100, councils set and publish their own eligibility criteria by 12 February 2027, payments by 31 May 2027, unspent funds repayable to government (paras 2, 14, 51, 55, 56, 60)",
     "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities",
-    "read": "2026-11-27"
+    "read": "2026-12-01"
    }
   ],
   "scope": {
    "nation": "England",
-   "who": "the person liable for council tax on a property in bands A to D occupied as the household's sole or main residence on 4 January 2027. Also eligible: students in eligible student-only properties in bands A to D, households whose council tax is reduced to zero by Local Council Tax Support, households with the disabled band reduction, and certain exempt households.",
-   "excluded": "households where the landlord is liable for the council tax, including HMOs and care homes — no payment is made for that property at all, so tenants there get nothing under the main scheme; second homes and properties with no permanent resident; unoccupied properties; armed forces accommodation in exemption class O, funded separately by the MoD; bands E to H apart from the disabled band reduction cases; businesses, which are expressly ineligible; households that refuse the payment; and anyone in Scotland, Wales or Northern Ireland, which are not covered by this scheme.",
-   "from_when": "eligibility assessed at the end of 4 January 2027; payments from 4 January 2027",
+   "who": "the person liable for council tax on a property in bands A to D occupied as the household's sole or main residence, assessed at the end of the day on 4 January 2027. A band E property with an alternative band D valuation under the disabled band reduction scheme also qualifies. The property must be a chargeable dwelling or in council tax exemption class N, S, U or W, so students in eligible student-only properties in bands A to D are included, as are households whose council tax is reduced to zero by Local Council Tax Support.",
+   "excluded": "properties where the liable council tax payer does not occupy them, including HMOs and residential care homes — no core payment is made for that property at all, so tenants there get nothing under the main scheme (para 17); armed forces accommodation in exemption class O, which the MoD supports separately (para 16); second homes with no permanent resident and properties unoccupied for council tax purposes (para 17); properties that are not chargeable dwellings and exempt properties outside classes N, S, U and W (para 15c); bands E to H, apart from the disabled band reduction case (para 15a); households that refuse the payment, who are treated as ineligible (para 46); businesses and other non-individual entities, which cannot receive a Discretionary Fund award — that fund pays individuals only (para 51); and anyone in Scotland, Wales or Northern Ireland, which this scheme does not cover.",
+   "from_when": "eligibility assessed at the end of the day on 4 January 2027; payments from 4 January 2027",
    "automatic": false,
-   "how_to_claim": "no national application. Automatic only where the council holds a live direct debit instruction in the liable taxpayer's own name and has verified eligibility — it shows as GOV ENERGY PAYMENT. Everyone else is written to by the council and must supply bank details and self-certify eligibility by 1 March 2027. Not automatic where a third party pays the direct debit. Discretionary Fund awards are never automatic."
+   "how_to_claim": "no national application. Automatic only where the council holds a live direct debit instruction in the liable taxpayer's own name and has verified eligibility. Everyone else is written to by the council and must supply bank details and self-certify eligibility by 1 March 2027, after which the council may credit the £100 to the council tax account instead. Not automatic where a third party pays the direct debit. Discretionary Fund awards are never automatic."
   },
-  "notes": "England only. Wales runs its own £100 scheme on different rules with a 28 October 2026 qualifying date — see household-energy-payment-wales-2027. No Scottish equivalent scheme is published at primary source as at 27 November 2026, so do not say Scotland has a £100 payment; the Scottish scheme that does exist is the Pension Age Winter Heating Payment, a different thing. Northern Ireland has domestic rates, not council tax, so a band A to D test cannot apply there and no NI equivalent is verified. It is not taxable, not income for income-related benefits, and recipients do not need to tell HMRC. It does not replace the Winter Fuel Payment. Heating oil and LPG households in bands A to D are eligible. The council-asks-for-your-bank-details step is a prime target for impersonation scams and is worth flagging to clients.",
+  "notes": "England only. Banding changes made after 4 January 2027 generally do not alter eligibility; the one exception is a new build that receives its band from the Valuation Office after 4 January but before the scheme closes (para 21). Wales runs its own £100 scheme on different rules with a 28 October 2026 qualifying date — see household-energy-payment-wales-2027, and note the schemes diverge on exempt properties: England includes exemption classes N, S, U and W, Wales excludes any property in receipt of an exemption. No Scottish equivalent scheme is published at primary source as at 1 December 2026, so do not say Scotland has a £100 payment; the Scottish scheme that does exist is the Pension Age Winter Heating Payment, a different thing. Northern Ireland has domestic rates, not council tax, so a band A to D test cannot apply there and no NI equivalent is verified. It is not taxable, households do not need to tell HMRC, and it is not treated as income for income-related benefits or for adult social care entitlement (paras 62-63). It does not replace the Winter Fuel Payment. Heating oil and LPG households in bands A to D are eligible. The council-asks-for-your-bank-details step is a prime target for impersonation scams and is worth flagging to clients. Guidance published 24 November 2026; re-read at primary source 1 December 2026.",
   "used": [
    "2026-11-20"
   ]
@@ -533,7 +527,7 @@
  },
  {
   "id": "vat-registration-deregistration-thresholds",
-  "verified": "2026-11-30",
+  "verified": "2026-12-01",
   "recheck_after": "2027-04-06",
   "brands": [
    "en"
@@ -543,38 +537,44 @@
   "figures": [
    {
     "value": "£90,000",
-    "what": "Registration threshold — taxable turnover in any rolling 12 months",
+    "what": "Registration threshold — total taxable turnover in any rolling 12 months",
     "source": "https://www.gov.uk/register-for-vat",
-    "read": "2026-11-13"
+    "read": "2026-12-01"
    },
    {
     "value": "£90,000 in the next 30 days alone",
-    "what": "The forward-look test, which triggers immediate registration",
+    "what": "The forward-look test, which triggers immediate registration; you must register by the end of that 30-day period and the effective date is the date you realised, not the date turnover went over",
     "source": "https://www.gov.uk/register-for-vat",
-    "read": "2026-11-13"
+    "read": "2026-12-01"
    },
    {
     "value": "£88,000",
     "what": "Deregistration threshold — you may ask HMRC to cancel below this",
     "source": "https://www.gov.uk/register-for-vat/cancel-your-registration",
-    "read": "2026-11-13"
+    "read": "2026-12-01"
    },
    {
     "value": "30 days",
-    "what": "Time to register after the end of the month you went over",
-    "source": "https://www.gov.uk/vat-registration/when-to-register",
-    "read": "2026-11-13"
+    "what": "Time to register after the end of the month you went over; the effective date of registration is the first day of the second month after you go over",
+    "source": "https://www.gov.uk/register-for-vat",
+    "read": "2026-12-01"
+   },
+   {
+    "value": "£90,000",
+    "what": "Acquisitions threshold for a business selling only VAT exempt or out-of-scope goods and services that buys goods from EU VAT-registered suppliers in any 12-month period",
+    "source": "https://www.gov.uk/register-for-vat",
+    "read": "2026-12-01"
    }
   ],
   "scope": {
    "nation": "UK",
-   "who": "Any business whose taxable turnover exceeds £90,000 in any rolling 12-month period, or which expects to exceed it in the next 30 days alone",
-   "excluded": "Businesses selling only goods or services that are VAT exempt or outside the scope of VAT, whatever their turnover - BUT they must still register if they buy goods for more than £90,000 in any 12-month period from EU VAT-registered suppliers into Northern Ireland. Businesses at £90,000 or below, who may still register voluntarily - BUT a non-established taxable person must register REGARDLESS of turnover: if you and your business are based outside the UK and you supply any goods or services to the UK, or expect to in the next 30 days, registration is compulsory at any level, and the same condition blocks deregistration below £88,000. Businesses whose supplies are wholly or mainly zero-rated can apply for exemption from registration; separately, a business that goes over the threshold only temporarily can apply for a registration 'exception' - the exemption and the exception are different things and are easily confused.",
-   "from_when": "Unchanged since 1 April 2024, and confirmed unchanged for April 2026 and April 2027 at Budget 2026",
+   "who": "Any business whose total taxable turnover exceeds £90,000 in any rolling 12-month period, or which expects to exceed it in the next 30 days alone. Taxable turnover is the total value of everything you sell that is not VAT exempt or out of scope.",
+   "excluded": "Businesses selling only goods or services that are VAT exempt or outside the scope of VAT, whatever their turnover - BUT they must still register if they buy goods for more than £90,000 in any 12-month period from EU VAT-registered suppliers to use in their business. Businesses at £90,000 or below, who may still register voluntarily - BUT a non-established taxable person must register REGARDLESS of turnover: if you and your business are based outside the UK and you supply any goods or services to the UK, or expect to in the next 30 days, registration is compulsory at any level, and the same condition blocks deregistration below £88,000. Businesses whose supplies are wholly or mainly zero-rated can apply for exemption from registration, and a non-established taxable person can only get that exemption if ALL its taxable supplies are zero-rated; separately, a business that goes over the threshold only temporarily can apply for a registration 'exception' - the exemption and the exception are different things and are easily confused. Note also that a new business cannot be used to stay under the line: where you already have a business, the COMBINED taxable turnover of both is tested.",
+   "from_when": "Unchanged since 1 April 2024, and confirmed unchanged for April 2026 and April 2027 at Budget 2026. The gov.uk registration guidance carries a last-modified date of 10 October 2024, consistent with no change since.",
    "automatic": false,
-   "how_to_claim": "Register online with HMRC within 30 days of the end of the month the test was breached."
+   "how_to_claim": "Register online with HMRC within 30 days of the end of the month the test was breached, or by the end of the 30-day period under the forward-look test."
   },
-  "notes": "ROLLING 12 months — any consecutive twelve, checked monthly. NOT the tax year, NOT the accounting year, NOT profit. Turnover is sales value before costs. Zero-rated sales count; exempt and out-of-scope sales do not. The forward-look test is the next 30 DAYS, so one large contract can trigger it.",
+  "notes": "ROLLING 12 months — any consecutive twelve, checked monthly. NOT the tax year, NOT the accounting year, NOT profit. Turnover is sales value before costs. Zero-rated sales count; exempt and out-of-scope sales do not. The forward-look test is the next 30 DAYS, so one large contract can trigger it. You must cancel within 30 days of ceasing to be eligible to be registered or you may be charged a penalty. URL NOTE, 1 December 2026: the previously stored source https://www.gov.uk/vat-registration/when-to-register now returns HTTP 301 to https://www.gov.uk/register-for-vat and serves identical content, so the 30-day rule is cited to /register-for-vat instead. No figure changed.",
   "used": [
    "2026-11-25"
   ]
@@ -837,8 +837,8 @@
  },
  {
   "id": "self-assessment-late-payment-penalties",
-  "verified": "2026-11-30",
-  "recheck_after": "2027-01-05",
+  "verified": "2026-12-01",
+  "recheck_after": "2026-12-18",
   "brands": [
    "bham",
    "en",
