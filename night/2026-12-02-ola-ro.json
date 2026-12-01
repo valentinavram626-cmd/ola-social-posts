@@ -1,0 +1,123 @@
+[
+ {
+  "id": "ola-ro-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gândul zilei",
+  "hero": "Decembrie arată cine a pus ordine din timp.",
+  "sub": "Nu trebuie să faci totul azi. Pune deoparte o oră pe săptămână pentru actele firmei și intri în ianuarie fără grabă. Atât e tot secretul.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Firma ta, un preț fix pe lună. Știi de la început cât plătești.",
+  "sub": "Contabilitate, salarii și declarații, într-un singur abonament lunar. Fără facturi-surpriză. Noi urmărim termenele, ca tu să nu ții minte datele.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Vrei să schimbi contabilul? Noi vorbim cu el, tu nu suni pe nimeni.",
+  "sub": "Scriem noi scrisoarea oficială către contabilul vechi, cerem actele firmei și le preluăm. Tu semnezi o dată și te întorci la treaba ta.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Prima discuție e gratuită și durează <em>30 de minute</em>.",
+  "sub": "Scrii pe WhatsApp și îți răspunde un om. Vorbim românește, ne uităm la firma ta și îți spunem limpede ce urmează. Birouri în Luton și Birmingham.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-05-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Primul an pe cont propriu? Spui la HMRC până pe <em>5 octombrie 2027</em>.",
+  "sub": "E termenul pentru anul fiscal care a început pe 6 aprilie 2026. Nu te reînregistrezi dacă ai depus deja Self Assessment anul trecut sau ai primit deja notificare să depui.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "<em>200 de lire</em> pentru iarna aceasta, și de obicei nu ceri nimic.",
+  "sub": "Winter Fuel Payment, pentru Anglia, Țara Galilor și Irlanda de Nord. În Scoția este altă plată. Dacă venitul tău trece 35.000 de lire, HMRC îi ia înapoi.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "<em>£18.40 pe săptămână</em> ca să acoperi un an lipsă. Nu merită mereu.",
+  "sub": "Sunt contribuțiile voluntare Class 3, pentru National Insurance. Nu cresc mereu pensia: dacă ai fost contracted out sau ai deja anii întregi, plătești degeaba. Verifici întâi.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma zilei",
+  "setup": "În decembrie clienții aduc cadouri. Unul mi-a adus o pungă.",
+  "punch": "Bonuri. Din 2023.",
+  "hook": "Fiecare an fiscal se închide cu actele lui. Bonurile vechi nu se mai mută pe anul acesta, oricât de frumos sunt legate.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma serii",
+  "setup": "Pe 30 ianuarie, la 11 noaptea, îmi sună telefonul.",
+  "punch": "„Crezi că mai apucăm?”",
+  "hook": "De obicei apucăm. Dar în ianuarie totul costă nervi. Trimite-ne actele în decembrie și dormi liniștit la final de lună.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Citatul serii",
+  "line": "În timp ce amânăm, viața trece în grabă.",
+  "attrib": "Seneca"
+ }
+]

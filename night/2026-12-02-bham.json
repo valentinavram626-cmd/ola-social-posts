@@ -1,0 +1,123 @@
+[
+ {
+  "id": "bham-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Thought of the day",
+  "hero": "December is quiet. That is when the good books get built.",
+  "sub": "The work you do in a slow week is the work nobody sees. It is also the reason January feels like an ordinary month instead of a scramble.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Come to Ola Accountancy",
+  "hero": "One fee a month, agreed up front. No invoice you did not expect.",
+  "sub": "You know what you pay before we start. Year end accounts, the company tax return and the questions you ring us about are all inside the fee.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Come to Ola Accountancy",
+  "hero": "Leaving your old accountant? We write the letter, not you.",
+  "sub": "We ask them in writing for your records and figures, then chase until they arrive. No awkward phone call from you. We keep an eye on the dates while it moves.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Come to Ola Accountancy",
+  "hero": "A free first chat, <em>30 minutes</em>, and a person who answers.",
+  "sub": "We are on Washwood Heath Road in Saltley, B8 1RB. Call in or message us. Bring last year's accounts if you have them and you will leave knowing where you stand.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-05-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Financial education with Ola Accountancy",
+  "hero": "Up to <em>100%</em> off your council tax, and nobody applies for you.",
+  "sub": "It is Council Tax Reduction and you ask your own council. People subject to immigration control are excluded by law, and each council sets its own income rules.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Financial education with Ola Accountancy",
+  "hero": "Your first home? You pay nothing on the first <em>£300,000</em>.",
+  "sub": "Over £500,000 you get none of it, and it is not tapered. Anyone who has ever owned a home anywhere in the world cannot claim, including whoever buys with you.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Financial education with Ola Accountancy",
+  "hero": "From <em>6 April 2024</em> you are taxed on money in, not invoices sent.",
+  "sub": "This is the cash basis and it now happens on its own. A limited company cannot use it, nor an LLP. For the older method you tick traditional accounting on your return.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Joke of the day",
+  "setup": "My accountant asked me for my business records.",
+  "punch": "So I handed him the glovebox.",
+  "hook": "A faded receipt still proves you spent the money. A lost one proves nothing. Photograph each one the day you get it.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Joke of the evening",
+  "setup": "I have been saying I will do it next week since July.",
+  "punch": "It is now December.",
+  "hook": "January does not move. Every week you wait, the same job costs you more evenings. Send us what you have and enjoy Christmas.",
+  "cta": "Message us on WhatsApp 0330 133 1886"
+ },
+ {
+  "id": "bham-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Evening quote",
+  "line": "The years teach much which the days never know.",
+  "attrib": "Ralph Waldo Emerson"
+ }
+]
