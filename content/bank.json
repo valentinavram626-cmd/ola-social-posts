@@ -469,7 +469,9 @@
    "how_to_claim": "Apply to your own council. It is not applied to the bill automatically."
   },
   "notes": "Not a single national scheme — Birmingham, Solihull, Sandwell, Dudley and Walsall genuinely differ. Never quote one council's rules as regional, and never state a national savings cut-off. Distinct from the Single Person Discount and the Disabled Band Reduction. Replaced Council Tax Benefit in 2013; never use the old name.",
-  "used": []
+  "used": [
+   "2026-12-01"
+  ]
  },
  {
   "id": "self-assessment-31-january-2027",
@@ -1049,7 +1051,9 @@
    "how_to_claim": "Use the 'Check how to register for Self Assessment' service on gov.uk to register and get a Unique Taxpayer Reference. gov.uk warns: 'If you tell HMRC after 5 October 2026, you could get a penalty.'"
   },
   "notes": "DATING WARNING for the content team: the gov.uk registration page is written dynamically around 'the previous tax year', and as read on 14 November 2026 it shows the 5 October 2026 deadline for 2025/26 — a date that has already passed. Copy should give the rule ('by 5 October following the end of the tax year') and the concrete 5 October 2027 date for 2026/27 rather than lifting the page's current year wording. Note also that gov.uk says only 'you could get a penalty' and does not quantify it; the percentages come from HMRC factsheet CC/FS11. The penalty is a percentage of the tax unpaid, not a fixed sum — do not present it as a flat fee. The gov.uk page's second registration trigger is worded against 'the tax year 2024 to 2025', which appears to lag the page's own 2025/26 framing; treat that detail as unreliable and do not reproduce the year.",
-  "used": []
+  "used": [
+   "2026-12-01"
+  ]
  },
  {
   "id": "vat-return-payment-deadlines",
@@ -2515,7 +2519,9 @@
    "how_to_claim": "Most eligible people get it automatically and receive a letter in October or November showing the amount. A claim is needed only if you do not get State Pension or one of the other listed benefits and either you have never had a Winter Fuel Payment before, or you have deferred your State Pension since your last one. Claims can be made by post from 21 September 2026 or by phone to the Winter Fuel Payment Centre from 19 October 2026, with a deadline of 31 March 2027. People with income over £35,000 can opt out instead of having it recovered."
   },
   "notes": "This is the area to be most careful with. Scotland: Winter Fuel Payment does not apply - GOV.UK states you cannot get it if you live in Scotland, where the devolved Pension Age Winter Heating Payment applies instead, so never present these amounts to a Scottish audience. Northern Ireland: unusually for a DWP benefit, Northern Ireland IS inside this scheme - the GOV.UK eligibility page lists England, Wales and Northern Ireland together. The £35,000 recovery rule is individual: GOV.UK says a partner's income does not count towards your total income, and recovery is usually through the PAYE tax code, or through Self Assessment where that applies; it cannot be repaid through Making Tax Digital software, so HMRC writes with the amount instead. Recheck set to 2027-01-15 because these rules and amounts have changed repeatedly in recent years and are winter-specific. RE-CHECKED 21 November 2026: the 21 to 27 September 2026 qualifying week, every amount band, the £35,000 clawback (individual income only) and the 31 March 2027 claim deadline all confirmed at primary source. Two cautions added today. First, the nidirect Northern Ireland page is STALE - it still shows winter 2023-24 amounts of £500/£600 - so never quote nidirect figures for this winter even though Northern Ireland is inside the GOV.UK scheme. Second, Scotland's Pension Age Winter Heating Payment pays DIFFERENT amounts (£211.15/£316.70 alone, £105.55/£158.35 in care) and is keyed on ages, not birth-date bands, so the two must never be mixed in one post. RE-CHECKED 26 November 2026 at the 'how much you'll get' page: every amount unchanged. The two MIXED date-of-birth couple cases were missing from this entry and have been added today - the amount is not the same for both people in a couple born either side of 28 September 1946, which is the easiest thing to get wrong in copy.",
-  "used": []
+  "used": [
+   "2026-12-01"
+  ]
  },
  {
   "id": "tax-free-childcare",
@@ -3789,7 +3795,9 @@
    "how_to_claim": "You must check your National Insurance record and State Pension forecast, confirm that paying will benefit you, and then pay. HMRC updates the record after payment — up to 5 working days through the State Pension forecast service, or up to 8 weeks by other payment methods. People who have lived or worked abroad must check what to do before paying, as a different route applies."
   },
   "notes": "Two warnings that belong in any copy on this. First, paying does not always help: gov.uk states plainly that 'voluntary contributions do not always increase your State Pension', for example where you were contracted out — so the forecast check comes before the payment, not after. Second, Class 2 at £3.65 a week is far cheaper than Class 3 at £18.40, so eligibility for Class 2 should be checked first. The normal limit is the past 6 tax years with a 5 April deadline; gov.uk gives 5 April 2032 for a 2025/26 gap, and no extended deadline is currently advertised. Deadline dates for individual earlier years beyond that one example were not stated at primary source, so only the 6-year rule and the 2025/26 date are reported here rather than a derived year-by-year table. The headline, verified 27 November 2026, is that paying can be money wasted — gov.uk says so in terms, and a post that says 'fill your gaps' without the contracted-out and already-full exclusions is misleading. gov.uk's standing instruction is to contact the Future Pension Centre first if below State Pension age, the Pension Service if at or over it, or the International Pension Centre if abroad, and confirm you will benefit BEFORE paying. '35 years' is only right for someone with no record before 6 April 2016, so write it as 'normally 35'. The extended window reaching back to 2006-07 closed on 5 April 2025 and only the 6-year rule now applies; gov.uk does not print the earliest currently-fillable year, so say 'broadly the last 6 years' rather than naming one. Old years are normally paid at the current rate, except Class 3 for the previous two tax years, paid at those years' rates. The self-employed with low profits should usually pay Class 2 at £3.65 rather than Class 3 at £18.40 — the wrong class costs about £767 more for a single year.",
-  "used": []
+  "used": [
+   "2026-12-01"
+  ]
  },
  {
   "id": "sa-paper-return-deadline-31-october",
@@ -4197,7 +4205,9 @@
    "how_to_claim": "Cash basis needs no claim - it applies automatically. To use traditional accruals accounting you must opt out: 'When you send your Self Assessment tax return you'll need to say that you've used traditional accounting.'"
   },
   "notes": "The reform flipped the default. Before 2024-25 you elected into cash basis; now you elect out of it, and the election is made by ticking the traditional accounting box on the return. That means a business whose adviser does nothing has silently moved onto cash basis. Three restrictions people still quote that no longer exist: the £150,000 entry threshold, the £300,000 exit threshold, and the £500 cap on interest deductions - all removed. The loss position also improved: cash basis losses can now be set against general income of the same year or carried back under the usual loss relief rules, rather than only being carried forward. Accruals still earns its keep for businesses with high stock, significant debtors and creditors, or lenders who want proper accounts - gov.uk itself points complex businesses and those needing finance that way. Nation differences: none. Commonly confused with: Making Tax Digital for Income Tax, a separate reporting obligation; the property income cash basis for landlords, which is a different regime; and simplified expenses (flat rates), which is an independent choice you can make whether you use cash basis or accruals.",
-  "used": []
+  "used": [
+   "2026-12-01"
+  ]
  },
  {
   "id": "simplified-expenses-flat-rates",
@@ -5944,7 +5954,9 @@
    "how_to_claim": "An SDLT return must be filed and the tax paid within 14 days of completion - usually done by the conveyancer or solicitor. First Time Buyers' Relief is not given automatically: it must be claimed on the SDLT return."
   },
   "notes": "Scotland charges Land and Buildings Transaction Tax and Wales charges Land Transaction Tax instead, with their own bands and their own first-time-buyer rules - never state these figures as UK-wide. Commonly confused: on 1 April 2025 the nil-rate band dropped back from £250,000 to £125,000 and the First Time Buyers' Relief price cap dropped back from £625,000 to £500,000, so pre-April-2025 figures still circulating are wrong. Relief is all-or-nothing at £500,000, not tapered. The 2% non-UK resident surcharge and the 5% additional-dwellings surcharge stack on top of the standard rates. Separately, from 1 May 2026 no SDLT is payable on the net present value of rent under an assured tenancy.",
-  "used": []
+  "used": [
+   "2026-12-01"
+  ]
  },
  {
   "id": "sdlt-higher-rates-additional-dwellings",
