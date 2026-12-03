@@ -38,7 +38,8 @@
   },
   "notes": "The claim is made by the lower earner, not the higher — the commonest error. Scotland: the test is the Scottish band, so a Scot on £46,000 does NOT qualify while someone on £46,000 in England does. No Budget 2026 change. RE-CHECKED 21 November 2026: £1,260, up to £252 and backdating to 6 April 2022 all confirmed at primary source, as are the Scottish band limits. No Budget 2026 change found. Keep the wording 'up to £252 a year' - the gov.uk page does not label £252 as a 2026-27 figure, and its worked example shows a £214 saving for one couple, so a flat '£252 this year' claim is not page-verified. Verified 27 November 2026. Two things must not be published. Do not reuse HMRC's 'up to £1,242 backdated' line — it dates from August 2022, no longer matches the window, and gov.uk publishes no combined five-year total; the current backdating reach is to 2022-23. And do not repeat the widely circulated claim that a couple can end up worse off where the lower earner's income sits just under the Personal Allowance: that is not stated at primary source and is unverified. The strongest angle is the nation difference — a Scottish couple whose higher earner is on £46,000 cannot claim, while the identical couple in England can, because the Scottish band stops at £43,662. The other real-world failure is that the claim renews automatically every year until cancelled, so a couple whose circumstances change must cancel it or risk an underpayment.",
   "used": [
-   "2026-11-20"
+   "2026-11-20",
+   "2026-12-04"
   ]
  },
  {
@@ -3763,7 +3764,9 @@
    "how_to_claim": "nothing to claim; interest is charged or paid automatically by operation of law"
   },
   "notes": "This is an INCREASE, not a cut. Base rate went up from 3.75% to 4.00% on 5 November 2026, so HMRC's charges rose. Anyone working from a pre-November note has both the wrong number and the wrong direction. Two effective dates come out of the one decision and swapping them is the easiest error here. The spread is wide: 8.00% charged against 3.00% paid. This entry moves on every Bank Rate change, so it must be re-checked after each MPC announcement. RECHECK TIMING: the 17 December 2026 MPC decision is a JANUARY problem, not a December one. On the November precedent HMRC published new rates the day after the decision, effective ~11 days later for quarterly instalments and ~19 days later for everything else - so a 17 December move lands around 28 December 2026 and 5 January 2027, inside the 31 January peak. Base rate 4.00% confirmed at bankofengland.co.uk on 30 November 2026 ('Current Bank Rate 4%', next due 17 December 2026); the MPC meeting ended 4 November and the decision was announced 5 November.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "voluntary-national-insurance-class-3",
@@ -4393,7 +4396,9 @@
    "how_to_claim": "Appeal online through HMRC's appeal service, or download and post form SA370 (SA371 for partnerships). Have ready the date the penalty was issued, the date you filed, the date you paid, and the details of your reasonable excuse. If HMRC refuses, ask for a review of the decision."
   },
   "notes": "Two things decide most appeals. First, the excuse has to explain the whole period of lateness, not just the deadline week - and HMRC expects you to have filed or paid as soon as you were able once the obstacle passed. Second, several of the accepted excuses are narrower than they sound: 'computer or software failure' means failure while you were preparing the return, not a laptop that died in November; 'relying on someone else' is accepted on the gov.uk list but HMRC still looks at whether you took reasonable care in choosing and chasing them. Pay the penalty while you appeal if you can - if the appeal fails, interest runs from the original due date, and if it succeeds HMRC repays you with interest. A separate and often better route: if you never needed to file at all, ask HMRC to cancel the penalty and withdraw the return requirement rather than appealing on excuse grounds. Nation differences: none. Commonly confused with: Time to Pay, which deals with inability to pay rather than cancelling a penalty (and note that having no money is expressly not a reasonable excuse); special reduction, a separate HMRC discretion; and the First-tier Tribunal, which is the next stage only after HMRC's own review.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "shared-parental-leave-and-pay-2026-27",
@@ -5806,7 +5811,9 @@
    "how_to_claim": "Nothing to claim. The retailer applies the zero rate at the till, so the customer pays no VAT. The onus is on the supplier to satisfy the four conditions and to be able to evidence the size and 'held out for sale' tests; larger-than-standard sizes require HMRC's written agreement in advance under section 4.2.1."
   },
   "notes": "The test is the design and marketing of the garment, not the age of the actual wearer - an adult can buy a zero-rated child-size garment, and a large 13-year-old buying an adult-size garment pays VAT. Sections 5.1 and 5.2 frame it as suitability plus 'held out for sale', and the notice does not make the wearer's real age relevant. Protective equipment is often wrongly assumed to be excluded: cycle helmets are zero-rated irrespective of size, other helmets such as skateboarding or ice hockey qualify up to 59cm if designed and marketed exclusively for children, and riding hats qualify up to size 6 3/4 (sections 2.2, 4.2, 4.4.1). Sports footwear such as ice and roller skating boots, studded football boots and ballet shoes counts as footwear and simply has to meet the size test in section 4.3 (section 2.3). Hire is often missed: hire of a zero-rated item can be zero-rated, including nappy hire, and skate and bowling shoe hire follows the footwear size criteria, but where a single admission price includes footwear a single-or-multiple-supply analysis is needed (section 9.3). School uniforms need an agreement with a school that is exclusively for pupils under 14 (section 6.1). Elasticated waistbands are measured at full stretch, and garments with no fastening can be zero-rated up to a stretched waist of 85cm for boys or 90cm for girls (section 4.2 footnote). Commonly confused with VAT on children's car seats (reduced rate, separate rules) and with children's food. No nation differences.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "vat-partial-exemption-de-minimis",
@@ -9193,7 +9200,9 @@
    "how_to_claim": "For 2025-26 and the three years before it, claim through the Self Assessment return or a P87 claim. For 2026-27 there is nothing to claim: the route is to ask the employer to reimburse instead, within the £6 a week / £26 a month exemption."
   },
   "notes": "This is the single most common January question that now has a different answer from last year. The £6 a week claim is dead for 2026-27 but alive for the four earlier years, and a backdated claim for 2022-23 must reach HMRC by 5 April 2027 before that year falls out of time - so this January is the last practical window for it. Do not confuse the two £6s: the employee DEDUCTION has gone, the employer REIMBURSEMENT exemption has not. Also note the relief was always worth only tax at the claimant's rate - £6 a week claimed at 20% was about £62 a year, not £312 - which is why the figure clients quote from social media is usually wrong by a factor of five. Scottish and Welsh taxpayers: the relief that has been withdrawn was given at their own income tax rates, so a Scottish higher or advanced rate taxpayer loses slightly more than an English one; the employer exemption amounts are identical across the UK.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "corporation-tax-telling-hmrc-company-active-three-months",
@@ -13613,7 +13622,9 @@
    "how_to_claim": "Nothing to claim. The employer reports the car benefit on P11D, or payrolls it, from the relevant date. For capital allowances the business must follow the car rules."
   },
   "notes": "Double cab pickups with a payload under 1 tonne were already treated as cars. Vehicle Excise Duty is unchanged by this. The VAT definition of a car no longer decides the income tax question. Nation scope is inferred from the taxes concerned, not stated on the pages read.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "van-benefit-charge-and-van-fuel-benefit",
