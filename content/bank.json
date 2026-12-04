@@ -2583,6 +2583,78 @@
     "what": "deadline to make a claim for winter 2026 to 2027 where a claim is needed",
     "source": "https://www.gov.uk/winter-fuel-payment/how-to-claim",
     "read": "2026-12-04"
+   },
+   {
+    "value": "between £100 and £300",
+    "what": "overall range of Winter Fuel Payment for winter 2026 to 2027",
+    "source": "https://www.gov.uk/winter-fuel-payment",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "£200",
+    "what": "born 28 September 1946 to 27 June 1960, living alone or with no one else eligible",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "£300",
+    "what": "born before 28 September 1946, living alone or with no one else eligible",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "£100 each",
+    "what": "two eligible people living together, both born 28 September 1946 to 27 June 1960, neither getting Pension Credit, Universal Credit or income-related ESA",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "£150 each",
+    "what": "two eligible people living together, both born before 28 September 1946, neither getting Pension Credit, Universal Credit or income-related ESA",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "£100 (born 28 September 1946 to 27 June 1960) or £150 (born before 28 September 1946)",
+    "what": "care home residents who are eligible",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "£200 (both born 28 September 1946 to 27 June 1960) or £300 (one or both born before 28 September 1946)",
+    "what": "paid to one of a couple living together who jointly claim Pension Credit, Universal Credit or income-related ESA",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "born on or before 27 June 1960",
+    "what": "date of birth condition for winter 2026 to 2027",
+    "source": "https://www.gov.uk/winter-fuel-payment/eligibility",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "21 to 27 September 2026",
+    "what": "qualifying week for winter 2026 to 2027",
+    "source": "https://www.gov.uk/winter-fuel-payment/eligibility",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "over £35,000",
+    "what": "total income level above which HMRC takes the Winter Fuel Payment back; a partner's income does not count towards your total",
+    "source": "https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000",
+    "read": "2026-11-14"
+   },
+   {
+    "value": "£100",
+    "what": "Two eligible people living together, where YOU were born between 28 September 1946 and 27 June 1960 but the person you live with was born before 28 September 1946, and neither of you gets Pension Credit, Universal Credit or income-related ESA",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-11-26"
+   },
+   {
+    "value": "£200",
+    "what": "Two eligible people living together, where YOU were born before 28 September 1946 but the person you live with was born between 28 September 1946 and 27 June 1960, and neither of you gets Pension Credit, Universal Credit or income-related ESA",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-11-26"
    }
   ],
   "scope": {
@@ -2593,7 +2665,7 @@
    "automatic": true,
    "how_to_claim": "most people are paid automatically, including those on State Pension or Pension Credit, and get a letter in October or November. A claim is needed only by people on none of the listed benefits who have either never had the payment or have deferred their State Pension since their last payment"
   },
-  "notes": "CORRECTED 4 December 2026. The previous entry gave a flat £200 for anyone born 28 September 1946 to 27 June 1960, which is wrong for a large group: that figure only holds for someone living alone or on a qualifying benefit. The same person living with another eligible person and claiming no qualifying benefit gets £100, and in a care home gets £100. There are five amounts in play - £100, £150, £200, £300 and the care home rates - and the previous entry omitted the £150 band entirely. Recovery: for income over £35,000 HMRC usually collects through the tax code, or through the Self Assessment bill as a Winter Fuel Payment charge for anyone in Self Assessment. If you do not opt out, HMRC changes the code again in April 2027 to collect the 2026 payment and the 2027 payment in advance, so two years can land in one code. Scotland does NOT have the Winter Fuel Payment - Scottish residents get Pension Age Winter Heating Payment from Social Security Scotland instead, so Scottish clients must be pointed there. Northern Ireland IS included in the gov.uk scheme.",
+  "notes": "CORRECTED 4 December 2026. The previous entry gave a flat £200 for anyone born 28 September 1946 to 27 June 1960, which is wrong for a large group: that figure only holds for someone living alone or on a qualifying benefit. The same person living with another eligible person and claiming no qualifying benefit gets £100, and in a care home gets £100. There are five amounts in play - £100, £150, £200, £300 and the care home rates - and the previous entry omitted the £150 band entirely. Recovery: for income over £35,000 HMRC usually collects through the tax code, or through the Self Assessment bill as a Winter Fuel Payment charge for anyone in Self Assessment. If you do not opt out, HMRC changes the code again in April 2027 to collect the 2026 payment and the 2027 payment in advance, so two years can land in one code. Scotland does NOT have the Winter Fuel Payment - Scottish residents get Pension Age Winter Heating Payment from Social Security Scotland instead, so Scottish clients must be pointed there. Northern Ireland IS included in the gov.uk scheme. Read-back note, 4 December 2026: the earlier entry already carried the £150 band, the care home rates and the £35,000 recovery, contrary to the re-verification summary that prompted this edit. Those figures have been restored alongside the corrected set, so nothing verified was lost. The substantive correction stands: a flat £200 for anyone born 28 September 1946 to 27 June 1960 is wrong unless they live alone or get a qualifying benefit.",
   "used": [
    "2026-12-01"
   ]
@@ -7082,7 +7154,7 @@
  {
   "id": "vat-zero-rate-domestic-electricity-great-britain",
   "verified": "2026-12-04",
-  "recheck_after": "2027-02-15",
+  "recheck_after": "2026-12-04",
   "brands": [
    "bham",
    "en",
@@ -7114,6 +7186,54 @@
     "what": "the rate that applied before, and that continues to apply in Northern Ireland throughout",
     "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-10-2026-temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain",
     "read": "2026-12-04"
+   },
+   {
+    "value": "0%",
+    "what": "VAT rate on qualifying domestic electricity in Great Britain during the relief period",
+    "source": "https://www.gov.uk/government/publications/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-in-great-britain-for-domestic-electricity",
+    "read": "2026-11-16"
+   },
+   {
+    "value": "5%",
+    "what": "The reduced rate that applied before, and that qualifying electricity reverts to when the zero rate ends",
+    "source": "https://www.gov.uk/government/publications/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-in-great-britain-for-domestic-electricity",
+    "read": "2026-11-16"
+   },
+   {
+    "value": "5%",
+    "what": "VAT rate on qualifying domestic electricity in Northern Ireland, which keeps the reduced rate and does not get the zero rate",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-10-2026-temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain",
+    "read": "2026-11-16"
+   },
+   {
+    "value": "1 October 2026",
+    "what": "Date the zero rate started",
+    "source": "https://www.gov.uk/government/publications/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-in-great-britain-for-domestic-electricity",
+    "read": "2026-11-16"
+   },
+   {
+    "value": "31 March 2027",
+    "what": "End date of the zero rate as set out in the published tax information and impact note, with electricity returning to 5% on 1 April 2027",
+    "source": "https://www.gov.uk/government/publications/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-in-great-britain-for-domestic-electricity",
+    "read": "2026-11-16"
+   },
+   {
+    "value": "July 2027",
+    "what": "Extended end date announced at Budget 2026 in the government's energy bills factsheet",
+    "source": "https://www.gov.uk/government/news/what-the-autumn-budget-2026-means-for-your-energy-bills",
+    "read": "2026-11-16"
+   },
+   {
+    "value": "£45 a year",
+    "what": "Average household saving from the VAT cut, per the Budget 2026 energy bills factsheet",
+    "source": "https://www.gov.uk/government/news/what-the-autumn-budget-2026-means-for-your-energy-bills",
+    "read": "2026-11-16"
+   },
+   {
+    "value": "around 100",
+    "what": "Electricity suppliers affected",
+    "source": "https://www.gov.uk/government/publications/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-in-great-britain-for-domestic-electricity",
+    "read": "2026-11-16"
    }
   ],
   "scope": {
@@ -7124,7 +7244,7 @@
    "automatic": true,
    "how_to_claim": "nothing to claim - the supplier applies it at billing"
   },
-  "notes": "CORRECTED 4 December 2026: the previous entry carried NO dates, which made it unusable and, from 1 April 2027, actively wrong. The relief runs 1 October 2026 to 31 March 2027, Great Britain only, with Northern Ireland staying at 5% throughout and gas excluded everywhere. This is the sharpest nation split in the bank's VAT entries. Note that TWO separate reliefs both end on 31 March 2027 - this one and the zero rate on energy-saving materials - and January to March content must not conflate them.",
+  "notes": "DO NOT PUBLISH UNTIL RESOLVED - quarantined 4 December 2026 by setting recheck_after to today, which makes this entry unavailable to the evening run. This entry holds TWO CONFLICTING end dates, both previously read at primary source: 31 March 2027, per Revenue and Customs Brief 10 (2026) and the Value Added Tax (Supplies of Domestic Electricity) Order 2026, SI 2026/987; and an extended end date of July 2027 announced at Budget 2026 in the government's energy documents. The 4 December re-verification read the Brief and the SI and found 31 March 2027, but did not open the Budget 2026 energy document, so the extension is neither confirmed nor disproved. Until someone reads both and establishes which governs, no copy may state an end date. What is NOT in doubt: the relief started 1 October 2026, it is 0% in Great Britain only, Northern Ireland stays at 5% throughout, and gas is excluded everywhere.",
   "used": []
  },
  {
@@ -16683,6 +16803,78 @@
     "what": "when the reforms come into force",
     "source": "https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform",
     "read": "2026-12-04"
+   },
+   {
+    "value": "£428",
+    "what": "Current figure - the amount a year off water bills that WaterSure customers get, per gov.uk's 27 November 2026 release. This is the number to lead with",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "around 300,000 households",
+    "what": "Households WaterSure already supports, per the 27 November 2026 release",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "up to 250,000 more households",
+    "what": "Additional households to be identified and contacted using DWP data sharing under the WaterSure expansion",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "fewer than half",
+    "what": "Share of eligible households currently claiming WaterSure - the reason the scheme is being expanded",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-30"
+   },
+   {
+    "value": "the company's average household bill",
+    "what": "The WaterSure cap in law - charges must be based on the water or sewerage undertaker's average charges for household consumers, and adjusted at the end of the entitlement period so the total does not exceed what the consumer would have paid without applying; regulation 3(1), SI 2015/365",
+    "source": "https://www.legislation.gov.uk/uksi/2015/365",
+    "read": "2026-11-25"
+   },
+   {
+    "value": "3 or more children under 19",
+    "what": "Child benefit route to eligibility - the qualifying person must be entitled to child benefit for three or more children under 19 who reside in the premises; regulation 2(2)(a)",
+    "source": "https://www.legislation.gov.uk/uksi/2015/365",
+    "read": "2026-11-25"
+   },
+   {
+    "value": "12 months",
+    "what": "Length of a WaterSure entitlement period - it begins when the consumer applies and ends 12 months later, so it must be renewed annually; regulation 3(4)",
+    "source": "https://www.legislation.gov.uk/uksi/2015/365",
+    "read": "2026-11-25"
+   },
+   {
+    "value": "£325",
+    "what": "SUPERSEDED - average annual bill reduction received by WaterSure customers in 2024/25. Do not lead with this: gov.uk's 27 November 2026 release now states £428 a year",
+    "source": "https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform",
+    "read": "2026-11-25"
+   },
+   {
+    "value": "260,000 households",
+    "what": "SUPERSEDED - households that received a WaterSure discount in 2024/25. gov.uk's 27 November 2026 release now states around 300,000 households already supported",
+    "source": "https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform",
+    "read": "2026-11-25"
+   },
+   {
+    "value": "£639",
+    "what": "Forecast average household water bill for 2026/27, a 5% rise, against £603 in 2025/26; the average pre-WaterSure bill for WaterSure households is around £890",
+    "source": "https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform",
+    "read": "2026-11-25"
+   },
+   {
+    "value": "£25,745",
+    "what": "Maximum household income being introduced as a WaterSure eligibility condition by reforms coming into force in early 2027, set in line with the average household receiving Universal Credit",
+    "source": "https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform",
+    "read": "2026-11-25"
+   },
+   {
+    "value": "up to 250,000 households",
+    "what": "Households already eligible for WaterSure but not claiming, which water companies are to contact using DWP data under the 27 November 2026 announcement - these are existing entitlements going unclaimed, NOT a new entitlement",
+    "source": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
+    "read": "2026-11-29"
    }
   ],
   "scope": {
@@ -16693,7 +16885,7 @@
    "automatic": false,
    "how_to_claim": "apply annually to your own water company. From the reform, water companies will also proactively contact households identified from Department for Work and Pensions data"
   },
-  "notes": "CORRECTED 4 December 2026: the SOURCE on the previous entry was wrong. It cited a 2015 statutory instrument, which cannot carry a 2026 figure, and that citation has been removed. The £428 figure itself is sound and is on gov.uk in Defra's press release of 27 November 2026. Two cautions: £428 is the headline post-reform saving, whereas Defra's own earlier release puts the average existing-recipient reduction at £325 on 2024-25 figures plus up to £100 from the reform, so present £428 as the post-reform figure and not as today's saving; and the November release gives no start date or exclusion list, which come from the March 2026 release. England mandatory and Wales voluntary, so a Welsh household's water company may or may not offer the reformed terms. Scotland has no WaterSure, as water charges there run through council tax with a separate reduction scheme, and Northern Ireland has no domestic water charging at all.",
+  "notes": "CORRECTED 4 December 2026: the SOURCE on the previous entry was wrong. It cited a 2015 statutory instrument, which cannot carry a 2026 figure, and that citation has been removed. The £428 figure itself is sound and is on gov.uk in Defra's press release of 27 November 2026. Two cautions: £428 is the headline post-reform saving, whereas Defra's own earlier release puts the average existing-recipient reduction at £325 on 2024-25 figures plus up to £100 from the reform, so present £428 as the post-reform figure and not as today's saving; and the November release gives no start date or exclusion list, which come from the March 2026 release. England mandatory and Wales voluntary, so a Welsh household's water company may or may not offer the reformed terms. Scotland has no WaterSure, as water charges there run through council tax with a separate reduction scheme, and Northern Ireland has no domestic water charging at all. Read-back note, 4 December 2026: the earlier entry's figures have been RESTORED alongside the corrections. Only the wrong 2015 statutory instrument citation was the problem; the surrounding detail - the 12-month entitlement period, the three-or-more-children-under-19 route, the statutory cap at the company's average household bill, the £25,745 income ceiling and the forecast average bill - was sound and is kept.",
   "used": []
  },
  {
