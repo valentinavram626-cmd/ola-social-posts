@@ -11204,7 +11204,9 @@
    "how_to_claim": "Select the option on the import declaration, VAT number in Data Element 3/40. Then take the figures for boxes 1 and 4 from the online monthly postponed import VAT statement, available through the Customs Declaration Service financial dashboard. If you delayed your import declaration and have no statement you must ESTIMATE the amount and adjust on the next return."
   },
   "notes": "The Northern Ireland boundary is the thing to state precisely: postponed VAT accounting covers goods into Great Britain from outside the UK, and goods into Northern Ireland from OUTSIDE the UK AND EU — movements between Northern Ireland and the EU are a separate regime. The most common stale claim in third-party material is that postponed VAT accounting is mandatory for delayed or simplified customs declarations: the current gov.uk page contains no mandatory triggers, and that section was removed on 9 June 2025. Two practical traps: the choice cannot be changed once the declaration is submitted; and if a freight forwarder imports on your behalf you must tell them IN WRITING. This is not the same as a duty deferment account, and not the same as a C79 import VAT certificate.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "specified-adult-childcare-credits",
@@ -13144,7 +13146,9 @@
    "how_to_claim": "Nothing to claim — the digital record-keeping and digital link duties apply automatically. Exemption is the opposite: it must be claimed. Notice 700/22 s2.4 — \"To make a claim for exemption, contact VAT: general enquiries\"; HMRC decides and \"You'll always receive our decision in writing.\" You must keep filing as usual while waiting for a decision or an appeal outcome (s2.4). HMRC's route for this is its 'Applying for an exemption from Making Tax Digital for VAT' guidance: https://www.gov.uk/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat"
   },
   "notes": "The usual trap is the spreadsheet. A spreadsheet is allowed and can be part of functional compatible software (Notice 700/22 s3.2), but once data is in the software that maintains your electronic account, every later transfer, recapture or modification of that data must travel by digital link (s3.2.1). Retyping figures, writing invoice details in a ledger and keying them in again, or copy-pasting a VAT total between two workbooks all break the chain. Linked cells (a formula in one sheet mirroring another) do not. Emailing a spreadsheet so it can be imported, or handing over a pen drive, are both accepted — the test is whether a human has to move the data by hand, not whether the internet is involved. Two further distinctions: MTD does not change what records you must keep for VAT generally (Notice 700/21), only which of them must be digital and linked, and it does not shorten the 6-year retention period, which still bites after deregistration. Note also that VAT Notice 700/22 was last updated 1 April 2022, so the notice itself does not state the commencement date — that is in SI 2021/986. MTD for VAT is UK-wide; it is a record-keeping and filing regime, not a goods rule, so the Windsor Framework does not bear on it.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "vat-business-gifts-and-samples",
@@ -21358,7 +21362,9 @@
    "how_to_claim": "Not a claim - a charge the driver must pay. Check the vehicle and pay through the government's Clean Air Zone service at gov.uk (vehicle checker and payment), from 6 days before travel to 6 days after. No alert is sent on entering the zone; paying on time is the driver's responsibility. Exemption permit rounds have been run by the council - check brumbreathes.co.uk for what is currently open."
   },
   "notes": "Charges confirmed on Birmingham City Council's own Clean Air Zone site (brumbreathes.co.uk, the council site gov.uk links to). Zone class, compliance standards and the national exemption list confirmed on gov.uk. Charges have been £8/£50 since launch. The council's own charges page does not restate the Euro standards, so those come from the gov.uk national Clean Air Zone guidance (last updated 12 February 2026). Birmingham does not appear to charge motorcycles; gov.uk notes a Class D authority MAY include them but this was not confirmed either way on the council site, so do not state it. The council's local exemption permits announced at launch (residents, workers earning under £30,000, commercial vehicles registered in the zone, Section 19/22 community transport) were time-limited to one or two years from launch and must not be presented as currently open - the 2021 council news article carrying those figures is historic. STRICTLY a bham subject: it is one city in England, so do not tag it en or ola and do not write it for a national audience.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "eco4-energy-company-obligation",
@@ -22301,7 +22307,9 @@
    "how_to_claim": "apply to Luton Borough Council. For non-passported working-age applicants the reduction steps down through income bands as weekly excess income rises, with Band 1 giving the full 80%"
   },
   "notes": "Birmingham and Luton land on the same 80% cap and the same £16,000 capital limit by completely different mechanisms - Birmingham through protected classes with a 20% minimum payment, Luton through a banded excess-income grid. For a Romanian-speaking audience the two rules most likely to catch recent arrivals are the immigration-control exclusion and the treated-as-not-being-in-Great-Britain habitual residence test, and the European social charter carve-out is the exception worth naming. Luton also runs a separate council tax hardship fund. Pension-age Council Tax Reduction is set nationally. Northern Ireland has domestic rates, not council tax.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "council-tax-empty-property-premium-and-exceptions-england",
@@ -22653,7 +22661,9 @@
    "how_to_claim": "choose a method on the gov.uk payment page; the reference is your UTR followed by K; cheques are payable to HM Revenue and Customs only"
   },
   "notes": "The weekend and bank holiday rule - that payment must reach HMRC by the last working day before - does NOT apply to Faster Payments or to debit and credit card payments. A branch payment counts as made on the day you pay rather than the day HMRC receives it, but only if you pay Monday to Friday. The corporate card charge is a fee, not interest, and is never refunded even if the tax is later repaid. No nation differences.",
-  "used": []
+  "used": [
+   "2026-12-04"
+  ]
  },
  {
   "id": "self-assessment-repayments-and-refunds",
