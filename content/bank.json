@@ -39,7 +39,8 @@
   "notes": "The claim is made by the lower earner, not the higher — the commonest error. Scotland: the test is the Scottish band, so a Scot on £46,000 does NOT qualify while someone on £46,000 in England does. No Budget 2026 change. RE-CHECKED 21 November 2026: £1,260, up to £252 and backdating to 6 April 2022 all confirmed at primary source, as are the Scottish band limits. No Budget 2026 change found. Keep the wording 'up to £252 a year' - the gov.uk page does not label £252 as a 2026-27 figure, and its worked example shows a £214 saving for one couple, so a flat '£252 this year' claim is not page-verified. Verified 27 November 2026. Two things must not be published. Do not reuse HMRC's 'up to £1,242 backdated' line — it dates from August 2022, no longer matches the window, and gov.uk publishes no combined five-year total; the current backdating reach is to 2022-23. And do not repeat the widely circulated claim that a couple can end up worse off where the lower earner's income sits just under the Personal Allowance: that is not stated at primary source and is unverified. The strongest angle is the nation difference — a Scottish couple whose higher earner is on £46,000 cannot claim, while the identical couple in England can, because the Scottish band stops at £43,662. The other real-world failure is that the claim renews automatically every year until cancelled, so a couple whose circumstances change must cancel it or risk an underpayment.",
   "used": [
    "2026-11-20",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ]
  },
  {
@@ -3640,7 +3641,9 @@
    "how_to_claim": "You must open an ISA with a provider and pay money in; the allowance is per tax year and cannot be carried forward. The Lifetime ISA bonus is added by the provider on payments made, with no separate claim by the saver."
   },
   "notes": "There is NO separate cash ISA limit, for 2026-27 or from 6 April 2027. The gov.uk ISA guidance gives only the single £20,000 overall figure. DO NOT PUBLISH A CASH ISA CUT: the £12,000 cash limit and the associated anti-circumvention rules announced at Autumn Budget 2025 (including the restrictions on transfers into cash ISAs and the flat 22% charge on interest on cash held in non-cash ISAs) WILL NOT TAKE EFFECT, and the regulations that introduced them are to be revoked. Budget 2026 on 28 October 2026 dropped that measure: 'the government has decided not to reduce the cash ISA limit, so that it remains at £20,000', and HMRC Tax-free savings newsletter 24 (published 29 October 2026) confirms the £20,000 annual cash ISA limit is retained from 6 April 2027 and the amending regulations will be revoked. RE-VERIFIED 26 November 2026 at newsletter 24, read today: £20,000 retained, plus two additions now in this entry - the Lifetime ISA withdrawal charge is 20% rather than 25% for first-time purchases above the £450,000 cap from 29 October 2026, and the rates of Income Tax on savings income rise to 24/44/49 from 6 April 2027. A further measure is announced but far off and should not be presented as available: a First Time Buyer ISA from April 2029 replacing the Lifetime ISA for new savers. CORRECTION HISTORY: this entry carried a £12,000 cash ISA limit from 6 April 2027 until 19 November 2026, when it was corrected; the superseded wording was removed entirely on 26 November 2026 because it still sat in these notes alongside the correction and could have been published.",
-  "used": []
+  "used": [
+   "2026-12-05"
+  ]
  },
  {
   "id": "starting-rate-for-savings",
@@ -14771,7 +14774,9 @@
    "nation_note": "Scotland pays the Pension Age Winter Heating Payment instead of the Winter Fuel Payment; HMRC treats both the same way for this purpose."
   },
   "notes": "Source is HMRC Agent Update issue 149, published 19 November 2026. This is the REPORTING side, not the payment itself: the payment is made automatically by DWP or Social Security Scotland, and this entry is about getting it onto the tax return where income exceeded £35,000. The trap HMRC flags is that the pre-population is not reliable - if the charge is missing from the online return the filer must add it, and an omission is an inaccurate return. The £35,000 is tested on TOTAL income for the year, from all sources, not on pension income alone. Recheck after 31 January 2027 and again for the 2026-27 return, when the £35,000 threshold could be uprated. Do NOT let this cross-contaminate High Income Child Benefit Charge copy: there the HIGHER earner in a couple pays; here a partner's income is irrelevant. HMRC may collect two years at once through the tax code - a tax code changing in January 2027 to start collecting the 2026 payment means roughly £30 to £33 more tax a month where the payment is £200 in both years. Opting out is available.",
-  "used": []
+  "used": [
+   "2026-12-05"
+  ]
  },
  {
   "id": "companies-house-identity-verification-enforcement-march-2027",
@@ -18018,7 +18023,9 @@
    "how_to_claim": "Nothing happens automatically. The landlord must create and maintain an active landlord entry for themselves and an active dwelling entry for each let property on the Private Rented Sector Database, pay the entry fee set under section 81, and keep the entries updated. From the region's Schedule 3 date that is a legal duty, backed by the financial penalties in section 91 and the offences in section 92"
   },
   "notes": "This is law, not a proposal — S.I. 2026/1231 was made on 24 November 2026 and is the fourth commencement instrument under the Renters' Rights Act 2025. The easiest error is to treat it as a single national start date: there are TWO separate regional timetables and they are nine months apart at the ends. Schedule 2 is when the database can accept entries for that region; Schedule 3 is when the landlord's own duty to hold active entries starts, three months later in each case. Copy must not say landlords 'must register from 15 December 2026' — on that date the West Midlands part of the database merely opens; the West Midlands duty starts 15 March 2027. The second easiest error is the region map: Schedule 1 defines 'West Midlands' widely, taking in Herefordshire, Shropshire, Staffordshire, Stoke-on-Trent, Telford and Wrekin, Warwickshire and Worcestershire as well as the seven metropolitan councils, and it fixes the council areas as they existed on 15 December 2026. Luton is in the 'East of England' region, not the South East or East Midlands — a month behind the West Midlands on the database and a month behind on the duty. Do not state a penalty amount: these Regulations commence sections 91 and 92 but do not themselves set any figure, and no penalty figure was verified for this entry. Do not say the database 'bans advertising' — reg 2(2) commences section 82(3) only, which the Regulations head 'restriction on letting dwellings' and the explanatory note describes as the duty to ensure active landlord and dwelling entries exist and are kept updated. England only; never present this as UK-wide. REGION TRAP: the West Midlands region is fourteen councils, not the seven metropolitan boroughs - a landlord in Shrewsbury, Stafford, Stoke, Telford, Warwick, Worcester or Hereford has NO longer than a Birmingham landlord. LUTON is in the East of England region (database opens 15 January 2027, landlord duty 15 April 2027), not the West Midlands. SI 2026/1231 commences the dates only; HOW the database works - fees, what an entry must contain, letting agents - is in the separate Private Rented Sector Database Regulations 2026, SI 2026/1246, made the same day.",
-  "used": []
+  "used": [
+   "2026-12-05"
+  ]
  },
  {
   "id": "non-domestic-rating-ev-charging-point-relief-wales-2027",
@@ -18465,7 +18472,9 @@
    "how_to_claim": "Nothing to claim - this is a duty on the employer. A worker enforces it by giving the employer a written production notice naming the period; the employer must give reasonable notice of the place and time and produce the records within 14 days, at the worker's place of work or another reasonable or agreed place, and the worker may inspect, examine and copy them and may bring someone with them if the notice says so."
   },
   "notes": "Why this is worth a post in the window: clients clearing down their books over Christmas and New Year routinely bin payroll paperwork at year end, and the minimum wage retention period is six years, not three - it was doubled on 1 April 2021 and plenty of payroll habits never caught up. It is also a different clock from the tax one, so do not merge it with the business-records entry already in the bank: that covers HMRC record-keeping, this is employment law under the National Minimum Wage Regulations 2015. The single-document rule in reg 59(2) is the one that catches people with hours in one system and pay in another. IMPORTANT WARNING FOR THE COPY: do NOT repeat the familiar enforcement line that HMRC can charge 200% of the arrears up to a maximum of £20,000 per worker. Sections 19 to 19H of the National Minimum Wage Act 1998, which contained the notice of underpayment and that financial penalty, were omitted with effect from 7 April 2026 by the Employment Rights Act 2025 (c. 36) s.159(3) and Schedule 10 paragraph 23, commenced by S.I. 2026/323 reg. 4(1)(55)(a) - read on legislation.gov.uk at https://www.legislation.gov.uk/ukpga/1998/39/section/19A on 28 November 2026, where the section now shows as omitted. I did NOT establish what replaced it, so the copy must state no penalty figure at all for minimum wage underpayment until the replacement enforcement regime has been verified at primary source. That replacement is a good subject for a separate research lane.",
-  "used": []
+  "used": [
+   "2026-12-05"
+  ]
  },
  {
   "id": "prs-database-regulations-2026",
@@ -23215,7 +23224,9 @@
    "how_to_claim": "nothing to claim. Employers put the payment through payroll and account for Class 1 National Insurance in the normal RTI submission"
   },
   "notes": "This only aligns the NATIONAL INSURANCE treatment with the income tax treatment, which was already done by section 221A ITEPA 2003 as inserted by the Finance Act 2026. National Insurance is reserved so there is no Scotland, Wales or Northern Ireland difference here - but the underlying employment right sits in the Employment Rights Act 1996, which is Great Britain employment law, and Northern Ireland employment law runs separately, so do not describe the employment right itself as UK-wide. In force over the Christmas period, which is exactly when shift cancellations happen.",
-  "used": []
+  "used": [
+   "2026-12-05"
+  ]
  },
  {
   "id": "mandatory-payrolling-benefits-exception-globally-mobile",
