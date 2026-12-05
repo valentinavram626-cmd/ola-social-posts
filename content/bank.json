@@ -6800,7 +6800,7 @@
  },
  {
   "id": "blind-persons-allowance-2026-27",
-  "verified": "2026-11-15",
+  "verified": "2026-12-05",
   "recheck_after": "2027-04-06",
   "brands": [
    "en",
@@ -6814,13 +6814,19 @@
     "what": "Blind Person's Allowance for the 2026 to 2027 tax year, added on top of the Personal Allowance",
     "source": "https://www.gov.uk/blind-persons-allowance/what-youll-get",
     "read": "2026-11-15"
+   },
+   {
+    "value": "3,370 pounds",
+    "what": "Blind Person's Allowance for 2027-28, up from 3,250 pounds in 2026-27. ANNOUNCED at Budget 2026 for 6 April 2027, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
    }
   ],
   "scope": {
    "nation": "United Kingdom",
    "who": "In England and Wales: you are registered with your local council as blind or severely sight impaired AND you hold a certificate confirming blindness or severe sight impairment, or a similar document from your doctor. In Scotland and Northern Ireland: you cannot do work for which eyesight is essential. The allowance is an Income Tax allowance, so it is worth something only where there is tax to relieve - but it can be transferred where there is not.",
    "excluded": "In England and Wales, anyone not registered with their local council as blind or severely sight impaired, or without the certifying document - being sight impaired / partially sighted but not registered as severely sight impaired does not qualify. In Scotland and Northern Ireland, anyone who can still do work for which eyesight is essential. It is not a disability benefit, so people with other disabilities do not qualify. Anyone who neither pays Income Tax nor has an eligible spouse or civil partner to transfer it to gets no cash benefit from it.",
-   "from_when": "£3,250 applies for the 2026-27 tax year (6 April 2026 to 5 April 2027).",
+   "from_when": "£3,250 applies for the 2026-27 tax year (6 April 2026 to 5 April 2027). The 2026-27 allowance of 3,250 pounds is IN FORCE. Budget 2026 Annex A announces 3,370 pounds for 2027-28, effective 6 April 2027 and not yet enacted.",
    "automatic": false,
    "how_to_claim": "Not automatic - you must contact HMRC to claim it (HMRC Income Tax helpline, Monday to Friday 8am to 6pm except bank holidays). If you do not pay tax, or do not earn enough to use all of it, you can transfer the unused allowance to your spouse or civil partner, who must also be eligible for an allowance to receive it (HMRC form 575(T))."
   },
@@ -14462,7 +14468,7 @@
  },
  {
   "id": "pension-tax-allowance-income-tax-reduction-pensioners-april-2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-05",
   "recheck_after": "2027-04-06",
   "brands": [
    "bham",
@@ -14495,13 +14501,25 @@
     "what": "the step of the Income Tax calculation at which the reduction is applied",
     "source": "https://www.gov.uk/government/publications/income-tax-reduction-for-eligible-pensioners/reduction-in-income-tax-for-eligible-pensioners",
     "read": "2026-11-24"
+   },
+   {
+    "value": "13,037 pounds",
+    "what": "income threshold below which the full Pension Tax Allowance applies. ANNOUNCED at Budget 2026 Annex A for 6 April 2027, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
+   },
+   {
+    "value": "13,319 pounds",
+    "what": "income threshold at which the full Pension Tax Allowance is removed. The allowance is withdrawn at 1 pound for every 3 pounds of income above 13,037 pounds. ANNOUNCED for 6 April 2027, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
    }
   ],
   "scope": {
    "nation": "UK",
    "who": "Individuals above State Pension age. Full reduction where total income is up to the full new State Pension amount. Eligibility turns on age and total income from any source, so a person who does not actually receive the State Pension (private pension, employment or self-employment income only) can still qualify.",
    "excluded": "Anyone below State Pension age; anyone whose total income is above the full new State Pension plus the taper range, where the reduction is fully withdrawn; and anyone with no Income Tax liability to set it against, because the reduction cannot exceed total tax liability and so never produces a repayment or cash payment.",
-   "from_when": "6 April 2027 (tax year 2027-28)",
+   "from_when": "6 April 2027 (tax year 2027-28). Budget 2026 Annex A gives the two thresholds for 2027-28: 13,037 pounds for the full allowance and 13,319 pounds at which it is fully removed, withdrawn at 1 pound for every 3 pounds above 13,037. The allowance is available for 2027-28, 2028-29 and 2029-30 only. ANNOUNCED for 6 April 2027 and not yet enacted. Its value is the basic rate of 20% applied to the gap between the full new State Pension and the personal allowance.",
    "automatic": true,
    "how_to_claim": "No claim. HMRC applies it automatically each year. For PAYE pensioners it comes through a tax code change; Self Assessment filers get it in their usual return. gov.uk states eligible individuals will not need to contact HMRC or make a claim."
   },
@@ -15758,7 +15776,7 @@
  },
  {
   "id": "ated-annual-tax-on-enveloped-dwellings-2026-27",
-  "verified": "2026-11-24",
+  "verified": "2026-12-05",
   "recheck_after": "2027-04-01",
   "brands": [
    "bham",
@@ -15815,13 +15833,49 @@
     "what": "Return deadline where the property is within the scope of ATED on 1 April; 30 days from acquisition if it comes into scope later; 90 days for a newly built dwelling from the earliest of the date it becomes a dwelling for council tax or is first occupied",
     "source": "https://www.gov.uk/guidance/annual-tax-on-enveloped-dwellings-returns",
     "read": "2026-11-24"
+   },
+   {
+    "value": "4,750 pounds",
+    "what": "ATED annual charge for 2027-28, property value over 500,000 up to 1 million pounds (2026-27: 4,600 pounds). ANNOUNCED at Budget 2026 for 1 April 2027, a 3.5% uprating by September 2026 CPI, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
+   },
+   {
+    "value": "9,750 pounds",
+    "what": "ATED annual charge for 2027-28, over 1 million up to 2 million pounds (2026-27: 9,450 pounds). ANNOUNCED at Budget 2026 for 1 April 2027, a 3.5% uprating by September 2026 CPI, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
+   },
+   {
+    "value": "33,300 pounds",
+    "what": "ATED annual charge for 2027-28, over 2 million up to 5 million pounds (2026-27: 32,200 pounds). ANNOUNCED at Budget 2026 for 1 April 2027, a 3.5% uprating by September 2026 CPI, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
+   },
+   {
+    "value": "78,050 pounds",
+    "what": "ATED annual charge for 2027-28, over 5 million up to 10 million pounds (2026-27: 75,450 pounds). ANNOUNCED at Budget 2026 for 1 April 2027, a 3.5% uprating by September 2026 CPI, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
+   },
+   {
+    "value": "156,750 pounds",
+    "what": "ATED annual charge for 2027-28, over 10 million up to 20 million pounds (2026-27: 151,450 pounds). ANNOUNCED at Budget 2026 for 1 April 2027, a 3.5% uprating by September 2026 CPI, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
+   },
+   {
+    "value": "314,050 pounds",
+    "what": "ATED annual charge for 2027-28, over 20 million pounds (2026-27: 303,450 pounds). ANNOUNCED at Budget 2026 for 1 April 2027, a 3.5% uprating by September 2026 CPI, not yet in force.",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-05"
    }
   ],
   "scope": {
    "nation": "UK",
    "who": "Non-natural persons owning a UK dwelling worth more than £500,000 - a company, a partnership with any corporate partner, or a collective investment scheme such as a unit trust or open-ended investment vehicle - whether the dwelling is owned wholly or partly",
    "excluded": "Dwellings owned directly by individuals are outside ATED altogether, as is any partnership with no corporate partner. Dwellings valued at £500,000 or less are outside the charge. Property that is not a dwelling in the UK is outside it. GOV.UK states there are also reliefs and exemptions that may mean no tax is payable; the detailed relief conditions were not read at primary source in this run, so do not state them.",
-   "from_when": "Chargeable period 1 April 2026 to 31 March 2027",
+   "from_when": "Chargeable period 1 April 2026 to 31 March 2027. The 2026-27 charges are IN FORCE. Budget 2026 Annex A announces all six bands up 3.5% (September 2026 CPI) from 1 April 2027; those figures are not yet enacted.",
    "automatic": false,
    "how_to_claim": "Submit the ATED return through the ATED online service on or after 1 April for the chargeable period and by 30 April, and pay through the online service; where the same relief is claimed for more than one property a single Relief Declaration Return can be used"
   },
