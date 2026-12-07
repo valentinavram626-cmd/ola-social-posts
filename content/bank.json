@@ -23952,7 +23952,7 @@
  {
   "id": "collective-redundancy-protective-award-180-days",
   "verified": "2026-12-06",
-  "recheck_after": "2027-04-06",
+  "recheck_after": "2026-12-07",
   "brands": [
    "bham",
    "en",
@@ -24006,7 +24006,7 @@
    "automatic": false,
    "how_to_claim": "The consultation duty is automatic on the employer. The protective award is claimed by trade union representatives, employee representatives or affected employees at an employment tribunal."
   },
-  "notes": "The exposure doubled this tax year and many employers have not repriced it: 180 days' FULL pay per affected employee, uncapped by the statutory redundancy pay week's-pay cap. The 90-day window is a counting window, not a notice period, so rolling redundancies that cross 20 in 90 days trigger the duty retrospectively. A second, organisation-wide trigger is ANNOUNCED ONLY, expected 2027, with the number to be set in regulations and not yet fixed - do not publish a figure for it. The Employment Rights Act factsheet PDF that stated the 90-to-180-day doubling now returns HTTP 410 GONE and has been removed as a source; both the 180-day and the historic 90-day figures are carried on the Acas page instead. The Northern Ireland protective award maximum is NOT established, so do not state an NI figure.",
+  "notes": "QUARANTINED by the research run of 7 December 2026 and not available until re-sourced. The 180-day figure is carried on acas.org.uk only, and Acas is neither the regulator nor the legislation, so it does not meet the standard of proof. The Employment Rights Act factsheet that stated the 90-to-180-day doubling returns HTTP 410 GONE. To release it: confirm the maximum protective award at legislation.gov.uk, TULRCA 1992 s189 as amended, or in the Employment Rights Act 2025 commencement SI, then set recheck_after forward again. Do not publish until then. The 20-or-more, 30-day and 45-day consultation figures in this entry ARE on gov.uk and are sound. The exposure doubled this tax year and many employers have not repriced it: 180 days' FULL pay per affected employee, uncapped by the statutory redundancy pay week's-pay cap. The 90-day window is a counting window, not a notice period, so rolling redundancies that cross 20 in 90 days trigger the duty retrospectively. A second, organisation-wide trigger is ANNOUNCED ONLY, expected 2027, with the number to be set in regulations and not yet fixed - do not publish a figure for it. The Employment Rights Act factsheet PDF that stated the 90-to-180-day doubling now returns HTTP 410 GONE and has been removed as a source; both the 180-day and the historic 90-day figures are carried on the Acas page instead. The Northern Ireland protective award maximum is NOT established, so do not state an NI figure.",
   "used": []
  },
  {
