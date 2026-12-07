@@ -2017,7 +2017,9 @@
    "how_to_claim": "No claim needed. The Personal Allowance is given automatically through your PAYE tax code or in your Self Assessment calculation. The £100,000 taper is applied automatically by HMRC, but if your income is near or above £100,000 you may need to file a Self Assessment return or tell HMRC about changes in income so your code is right; a wrong code means an under- or overpayment to settle later."
   },
   "notes": "Income tax rates and bands on non-savings, non-dividend income are DEVOLVED to Scotland: the Scottish Parliament sets its own rates and thresholds, so this is not a UK-wide band structure and must not be presented as one. Wales has Welsh rates of income tax, but HMRC publishes Welsh rates together with England and Northern Ireland for 2026/27 at the same 20/40/45%. The Personal Allowance (£12,570), the £100,000 income limit, and the savings and dividend rates are reserved and UK-wide. Budget 2026 confirms the Personal Allowance, basic rate limit and £100,000 income limit are unchanged for 2027-28 as well; the maintained-thresholds policy runs to 5 April 2031.",
-  "used": []
+  "used": [
+   "2026-12-08"
+  ]
  },
  {
   "id": "dividend-allowance",
@@ -7200,7 +7202,9 @@
    "how_to_claim": "Capital allowances are claimed on the tax return - the Company Tax Return (CT600) for a company, or the self-employment or property pages of the Self Assessment return for an unincorporated business. A claim is not made for you, and the first-year allowance in particular has to be claimed in the period the expenditure is incurred."
   },
   "notes": "The headline reads worse than it is for most small businesses, and better than it looks for some. Nearly all small businesses never touch these percentages because the Annual Investment Allowance gives 100% relief on qualifying plant and machinery up to its limit, so for them nothing changes at all. The two changes pull in opposite directions: a lower 12% writing-down allowance slows relief on spending carried in the pool, while a higher 50% first-year allowance speeds up relief on new qualifying spending. The timing mismatch is the real trap for planning - the 50% first-year allowance starts on 1 January 2027 by date of expenditure, but the 12% writing-down allowance starts by accounting period (1 April 2027 for companies, 6 April 2027 for the self-employed), and a period spanning the change gets an apportioned hybrid rate rather than one rate or the other. Cars are normally special rate or have their own rules, so do not assume a van and a car are treated alike. These figures are a Budget announcement awaiting Finance Bill 2026-27 and must be rechecked after Royal Assent.",
-  "used": []
+  "used": [
+   "2026-12-08"
+  ]
  },
  {
   "id": "vat-zero-rate-domestic-electricity-great-britain",
@@ -10521,7 +10525,9 @@
    "how_to_claim": "Report online using HSE's appropriate form for the incident type. A fatality or specified injury can alternatively be reported by phone on HSE's incident line — for those cases only. Report to the correct enforcing authority: HSE for most industrial premises, the local authority for most offices, shops and leisure."
   },
   "notes": "Two deadlines get mixed up constantly: 10 days for deaths, specified injuries and dangerous occurrences; 15 days for over-seven-day injuries. The seven-day count excludes the day of the accident but includes weekends and rest days, so a Friday accident keeping someone off until the following Monday week is usually reportable. RIDDOR reporting is NOT the same as the accident book, and NOT the same as notifying your insurer. The employer must also keep a record of reportable incidents; HSE's pages do not state a retention period, so no figure is given here.",
-  "used": []
+  "used": [
+   "2026-12-08"
+  ]
  },
  {
   "id": "p60-deadline-and-payroll-year-end",
@@ -11460,7 +11466,9 @@
    "how_to_claim": "Check your National Insurance record for gaps between 1978 and 2010, use the GOV.UK eligibility checker, then apply online or by post on form CF411. Personal representatives of someone who has died must apply by post."
   },
   "notes": "A successful correction may bring a payment of State Pension arrears, taxed as income for the year they were due rather than the year they are paid. HRP is not a payment in itself — it reduces the number of qualifying years needed, or converts to National Insurance credits for later cohorts. The only nation-specific rule on the page is the foster and kinship carer route in Scotland. No application deadline is stated on any of the pages read.",
-  "used": []
+  "used": [
+   "2026-12-08"
+  ]
  },
  {
   "id": "higher-rate-tax-relief-personal-pension-contributions",
@@ -14177,7 +14185,9 @@
    "how_to_claim": "Nothing to claim - the window runs automatically. The practical consequence for the taxpayer is a date to diary: file the 2025-26 return early, say in June 2026, and HMRC's right to enquire expires 12 months later; file it on 31 January 2027 and HMRC has until 31 January 2028. HMRC must notify any enquiry in writing, so a return is final once the window passes and no written notice has arrived. HMRC is under no obligation to confirm a return has been accepted."
   },
   "notes": "SUBSTITUTED SUBJECT - the five Self Assessment subjects requested for this run were all already in the bank (see report). This one is genuinely absent and is the most useful adjacent point for the 31 January 2027 deadline, because it is the one real reward for filing early: filing in June rather than on 31 January shortens HMRC's enquiry window by about seven months. UK-wide and reserved - identical in England, Scotland, Wales and Northern Ireland. Two confusions to avoid. (1) The 12 months runs from the date the return was DELIVERED, not from 31 January - this changed for 2007-08 onwards and older guidance still gets it wrong. (2) An enquiry window is not the same as the record-keeping period, the four-year overpayment relief limit, or the discovery assessment time limits, which are longer and are what applies once the enquiry window has shut. Source is the HMRC Self Assessment Manual and the Self Assessment legal framework manual rather than a public guidance page, because the public pages do not state the quarter-day rule; SAM31100 was last updated 2 November 2026 and SALF403 on 13 October 2026. recheck_after is set to the start of the next tax year because the rule is statutory and only moves with legislation.",
-  "used": []
+  "used": [
+   "2026-12-08"
+  ]
  },
  {
   "id": "christmas-early-payroll-rti-reporting",
@@ -20701,7 +20711,9 @@
    "how_to_claim": "Automatic for a building designed as a dwelling — Notice 708 section 17.1 states expressly that for the types of dwelling described at paragraphs 14.2 to 14.5 there is no requirement to hold a certificate. The contractor applies the zero rate on its own assessment that the four conditions at 3.1.2 and the five dwelling conditions at 14.2.1 are met, and should hold evidence of the planning consent and (where a facade is retained) the approved plans showing the facade is to be retained as a planning condition (3.2.4). A certificate from the customer IS required, and so the relief is not automatic, where the building is for a relevant residential purpose (14.6) or a relevant charitable purpose (14.7) — see 17.1, 17.5 and 17.6, and note that a certificate alone is not sufficient (17.2) and that the customer may face a penalty for an incorrect certificate (17.8)."
   },
   "notes": "Verified from the notice itself across three reads (sections 3, 13, 14 and 17); the page is very long (around 262,000 characters) and sections 13, 14 and 17 are not reachable in a single fetch. Supporting HMRC internal manual, which states the basic conditions in the same terms: VCONST02100 at https://www.gov.uk/hmrc-internal-manuals/vat-construction/vconst02100 (zero-rating the construction of buildings: basic conditions) and VCONST03100 (major interest grants). The point most often got wrong in content: the planning-consent condition at 14.2.1(5) is a condition of the zero rate in its own right — building otherwise than in accordance with the consent breaks zero-rating — and the prohibition-on-separate-use-or-disposal condition is what defeats most granny-annex claims. Northern Ireland: the zero rate is UK-wide and applies in NI on the same terms; 'statutory planning consent' is read as the planning permission granted under the planning regime of the relevant nation (England, Wales, Scotland or Northern Ireland). Section 17.3 notes that a supplier acting in good faith on a certificate later found to be issued in error will not normally be asked to account for the VAT, under Concession 3.11 of VAT Notice 48.",
-  "used": []
+  "used": [
+   "2026-12-08"
+  ]
  },
  {
   "id": "vat-tour-operators-margin-scheme",
