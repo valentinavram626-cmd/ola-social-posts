@@ -24582,5 +24582,1369 @@
   },
   "notes": "A sole trader with a big loss year - often a first or second year of trading, or a year with heavy capital spend - claims the whole loss against employment, pension or dividend income and finds relief capped at £50,000, with the balance pushed forward against future profits of the same trade. People with income under £200,000 read '25% of adjusted total income' and assume it helps them; it does not, because the cap is the GREATER of the two and £50,000 is always the floor. The mirror-image trap: taxpayers think the cap blocks loss relief generally and carry losses forward unnecessarily, when losses against the same trade, against capital gains, or against the same property business are outside it altogether. The quiet one is qualifying loan interest, which directors and partners include in the same £50,000 pot and lose relief they did not know was in competition.",
   "used": []
+ },
+ {
+  "id": "capital-losses-claiming-and-carrying-forward",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Claiming a capital loss on your tax return, and carrying it forward",
+  "official_page": "https://www.gov.uk/capital-gains-tax/losses",
+  "figures": [
+   {
+    "value": "4 years",
+    "what": "Time limit to claim a capital loss: 'You do not have to report losses straight away - you can claim up to 4 years after the end of the tax year that you disposed of the asset'",
+    "source": "https://www.gov.uk/capital-gains-tax/losses",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "same tax year first",
+    "what": "'When you report a loss, the amount is deducted from the gains you made in the same tax year' - current-year losses must be used in full against current-year gains, even if that wastes the annual exempt amount",
+    "source": "https://www.gov.uk/capital-gains-tax/losses",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "down to the annual exempt amount only",
+    "what": "Losses brought forward from earlier years: 'You can only use losses brought forward to reduce gains to the annual exempt amount for the year'",
+    "source": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£3,000",
+    "what": "Capital Gains Tax annual exempt amount for individuals for 2025-26 (the year of the return due 31 January 2027); £1,500 for most trustees",
+    "source": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "carry forward",
+    "what": "'If they reduce your gain to the tax-free allowance, you can carry forward the remaining losses to a future tax year'",
+    "source": "https://www.gov.uk/capital-gains-tax/losses",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "negligible value",
+    "what": "'You can claim losses on assets that you still own if they become worthless or of negligible value' - a claim is still required",
+    "source": "https://www.gov.uk/capital-gains-tax/losses",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK. Capital Gains Tax is reserved, not devolved, so the loss rules are identical in England, Wales, Scotland and Northern Ireland.",
+   "who": "Anyone who disposed of a chargeable asset at a loss - shares outside an ISA, a second property, a buy-to-let, business assets, cryptoassets - and anyone sitting on earlier-year losses they have already notified. A loss must be claimed (notified) to become an allowable loss: gov.uk says 'Report your loss by including it on your tax return', and the SA108 notes say 'The loss will normally be an allowable loss, subject to your making a claim for it'.",
+   "excluded": "Losses on an asset given or sold to a husband, wife or civil partner: 'You cannot claim losses against these assets'. Losses on a disposal to another family member or other connected person, such as a business partner, UNLESS you are offsetting a gain from the same person. Losses on a private car: HS293 states losses on private cars cannot be claimed. Anyone outside the 4-year window - the loss is simply gone. Foreign losses cannot be carried forward if you make a Foreign Income and Gains claim (SA108 notes). A loss on an asset that was already of negligible value when you acquired it is not available: it must have become of negligible value while you owned it.",
+   "from_when": "Current rules; the £3,000 annual exempt amount applies to 2025-26, the year covered by the return due 31 January 2027. A loss from 2022-23 must be claimed by 5 April 2027.",
+   "automatic": false,
+   "how_to_claim": "Include the loss on the Capital Gains Tax summary pages (SA108) of the tax return, with details in box 54. If you do not file a Self Assessment return you must write to HMRC instead, with a signed declaration that the information is correct to the best of your knowledge."
+  },
+  "notes": "Two traps. First, the asymmetry: current-year losses are forced against current-year gains and can waste the £3,000 exemption, while brought-forward losses are only used down to the exemption - so notifying a loss early and carrying it forward is usually better than realising it in a gain year. Second, notifying a loss is NOT the same as using it: HMRC needs the claim within 4 years of the end of the tax year of disposal even if there is no gain to set it against. The loss claim sits in Self Assessment; it is not made through the 60-day UK residential property return. Nation differences: none - CGT is reserved. Scottish and Welsh income tax rates do not touch this.",
+  "used": []
+ },
+ {
+  "id": "cgt-personal-possessions-chattels-6000",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Capital Gains Tax when you sell jewellery, art or antiques: the £6,000 rule",
+  "official_page": "https://www.gov.uk/capital-gains-tax-personal-possessions",
+  "figures": [
+   {
+    "value": "£6,000",
+    "what": "You may have to pay Capital Gains Tax if you sell or dispose of 'a personal possession for £6,000 or more' - the test is the PROCEEDS, not the profit",
+    "source": "https://www.gov.uk/capital-gains-tax-personal-possessions",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£6,000 of your share",
+    "what": "Jointly owned possessions: you are exempt on 'the first £6,000 of your share'",
+    "source": "https://www.gov.uk/capital-gains-tax-personal-possessions",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "multiply by 5÷3",
+    "what": "Where proceeds exceed £6,000, HS293 step 2: take the proceeds minus £6,000 and 'Multiply the figure at step 1 by 5÷3' to get the maximum chargeable gain; you then include 'the lower of the actual gain (step 4) and the maximum chargeable gain (step 3)'",
+    "source": "https://www.gov.uk/government/publications/chattels-and-capital-gains-tax-hs293-self-assessment-helpsheet/personal-possessions-and-capital-gains-tax-2026-hs293",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "50 years or less",
+    "what": "'A wasting asset is an asset with a predictable life of 50 years or less' - gains on wasting assets are generally exempt",
+    "source": "https://www.gov.uk/government/publications/chattels-and-capital-gains-tax-hs293-self-assessment-helpsheet/personal-possessions-and-capital-gains-tax-2026-hs293",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "the set, not each item",
+    "what": "Sets of chattels: 'the £6,000 limit applies to all of the set collectively and not to each member of the set individually' where the parts were owned at the same time and disposed of to the same person, or to connected people or people acting together",
+    "source": "https://www.gov.uk/government/publications/chattels-and-capital-gains-tax-hs293-self-assessment-helpsheet/personal-possessions-and-capital-gains-tax-2026-hs293",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£6,000 each",
+    "what": "SA108 notes: you can sell 'personal possessions (chattels) worth up to £6,000 each, such as jewellery, paintings or antiques' without filling in the Capital Gains Tax summary pages",
+    "source": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK. Capital Gains Tax is reserved, so this applies identically in England, Wales, Scotland and Northern Ireland.",
+   "who": "Individuals selling or disposing of personal possessions - gov.uk lists jewellery, paintings, antiques, coins and stamps, and 'sets of things, like matching vases or chessmen'. HS293 covers the tax year 2025 to 2026, the year of the return due 31 January 2027. Giving a possession away or selling it to a connected person uses market value instead of the actual price.",
+   "excluded": "Anyone whose proceeds for the item (or the set) are £6,000 or less - nothing to report. Your car: exempt 'unless you've used it for business'; losses on private cars cannot be claimed either. Items with a limited lifespan - wasting assets of 50 years or less, gov.uk's example is clocks - 'unless used for business'; HS293 adds that the wasting asset exemption does not apply where capital allowances were or could have been claimed, or where a long-life item was loaned to a business as plant. Gifts to a husband, wife or civil partner, or to a charity: 'you do not usually need to pay tax on gifts' to them. Shares are NOT personal possessions and are not covered by this £6,000 rule.",
+   "from_when": "Current for 2025-26 (HS293 2026) and continuing",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim - the £6,000 limit applies automatically. Where proceeds exceed £6,000 you report the gain on the Capital Gains Tax summary pages (SA108) of the Self Assessment return."
+  },
+  "notes": "The commonest error is treating £6,000 as a profit threshold: it is the sale proceeds. The second is the set rule - four matching chairs sold separately to the same buyer, or to that buyer's spouse, are tested as one £6,000 set. The 5÷3 calculation caps the gain for proceeds just over £6,000, so an item sold for £6,600 has a maximum chargeable gain of £1,000 however large the real profit. Do not describe the 5÷3 step as 'marginal relief': HS293 does not use that phrase, and HMRC's Capital Gains Manual page CG76577 (which does) is shown as ARCHIVED on gov.uk as at 7 December 2026, so it must not be cited as live. Nation differences: none.",
+  "used": []
+ },
+ {
+  "id": "basis-period-transition-profit-spreading-2025-26",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Transition profit on the 2025-26 tax return: the spreading instalment",
+  "official_page": "https://www.gov.uk/guidance/work-out-your-transition-profit",
+  "figures": [
+   {
+    "value": "five tax years",
+    "what": "'Transition profits are spread over five tax years'",
+    "source": "https://www.gov.uk/government/publications/how-to-calculate-your-taxable-profits-hs222-self-assessment-helpsheet/hs222-how-to-calculate-your-taxable-profits-2026",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "2023-24 to 2027-28",
+    "what": "The spreading period: transition profit after Overlap Relief is spread over the tax years beginning with 2023 to 2024 and ending with the 2027 to 2028 tax year",
+    "source": "https://www.gov.uk/guidance/work-out-your-transition-profit",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "at least 20%",
+    "what": "'At least 20% of your transition profit after Overlap Relief must be taxed in 2023 to 2024'; the remainder 'will be spread equally over the remaining 4 years'",
+    "source": "https://www.gov.uk/guidance/work-out-your-transition-profit",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "a proportion in 2025-26",
+    "what": "'A proportion of the remaining transition profits will be included in your taxable profits for 2025 to 2026'",
+    "source": "https://www.gov.uk/government/publications/how-to-calculate-your-taxable-profits-hs222-self-assessment-helpsheet/hs222-how-to-calculate-your-taxable-profits-2026",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "25% floor",
+    "what": "You can elect to be taxed on MORE than the default instalment, but 'You cannot elect to reduce the amount below 25% of the remaining transition profits'",
+    "source": "https://www.gov.uk/government/publications/how-to-calculate-your-taxable-profits-hs222-self-assessment-helpsheet/hs222-how-to-calculate-your-taxable-profits-2026",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "all of it on cessation",
+    "what": "'If your business ceased in 2025 to 2026 all of the remaining [transition profit] will be included in your taxable profits for 2025 to 2026'",
+    "source": "https://www.gov.uk/government/publications/how-to-calculate-your-taxable-profits-hs222-self-assessment-helpsheet/hs222-how-to-calculate-your-taxable-profits-2026",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "not after 2023-24",
+    "what": "'You cannot use Overlap Relief after the 2023 to 2024 tax year' - the deduction had to be taken against the transition part itself",
+    "source": "https://www.gov.uk/guidance/work-out-your-transition-profit",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK. Basis period reform is UK-wide income tax on trading profits and applies identically in England, Wales, Scotland and Northern Ireland; a Scottish taxpayer pays Scottish rates on the same measure of profit.",
+   "who": "Sole traders and partners in a partnership whose accounting year end did not match the tax year and who therefore had a 'transition part' ending 5 April 2024. The transition profit is still being taxed in instalments, so there is an instalment inside the 2025-26 profit figure on the return due 31 January 2027, and again on the 2026-27 and 2027-28 returns.",
+   "excluded": "Anyone whose accounting year end has always matched the tax year: gov.uk says they 'will not have any transition profit'. Companies - this is income tax only, not Corporation Tax. Other partnership income: 'Transition profit does not apply to other partnership income'. Anyone who had no overlap profits and no transition part. Farmers and creative artists using averaging must leave it out: 'transition profit should not be included when calculating your averaging adjustment'.",
+   "from_when": "2023-24 onwards; the 2025-26 return (due 31 January 2027) carries an instalment, and the final spreading year is 2027-28",
+   "automatic": true,
+   "how_to_claim": "Spreading is the default and happens automatically. Electing to bring MORE transition profit into a year is a choice made on the return, subject to the 25% floor. Overlap Relief had to be deducted from the transition part and cannot be used now."
+  },
+  "notes": "Still live in the 31 January 2027 season and widely forgotten, because the business's own accounts show nothing unusual. Two cautions on what we must NOT publish: neither gov.uk's transition profit guidance nor HS222 (2026) states on the page that transition profit is left out of net income for the personal allowance taper, the High Income Child Benefit Charge, student loan repayments or Class 2 and Class 4 National Insurance, so that point is unverified at primary source in this pass and must not be asserted. Nor does gov.uk give a percentage for the post-2023-24 years beyond 'spread equally over the remaining 4 years', so do not publish a flat '20% a year' figure as HMRC's wording. HMRC points to Business Income Manual BIM81310 for worked spreading examples. Nation differences: none in the measure of the profit.",
+  "used": []
+ },
+ {
+  "id": "self-assessment-return-for-someone-who-has-died",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-06-30",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Filing a Self Assessment return for someone who has died",
+  "official_page": "https://www.gov.uk/self-assessment-tax-returns/returns-for-someone-who-has-died",
+  "figures": [
+   {
+    "value": "paper only",
+    "what": "'From July 2020, third parties can no longer file an online return on behalf of a deceased customer'; 'A paper return must be completed in all instances'",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam90010",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "3 months and 7 days",
+    "what": "Where HMRC issues or reissues the return late in a deceased case, 'a period of 7 days and 3 months is given for the PR to file the return'",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam90010",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "the date in HMRC's letter",
+    "what": "The filing deadline for the deceased person's return: 'The return must reach HMRC (HM Revenue and Customs) by the date given in the letter you received with the form' - not automatically 31 January",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/returns-for-someone-who-has-died",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "SA100, named person",
+    "what": "'The return, which must be a Main Return (SA100) must be addressed to a named person to be considered correctly served' - typically the named personal representative",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam90010",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "penalties cancelled",
+    "what": "On death, 'any penalties for in-date years (ignore out of date years) imposed on the deceased customer will need to be cancelled' (tax years 2012-13 onwards, from 6 April 2014)",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam90010",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK. Self Assessment is UK-wide; the personal representative may be called an executor (with a will) or administrator (without one), and Scotland uses its own confirmation process for the estate, but the tax filing duty is the same.",
+   "who": "The personal representative - executor or administrator. There are potentially TWO filings: a return for the income the person earned before they died, which HMRC 'will tell you if you need to fill in', and a separate return for estate income arising after the death where the estate 'generates any new income after the death'.",
+   "excluded": "A personal representative who has not been told by HMRC that a pre-death return is needed - gov.uk makes it HMRC-led, not self-triggered. An estate that generates no new income after the death does not need the estate filing. Agents and other third parties are excluded from the ONLINE route entirely since July 2020, so a tax agent cannot file the deceased person's return through the online service. Penalties already charged on the deceased for in-date years are cancelled, so the personal representative is not the person to pay them.",
+   "from_when": "Current; the paper-only rule for third parties has applied since July 2020",
+   "automatic": false,
+   "how_to_claim": "Tell HMRC about the death as soon as possible (gov.uk recommends the Tell Us Once service), then 'Send the completed Self Assessment form by post'. A professional can be hired to help, but the return still goes in on paper."
+  },
+  "notes": "The practical point for the January season: this return is NOT a 31 January job and must NOT be chased online. The deadline is whatever date HMRC's covering letter gives, and where HMRC issued the return late the personal representative gets 3 months and 7 days from issue. The paper-only rule catches agents out every year. Keep the deceased person's own return separate from the estate's income reporting and from Inheritance Tax, which is a different deadline altogether. Nation differences: the tax rules are UK-wide; only the route to becoming the personal representative differs (probate in England, Wales and Northern Ireland, confirmation in Scotland).",
+  "used": []
+ },
+ {
+  "id": "negligible-value-claim-worthless-shares",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Claiming a loss on shares that have become worthless: negligible value claims",
+  "official_page": "https://www.gov.uk/guidance/negligible-value-agreements",
+  "figures": [
+   {
+    "value": "31 August 2026",
+    "what": "HMRC's published negligible value list covers shares 'which have been declared as being worth negligible value up to and including 31 August 2026' - the list as read on 7 December 2026",
+    "source": "https://www.gov.uk/guidance/negligible-value-agreements",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "still a claim",
+    "what": "Being on HMRC's list does not give the loss automatically: 'You will still have to submit your claim to HMRC if you own shares or securities for a company shown on the list'",
+    "source": "https://www.gov.uk/guidance/negligible-value-agreements",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "two routes",
+    "what": "'Make a claim by either' writing to your tax office or entering a negligible value on your Self Assessment tax return",
+    "source": "https://www.gov.uk/guidance/negligible-value-agreements",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "while you owned it",
+    "what": "The asset 'cannot have been of negligible value when you acquired them. They must have become of negligible value while you owned them'",
+    "source": "https://www.gov.uk/guidance/negligible-value-agreements",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "dissolution is the cut-off",
+    "what": "'You cannot make a negligible value claim on or after the date the company has been dissolved'",
+    "source": "https://www.gov.uk/guidance/negligible-value-agreements",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "still own it",
+    "what": "gov.uk: 'You can claim losses on assets that you still own if they become worthless or of negligible value'",
+    "source": "https://www.gov.uk/capital-gains-tax/losses",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK. Capital Gains Tax is reserved; the claim works the same in England, Wales, Scotland and Northern Ireland.",
+   "who": "Someone who still owns an asset - typically shares in a failed company - that has become of negligible value while they owned it. The claim creates an allowable capital loss as if the asset had been sold and immediately reacquired for a negligible amount, which can then be set against gains.",
+   "excluded": "Anyone whose company has already been DISSOLVED: no claim can be made on or after the date of dissolution. Anyone who bought the asset when it was already of negligible value. Anyone who no longer owns the asset - a real disposal is an ordinary loss claim, not a negligible value claim. And HMRC's published list is not available for everyone: it is not published for 'unquoted companies', for 'companies which were quoted on the Alternative Investment Market or PLUS Market', or for 'non-UK companies' - those holders are not barred from claiming, they simply get no listed value and must agree the value with HMRC themselves.",
+   "from_when": "Current. The list as read on 7 December 2026 runs to declarations up to and including 31 August 2026.",
+   "automatic": false,
+   "how_to_claim": "Write to HMRC, or enter the negligible value claim on the Self Assessment return (Capital Gains Tax summary pages). The loss then follows the ordinary capital loss rules, including the 4-year notification limit on gov.uk/capital-gains-tax/losses."
+  },
+  "notes": "The timing trap is dissolution: once Companies House dissolves the company the negligible value route shuts, so a shareholder watching a company fail must claim BEFORE dissolution. The second trap is the list: it proves the value, it does not make the claim. Our bank's capital loss entry carries the 4-year notification limit, which applies to the loss created by this claim. We did NOT verify the backdating rule (claiming the value at an earlier specified date) at primary source in this pass, because the HS286 helpsheet URL exceeded the fetch limit - do not publish any backdating period until HS286 (2026) is read. Nation differences: none - CGT is reserved.",
+  "used": []
+ },
+ {
+  "id": "when-you-must-complete-the-capital-gains-pages-sa108",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "When you have to fill in the capital gains pages of your tax return",
+  "official_page": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+  "figures": [
+   {
+    "value": "£50,000",
+    "what": "You must complete the Capital Gains Tax summary pages if you sold or disposed of 'chargeable assets which were worth more than £50,000' - a proceeds test, regardless of whether there was any gain",
+    "source": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£3,000",
+    "what": "You must also complete them if your chargeable gains before losses are more than £3,000 - the 2025-26 annual exempt amount for individuals",
+    "source": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£1,500",
+    "what": "Annual exempt amount for most trustees for 2025-26",
+    "source": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£6,000 each",
+    "what": "No pages needed where you only sold 'personal possessions (chattels) worth up to £6,000 each, such as jewellery, paintings or antiques'",
+    "source": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "a claim or election also triggers it",
+    "what": "Other triggers include having losses or gains to bring in from an earlier year, or making a claim or election",
+    "source": "https://assets.publishing.service.gov.uk/media/6a02e5df4fb0713aa63ea77c/SA108-Notes-2026.pdf",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK. Capital Gains Tax is reserved, so the same tests apply in England, Wales, Scotland and Northern Ireland.",
+   "who": "Anyone filing a 2025-26 Self Assessment return (due 31 January 2027) who disposed of chargeable assets - shares outside an ISA, property that is not their main home, business assets, cryptoassets. The £50,000 proceeds test and the £3,000 gains test are alternatives: meeting either one means the SA108 pages are required.",
+   "excluded": "Someone whose disposals in the year were all exempt assets - gov.uk lists shares in 'ISAs (Individual Savings Accounts) or PEPs (Personal Equity Plans)', 'UK government gilts and Premium Bonds' and 'betting, lottery or pools winnings' as producing no chargeable gain, and from 6 April 2026 carried interest is listed separately. Someone whose only disposals were chattels worth up to £6,000 each. Someone with proceeds of £50,000 or less AND gains before losses of £3,000 or less who has no loss to notify and no claim or election to make. These thresholds do NOT remove the separate 60-day reporting duty on UK residential property, which stands on its own.",
+   "from_when": "2025-26 (the return due 31 January 2027); the £3,000 annual exempt amount has applied since 2024-25",
+   "automatic": false,
+   "how_to_claim": "Complete the Capital Gains Tax summary pages (SA108) with the return, or the equivalent screens in the online return."
+  },
+  "notes": "The £50,000 proceeds test is the one people miss: a client who sold £60,000 of shares at no gain at all still has to complete the pages. Note also that a loss you want to notify is itself a reason to complete them even when no tax is due. Do not confuse the £3,000 annual exempt amount with the old £12,300: £3,000 has applied since 2024-25. And do not present these thresholds as a let-off from the 60-day UK residential property return, which is a separate obligation already in our bank. Nation differences: none - CGT is reserved, so Scottish and Welsh rates are irrelevant here.",
+  "used": []
+ },
+ {
+  "id": "ofcom-broadband-mobile-social-tariffs-2026-27",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Broadband and mobile social tariffs: cheaper deals for people on benefits",
+  "official_page": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs",
+  "figures": [
+   {
+    "value": "£12.50 a month",
+    "what": "Virgin Media Essential Broadband and Community Fibre Essential - among the cheapest broadband social tariffs on Ofcom's own list",
+    "source": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£10 a month",
+    "what": "VOXI For Now - cheapest mobile social tariff on Ofcom's list (5G where available)",
+    "source": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£12 a month",
+    "what": "SMARTY Social Tariff (mobile) and EE Basics (broadband)",
+    "source": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£15 a month",
+    "what": "BT Home Essentials No Income - restricted to Universal Credit claimants with zero income",
+    "source": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£20 to £23 a month",
+    "what": "Typical faster social tariffs from the large providers (Sky Broadband Basics, NOW Broadband Basics, Vodafone Fibre 2 Essentials £20; BT Home Essentials Unlimited £20 for 36 Mbit/s and £23 for 67 Mbit/s)",
+    "source": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom",
+   "who": "Households where the person named on the contract receives a qualifying benefit. Universal Credit is accepted by every tariff on Ofcom's list; the major providers also accept Pension Credit, Employment and Support Allowance, Jobseeker's Allowance and Income Support. Some providers also accept Personal Independence Payment or Attendance Allowance.",
+   "excluded": "Anyone who is not the main person on the contract, even if they live in the household and get the benefit. Households whose provider does not offer a social tariff at all - there is no legal duty to offer one. Addresses outside the provider's network, including addresses inside a listed region that the provider does not reach. BT Home Essentials No Income is for Universal Credit claimants with zero income only, and the Wildanet tariff is Universal Credit only. Many tariffs on the list are regional: for example Lothian Broadband (Scotland only), Country Connect (Newport, Wales), Fibrus (Northern Ireland and Cumbria), WightFibre (Isle of Wight), Wildanet (Cornwall and Devon). The UK-wide options are the big providers: BT Home Essentials, EE, NOW, Sky, Virgin Media, Vodafone, VOXI, SMARTY and Shell Essentials.",
+   "from_when": "Available now; Ofcom's list of tariffs and prices is updated through the year",
+   "automatic": false,
+   "how_to_claim": "You must ask. Check whether your own provider offers a social tariff on Ofcom's list, then apply on the provider's site or phone and ask to be moved onto it. Ofcom says a provider 'might' let you leave your current contract without an exit fee to move to a social tariff, so ask for that in the same call."
+  },
+  "notes": "Not a government payment and not automatic - nobody is moved onto a social tariff just because they claim a benefit, which is why take-up is low. Prices and the list of participating providers are set by each provider, not by Ofcom, and move during the year, so verify at Ofcom's page before quoting any single price. Mobile and broadband are mixed on the one Ofcom list - VOXI and SMARTY are the mobile entries. Available across all four nations, but which tariff you can get depends on who serves your address: Northern Ireland is served on this list mainly by Fibrus plus the UK-wide providers. Ofcom's automatic compensation scheme for broadband and landline faults is a separate thing.",
+  "used": []
+ },
+ {
+  "id": "ofgem-debt-relief-scheme-energy-arrears",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-03-31",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Ofgem Debt Relief Scheme: energy arrears from the crisis years written off",
+  "official_page": "https://www.ofgem.gov.uk/consultation/debt-relief-scheme-statutory-consultation",
+  "figures": [
+   {
+    "value": "£100",
+    "what": "Minimum Eligible Debt a domestic customer must hold to be in scope of the scheme",
+    "source": "https://www.ofgem.gov.uk/sites/default/files/2025-11/DRS_Delivery_Guidance_V1.0.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "1 April 2022 to 31 March 2024",
+    "what": "The period the debt must have been billed in to count as Eligible Debt - arrears built up outside these two years do not qualify",
+    "source": "https://www.ofgem.gov.uk/sites/default/files/2025-11/DRS_Delivery_Guidance_V1.0.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "6 November 2025",
+    "what": "The date the balance is measured at - the write-off (the DRS Adjustment) is capped at the Eligible Debt held on that date, so there is no fixed per-customer amount",
+    "source": "https://www.ofgem.gov.uk/sites/default/files/2025-11/DRS_Delivery_Guidance_V1.0.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "19 suppliers",
+    "what": "Number of suppliers required to take part - those with a Warm Home Discount obligation for Scheme Year 15, including British Gas Trading, E.ON Next and OVO",
+    "source": "https://www.ofgem.gov.uk/sites/default/files/2025-11/DRS_Delivery_Guidance_V1.0.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "Q1 2027",
+    "what": "When Phase 1 and Phase 2 close to applications; the scheme then closes after final claims in Q3/Q4 2028",
+    "source": "https://www.ofgem.gov.uk/sites/default/files/2025-11/DRS_Delivery_Guidance_V1.0.pdf",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain",
+   "who": "Domestic gas and electricity customers of the obligated suppliers who hold at least £100 of debt billed between 1 April 2022 and 31 March 2024. In Phase 1 the customer must be identified by DWP data matching as receiving a means-tested benefit, and must meet the scheme's Engagement Condition - being on a repayment plan, on Fuel Direct, or taking a referral to an FCA-authorised debt advice service.",
+   "excluded": "Business customers - the scheme is domestic only. Northern Ireland, which has its own energy market under the Utility Regulator and is outside Ofgem's licensing altogether. Anyone with less than £100 of Eligible Debt. Debt billed outside the 1 April 2022 to 31 March 2024 window, and debt that was repaid or re-accrued outside that window. Customers who do not meet the Engagement Condition, including closed-account customers who will not engage with the supplier. Phase 1 also excludes customers not identified by DWP as on a means-tested benefit - and the customer cannot get round that by sending in their own benefit proof.",
+   "from_when": "Phase 1 went live from early 2026 under Ofgem's delivery guidance; applications close in Q1 2027",
+   "automatic": true,
+   "how_to_claim": "There is no customer application form. Suppliers identify the eligible debt and DWP data matching identifies benefit recipients. What the customer has to do is engage: contact the supplier and agree a repayment plan, go onto Fuel Direct, or accept a referral to free debt advice. Prepayment customers are not shut out - the guidance treats them as meeting the Engagement Condition."
+  },
+  "notes": "The thing people get wrong is thinking this is a general energy debt amnesty you can apply for. It is not: it only touches debt billed in the two crisis years to March 2024, it is capped at the balance held on 6 November 2025, and the customer has to be engaging with the supplier. Northern Ireland is not covered - the whole scheme sits in GB supply licences. Check Ofgem's own scheme page for the current phase before quoting dates: the delivery guidance is version 1.0 of November 2025 and the live position may have moved.",
+  "used": []
+ },
+ {
+  "id": "warm-homes-nest-scheme-wales",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-01",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "Nest (Warm Homes) Wales: free home energy improvements",
+  "official_page": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility",
+  "figures": [
+   {
+    "value": "EPC 54 (E) or lower",
+    "what": "Standard property energy rating condition for free improvements",
+    "source": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "EPC 68 (D) or lower",
+    "what": "The easier rating condition that applies where someone in the household has an eligible health condition; EPC 68 (D) or lower with no eligible condition goes on a reserve list instead",
+    "source": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£15,521 a year",
+    "what": "Income threshold for a single adult with no children, and for a single pensioner - income measured after mortgage or rent and excluding disability-related payments",
+    "source": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£23,166 a year",
+    "what": "Income threshold for a couple with no children, and for a pensioner couple",
+    "source": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£18,660 a year",
+    "what": "Individual income limit where the qualifying benefit is Child Tax Credit",
+    "source": "https://www.gov.wales/get-free-home-energy-efficiency-improvements-nest/eligibility",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "Wales",
+   "who": "Owner-occupiers and private renters in Wales who either receive a qualifying means-tested benefit (Universal Credit, Pension Credit, income-related Council Tax Reduction, or Child Tax Credit with individual income below £18,660) or are under the household income threshold for their household type, AND whose home meets the energy rating condition - EPC 54 (E) or lower, or EPC 68 (D) or lower where someone in the household has an eligible health condition (respiratory disease, circulatory disease, a mental health condition, dementia, or an intellectual or developmental disorder, with evidence such as a prescription, treatment plan or GP or hospital letter).",
+   "excluded": "Council tenants and housing association tenants - social housing is not covered at all. Households above the income threshold for their household type who do not get a qualifying benefit. Homes with an energy rating better than the applicable limit. Households with EPC 68 (D) or lower but no eligible health condition, who are put on a reserve list rather than approved. Anyone outside Wales - England, Scotland and Northern Ireland have their own schemes.",
+   "from_when": "Open now",
+   "automatic": false,
+   "how_to_claim": "Apply to Nest. Eligibility is checked first, then a home assessment decides what is installed. Owners need a mortgage statement, buildings insurance policy or deeds; private renters need the landlord's details so permission can be requested; benefit claimants need an award letter or Council Tax statement. Contact is through the Welsh Government's home energy advice service."
+  },
+  "notes": "Wales only, so do not tag this to Birmingham or run it as an England story. The income thresholds are measured AFTER mortgage or rent and ignore disability-related payments, which is the detail most write-ups drop. Private tenants can get it but the landlord has to agree, and social tenants cannot. Separate from ECO4, from the Warm Home Discount and from the £100 Welsh household energy payment - a household can be in more than one. Scotland's equivalent is Warmer Homes Scotland.",
+  "used": []
+ },
+ {
+  "id": "warmer-homes-scotland-scheme",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-01",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "Warmer Homes Scotland: funded heating and insulation",
+  "official_page": "https://www.mygov.scot/energy-saving-funding/warmer-homes-scotland-scheme",
+  "figures": [
+   {
+    "value": "6 months",
+    "what": "Minimum time you must have lived in the home before applying - waived if someone in the household is terminally ill",
+    "source": "https://www.mygov.scot/energy-saving-funding/warmer-homes-scotland-scheme",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "12 months",
+    "what": "You cannot apply if Warmer Homes Scotland has already supported you in the last 12 months",
+    "source": "https://www.mygov.scot/energy-saving-funding/warmer-homes-scotland-scheme",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "230 square metres",
+    "what": "Maximum floor area of the property",
+    "source": "https://www.mygov.scot/energy-saving-funding/warmer-homes-scotland-scheme",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "Council tax bands A to G",
+    "what": "The property bands covered - band H is outside the scheme",
+    "source": "https://www.mygov.scot/energy-saving-funding/warmer-homes-scotland-scheme",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "Age 75",
+    "what": "One of the household routes in: someone aged over 75 with no working central heating",
+    "source": "https://www.mygov.scot/energy-saving-funding/warmer-homes-scotland-scheme",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "Scotland",
+   "who": "Homeowners and private rental tenants in Scotland who have lived in the home at least 6 months (not required if terminally ill) and meet one household test - someone receiving certain benefits, someone aged over 75 with no working central heating, or someone terminally ill with a DS1500 or BASRiS certificate - where the property is the main home, in council tax band A to G, 230 square metres or less, has a poor energy rating, and meets the tolerable standard. Improvements can include wall and loft insulation, draught-proofing, central heating including a new gas boiler or an air source heat pump, and renewables. The Scottish Government usually covers the full cost; where there is a contribution, an interest-free loan is available for it.",
+   "excluded": "Council and housing association tenants - the scheme is for owners and private tenants. Anyone Warmer Homes Scotland has already supported in the last 12 months. Properties in council tax band H, properties over 230 square metres, second homes, and properties that do not meet the tolerable standard. Work already carried out, and work done by an installer who is not approved for the scheme - so do not start the job first. Anyone who has lived in the home under 6 months, unless the terminal illness route applies. Anyone outside Scotland.",
+   "from_when": "Open now",
+   "automatic": false,
+   "how_to_claim": "Not automatic. Go through Home Energy Scotland - by phone or its self-assessment tool. An adviser checks eligibility and refers you to the delivery partner, Warmworks, which arranges a survey and the installation."
+  },
+  "notes": "Scotland only - do not tag to Birmingham. Two traps: the 12-month bar on repeat support, and the rule that anything already installed, or installed by a non-approved installer, is not funded, so the referral has to come first. The mygov.scot page says 'certain benefits' without listing them, so check the current list with Home Energy Scotland before stating which benefits qualify. This is separate from the Home Energy Scotland grant and loan, from the Warm Home Discount, and from the Scottish Winter Heating Payment. Wales's equivalent is Nest.",
+  "used": []
+ },
+ {
+  "id": "online-order-14-day-right-to-cancel",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-06-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Buying online: the 14-day right to cancel, even when nothing is wrong",
+  "official_page": "https://www.gov.uk/accepting-returns-and-giving-refunds",
+  "figures": [
+   {
+    "value": "14 days",
+    "what": "Time from delivery in which a customer can cancel an online, mail order or phone order even though the goods are not faulty",
+    "source": "https://www.gov.uk/accepting-returns-and-giving-refunds",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "14 days",
+    "what": "Time after telling the seller, in which the goods must be sent back",
+    "source": "https://www.gov.uk/accepting-returns-and-giving-refunds",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "14 days",
+    "what": "Time within which the seller must refund, counted from getting the goods back; standard delivery costs must be refunded too, though not the extra paid for faster delivery",
+    "source": "https://www.gov.uk/accepting-returns-and-giving-refunds",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "12 months",
+    "what": "How long the right to cancel runs for if the seller never told the customer about it; once the seller does tell them, the 14 days start from that point",
+    "source": "https://www.gov.uk/online-and-distance-selling-for-businesses",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£42",
+    "what": "Value at or below which a distance contract falls outside these rules altogether",
+    "source": "https://www.gov.uk/online-and-distance-selling-for-businesses",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom",
+   "who": "Consumers buying goods or services from a trader at a distance - online, by mail order or over the phone. The right applies regardless of whether anything is wrong with the item, and sits on top of the separate faulty-goods rights. The seller must refund standard delivery as well as the price.",
+   "excluded": "Contracts worth £42 or less. Personalised or custom-made goods, such as made-to-measure curtains. Perishables, such as frozen food or flowers. Newspapers and magazines. Unwrapped CDs, DVDs and computer software, and sealed goods that cannot be returned on health or hygiene grounds once opened, such as underwear. NHS prescriptions and treatment. Financial services - pensions, mortgages, credit, insurance, investments, payment services. Creating or transferring rights in land, and residential lettings. Construction of a new building, though not an extension. Regular deliveries of food, drink or other household consumables to the home or workplace. Gambling. Package travel, timeshares, long-term holiday products, resale and exchange contracts. Goods bought from a vending machine or automated premises. Payphone calls and one-off internet connections. Passenger transport tickets - bus, train and flight. Goods sold by execution or other authority of law. Downloads and streaming follow different rules. Buying from a private seller, rather than a trader, is outside this altogether.",
+   "from_when": "In force now, under the Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013",
+   "automatic": false,
+   "how_to_claim": "Tell the seller you are cancelling within 14 days of delivery - in writing, so there is a record. Then send the goods back within 14 days of telling them. The seller has 14 days from receiving them to refund the price and the standard delivery cost. They can only reduce the refund if the goods have been used or damaged beyond inspecting them."
+  },
+  "notes": "This is not the same as the 30-day right to reject faulty goods under the Consumer Rights Act 2015 - this one needs no fault at all, which is why so many people do not use it. The UK-wide basis is the Consumer Contracts Regulations 2013, a UK statutory instrument whose own exclusions in regulation 6 carry Northern Ireland-specific wording; gov.uk flags separate guidance only for overseas businesses selling into Northern Ireland. The £42 floor, the 12-month extension where the seller stayed quiet, and the fact that return postage can be charged to the customer if the seller said so up front are the three details usually missed. Shop returns in a physical store are a different matter - there is no legal right to change your mind in-store.",
+  "used": []
+ },
+ {
+  "id": "class-1-nic-thresholds-and-employment-allowance-2027-28",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "National Insurance thresholds and rates for 2027-28, and the Employment Allowance",
+  "official_page": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+  "figures": [
+   {
+    "value": "£133 a week",
+    "what": "Class 1 Lower Earnings Limit for 2027 to 2028 (up from £129 in 2026 to 2027) - the earnings floor that gates statutory parental payments and preserves National Insurance credits",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£242 a week",
+    "what": "Class 1 Primary Threshold (employee) for 2027 to 2028 - unchanged from 2026 to 2027",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£96 a week",
+    "what": "Class 1 Secondary Threshold (employer) for 2027 to 2028 - unchanged from 2026 to 2027",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£967 a week",
+    "what": "Class 1 Upper Earnings Limit for 2027 to 2028 - unchanged from 2026 to 2027",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£967 a week",
+    "what": "Upper Secondary Threshold for 2027 to 2028 for under-21s, apprentices under 25 and veterans - employer pays 0% up to this point on those categories",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£481 a week",
+    "what": "Freeport and Investment Zone Upper Secondary Threshold for 2027 to 2028",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "0% / 8% / 2%",
+    "what": "Employee (primary) Class 1 rates for 2027 to 2028: nothing between the Lower Earnings Limit and the Primary Threshold, 8% from the Primary Threshold to the Upper Earnings Limit, 2% above the Upper Earnings Limit",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "0% / 15%",
+    "what": "Employer (secondary) Class 1 rates for 2027 to 2028: nothing below the Secondary Threshold, 15% above it",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£10,500 a year",
+    "what": "Employment Allowance for 2027 to 2028, per eligible employer - unchanged from 2026 to 2027",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Every employer running PAYE and every employee with earnings above the relevant threshold. National Insurance is set UK-wide, so the same figures apply in England, Scotland, Wales and Northern Ireland - unlike income tax, there is no Scottish or Welsh variation.",
+   "excluded": "An employee earning at or below £242 a week pays no employee National Insurance (the band from £133 to £242 is charged at 0%, and earnings below £133 do not even build a National Insurance credit). An employer pays nothing on earnings at or below £96 a week, and nothing at all on an under-21, an apprentice under 25 or a qualifying veteran up to £967 a week. The Employment Allowance is not available to every employer: eligibility conditions sit in separate Employment Allowance guidance and are not set out in this table, so do not claim it for a company whose only employee paid above the Secondary Threshold is a sole director.",
+   "from_when": "6 April 2027",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim for the thresholds - payroll software applies them once it is updated for the new tax year. The Employment Allowance is different: it must be claimed through payroll software by an Employer Payment Summary, and the claim must be made again each tax year."
+  },
+  "notes": "Figures are from Annex A of the Budget 2026 Overview of Tax Legislation and Rates, which tabulates them under the column heading 'Tax year 2027 to 2028'. Treat them as announced but not yet in the main 'Rates and thresholds for employers' guidance - that page for 2027 to 2028 had not been published when this was checked, so the Annex A table is the source. The Lower Earnings Limit is the only Class 1 threshold moving in 2027-28 (£129 to £133); everything else is frozen. Two confusions to avoid: the £133 Lower Earnings Limit is no longer a condition for Statutory Sick Pay (that condition was removed from 6 April 2026) but it still gates statutory maternity, adoption, paternity, shared parental, bereavement and neonatal care pay; and the Secondary Threshold (£96) is far below the Primary Threshold (£242), so an employer can owe National Insurance on a wage on which the employee owes none. The truncated section of Annex A did not yield a Class 1A or Class 1B rate for 2027-28, so none is stated here.",
+  "used": []
+ },
+ {
+  "id": "statutory-sick-pay-rate-2027-28",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Statutory Sick Pay rate for 2027-28",
+  "official_page": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+  "figures": [
+   {
+    "value": "£127.55 a week",
+    "what": "Statutory Sick Pay standard rate proposed for 2027 to 2028",
+    "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£123.25 a week",
+    "what": "Statutory Sick Pay standard rate for 2026 to 2027 - the rate it rises from",
+    "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "28 weeks",
+    "what": "Maximum Statutory Sick Pay payable in total - an employee who has had the maximum does not qualify again",
+    "source": "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "At least one full working day",
+    "what": "The minimum sickness absence (a 'period of incapacity for work') before Statutory Sick Pay is due",
+    "source": "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "8 weeks or less apart",
+    "what": "Gap within which two periods of sickness link together; entitlement ends once a continuous series of linked periods has lasted more than 3 years",
+    "source": "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "Within 7 days",
+    "what": "Deadline for the employer to send form SSP1 where the employee does not qualify - within 7 days of their first day off sick; also within 7 days of Statutory Sick Pay ending unexpectedly, or on or before the start of the 23rd week where it is known it will end before the sickness does",
+    "source": "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Employees who have an employment contract, have done some work under it, have been sick for at least one full working day, and give the employer notice and proof of illness when needed. Since 6 April 2026 there is no minimum earnings condition and no waiting period, so low-paid and short-absence employees are in scope.",
+   "excluded": "An employee does not qualify if they have already had the maximum 28 weeks of Statutory Sick Pay; are getting Statutory Maternity Pay or Maternity Allowance; are off with a pregnancy-related illness in the 4 weeks before the expected week of childbirth; were in custody or on strike on the first day of sickness; are working outside the EU where the employer is not liable for their National Insurance; or received Employment and Support Allowance within 12 weeks of starting or returning to work. The self-employed get no Statutory Sick Pay at all, because it is paid by an employer.",
+   "from_when": "6 April 2027",
+   "automatic": true,
+   "how_to_claim": "Paid by the employer through payroll like wages, with tax and National Insurance deducted - the employee does not claim it, but must tell the employer they are sick within the employer's own time limit (or 7 days if the employer has set none) and give a fit note if the absence runs on. Where the employee does not qualify or entitlement runs out, the employer must give them form SSP1 so they can claim Employment and Support Allowance or Universal Credit instead."
+  },
+  "notes": "The £127.55 figure is PROVISIONAL: it comes from the DWP policy paper 'Proposed benefit and pension rates 2027 to 2028', published 11 November 2026, and takes effect only once the annual uprating order is made. It was not yet in an HMRC rates-and-thresholds page when checked. The rate is a cap, not a floor - the amount due is the lower of the weekly rate and 80% of the employee's normal weekly earnings, a rule introduced from 6 April 2026, so a low-paid part-timer gets 80% of their pay rather than £127.55. Statutory Sick Pay runs on separate Northern Ireland legislation but the rate is the same across the UK. Do not repeat the old three waiting days or the lower earnings limit condition: both were removed from 6 April 2026.",
+  "used": []
+ },
+ {
+  "id": "statutory-parental-pay-rates-2027-28",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Statutory maternity, adoption, shared parental, bereavement and neonatal care pay for 2027-28",
+  "official_page": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+  "figures": [
+   {
+    "value": "£201.11 a week",
+    "what": "Standard rate proposed for 2027 to 2028 for Statutory Maternity Pay, Statutory Adoption Pay, Statutory Shared Parental Pay, Statutory Parental Bereavement Pay, Statutory Neonatal Care Pay and Maternity Allowance (up from £194.32)",
+    "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£133.00 a week",
+    "what": "The earnings threshold for 2027 to 2028 that gates all of those statutory payments - average weekly earnings must be at least this much (up from £129.00). It is the Class 1 Lower Earnings Limit for the year",
+    "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£30.00 a week",
+    "what": "Maternity Allowance threshold for 2027 to 2028 - unchanged. This is a different and much lower test, used for the self-employed and recently employed who cannot get Statutory Maternity Pay",
+    "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "26 weeks",
+    "what": "Continuous employment with the same employer, continuing into the qualifying week, required for Statutory Maternity Pay",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/statutory-payments-manual/spm120200",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "Within 3 weeks",
+    "what": "Deadline for the employee to give medical evidence of the due or birth date after the maternity pay period starts, extendable in exceptional cases to the end of the 13th week of that period",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/statutory-payments-manual/spm120200",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "28 days",
+    "what": "Notice the employee must give the employer of when they expect Statutory Maternity Pay to start; the employer may accept late notice where there is a good reason",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/statutory-payments-manual/spm120200",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Employees whose average weekly earnings in the relevant period are at least the Lower Earnings Limit (£133 for 2027-28) and who meet the conditions for the payment in question - for Statutory Maternity Pay, 26 weeks' continuous employment with the same employer continuing into the qualifying week, still pregnant at the 11th week before the expected week of childbirth (or already given birth), with medical evidence and 28 days' notice given.",
+   "excluded": "An employee with less than 26 weeks' continuous employment at the qualifying week, or with average weekly earnings below £133, gets no Statutory Maternity Pay. Nor does anyone whose earnings do not attract a Class 1 National Insurance liability, or whose employer is not in the UK. The self-employed get none of these payments - Maternity Allowance, on its own £30 test, is the separate route. Intending not to return to work is NOT a disqualification: HMRC's manual says she qualifies even if she does not intend to return to the liable employer.",
+   "from_when": "6 April 2027",
+   "automatic": false,
+   "how_to_claim": "Claimed from the employer, not from HMRC or DWP: the employee gives notice and the medical evidence, and the employer pays it through payroll with tax and National Insurance deducted, recovering most of it from HMRC. Maternity Allowance is claimed from DWP instead."
+  },
+  "notes": "The 2027-28 figures are PROVISIONAL - from the DWP policy paper 'Proposed benefit and pension rates 2027 to 2028' published 11 November 2026, which carries no commencement date and is not yet an HMRC rates page; the uprating order is what makes them law. Two things people mix up: the pay rate (£194.32 rising to £201.11) and the earnings threshold to qualify at all (£129 rising to £133) - they are different numbers doing different jobs. Statutory Paternity Pay rises to the same £201.11 and is held as a separate entry. Note also that the first 6 weeks of Statutory Maternity Pay are 90% of average weekly earnings with no cap, so the £201.11 standard rate only bites from week 7; for the others the payment is the lower of £201.11 and 90% of average weekly earnings. These are UK-wide figures; Northern Ireland runs the same rates under its own statutory payments legislation.",
+  "used": []
+ },
+ {
+  "id": "right-to-work-civil-penalty-45000-and-60000",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-10-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "The civil penalty for employing someone without the right to work",
+  "official_page": "https://www.gov.uk/government/publications/illegal-working-penalties-codes-of-practice-for-employers",
+  "figures": [
+   {
+    "value": "£45,000 per worker",
+    "what": "Starting point for the civil penalty on an employer for a first breach - employing someone who does not have the right to do that work",
+    "source": "https://assets.publishing.service.gov.uk/media/6a608779f869f6a53d0c89e7/30_June_-_Code_of_practice_on_preventing_illegal_working_-_Right_to_Work_Scheme_for_employers.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£60,000 per worker",
+    "what": "Starting point for a repeat breach - where the employer has employed an illegal worker within the previous three years",
+    "source": "https://assets.publishing.service.gov.uk/media/6a608779f869f6a53d0c89e7/30_June_-_Code_of_practice_on_preventing_illegal_working_-_Right_to_Work_Scheme_for_employers.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£5,000 per worker",
+    "what": "Reduction for each mitigating factor - reporting suspected illegal working, and active co-operation with the Home Office",
+    "source": "https://assets.publishing.service.gov.uk/media/6a608779f869f6a53d0c89e7/30_June_-_Code_of_practice_on_preventing_illegal_working_-_Right_to_Work_Scheme_for_employers.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "1 October 2026",
+    "what": "Date from which this version of the code of practice, and these penalty levels, apply - the penalty is set by reference to the code in force at the date of the breach",
+    "source": "https://assets.publishing.service.gov.uk/media/6a608779f869f6a53d0c89e7/30_June_-_Code_of_practice_on_preventing_illegal_working_-_Right_to_Work_Scheme_for_employers.pdf",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "28 days",
+    "what": "Time limit to object in writing after the due date on the Civil Penalty Notice, and the Home Office's own 28 days to respond; then 28 days to appeal from the Objection Outcome Notice",
+    "source": "https://assets.publishing.service.gov.uk/media/6a608779f869f6a53d0c89e7/30_June_-_Code_of_practice_on_preventing_illegal_working_-_Right_to_Work_Scheme_for_employers.pdf",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Every employer in the UK - the code states 'The Scheme applies across the whole of the UK'. It now also reaches a wider range of working arrangements beyond employees, where the extended-liability conditions on written contract terms, control of substitution and identity verification are met.",
+   "excluded": "An employer who established a statutory excuse before the work started does not pay the penalty: a prescribed check done correctly - a manual document check, a Home Office online check or a right to work digital verification service check, with a follow-up check where the person's permission is time-limited, and an Employer Checking Service Positive Verification Notice where one is required. The statutory excuse is lost if the check was done after work began, done incorrectly, or the follow-up was missed. The civil penalty is also not the route where the employer knew or had reasonable cause to believe the person had no right to work - that is the criminal offence instead.",
+   "from_when": "1 October 2026",
+   "automatic": false,
+   "how_to_claim": "Nothing to claim - this is a penalty, issued by the Home Office as a Civil Penalty Notice. The employer defends it by objecting in writing within 28 days on the grounds that it is not liable, that it has a statutory excuse, or that the penalty is too high, and then by appealing to the County Court (England, Wales and Northern Ireland) or the Sheriff Court (Scotland) within 28 days of the objection outcome. An employer that loses an appeal can be ordered to pay the Home Office's costs."
+  },
+  "notes": "Figures are from the code of practice on preventing illegal working (Right to Work Scheme for employers) in force from 1 October 2026; the code was updated on 20 November 2026 to cover a wider range of working arrangements, so the extended-liability wording is new and worth re-reading before next use. The penalty levels are starting points that mitigation reduces, not fixed amounts. Do not describe the £45,000 and £60,000 as per business - they are per worker, so a raid finding three workers is three penalties. The key practical point is timing: the check must be completed BEFORE employment starts, and a correct check is the whole defence. Scheme is UK-wide, but the appeal court differs: Sheriff Court in Scotland, County Court elsewhere.",
+  "used": []
+ },
+ {
+  "id": "payroll-year-end-final-fps-19-april-and-week-53",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-19",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Payroll year end: the final submission, the 19 April cut-off and week 53",
+  "official_page": "https://www.gov.uk/payroll-annual-reporting/send-your-final-payroll-report",
+  "figures": [
+   {
+    "value": "On or before the last payday of the tax year",
+    "what": "Deadline to send the final Full Payment Submission of the year, with the 'final submission for the tax year' field completed - the tax year ends 5 April",
+    "source": "https://www.gov.uk/payroll-annual-reporting/send-your-final-payroll-report",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "19 April",
+    "what": "Cut-off for correcting a wrong payment or deduction for the year just ended by sending an additional FPS with corrected year-to-date figures and '0' in 'pay in this period'",
+    "source": "https://www.gov.uk/payroll-annual-reporting/send-your-final-payroll-report",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "From 20 April",
+    "what": "After the 19 April cut-off, a correction to the closed year is made by sending an FPS showing the correct year-to-date amounts",
+    "source": "https://www.gov.uk/payroll-annual-reporting/send-your-final-payroll-report",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "Tax week 53 / 54 / 56",
+    "what": "What to enter in the 'tax week number' field of the final FPS where a week 53 payment arises: 53 for weekly pay, 54 for fortnightly, 56 for pay every 4 weeks",
+    "source": "https://www.gov.uk/payroll-annual-reporting/send-your-final-payroll-report",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "Employer Payment Summary",
+    "what": "What to send instead of a final FPS where the 'final submission' field was missed, the software has no such field, nobody was paid in the final pay period, or the final FPS went early and nobody was paid for one or more full tax months",
+    "source": "https://www.gov.uk/payroll-annual-reporting/send-your-final-payroll-report",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Every employer operating PAYE in Real Time Information, in all four nations. The week 53 rules apply to employers who pay employees weekly, fortnightly or every 4 weeks.",
+   "excluded": "A week 53 can never arise on a monthly payroll - gov.uk limits it to weekly, fortnightly and 4-weekly pay, so a monthly employer should never enter a week 53, 54 or 56. The 19 April correction route does not apply to the current tax year, only to the year that has just ended; in-year errors are corrected on the next ordinary FPS. An employer who paid nobody in the final pay period does not send a final FPS at all - it sends an Employer Payment Summary instead.",
+   "from_when": "The tax year ends 5 April 2027 and the new one starts 6 April 2027; the correction cut-off is 19 April 2027",
+   "automatic": false,
+   "how_to_claim": "Nothing to claim - these are filing duties. Send the final FPS (or an EPS) through payroll software, update the software and employee records for the new tax year from 6 April, and issue P60s by 31 May."
+  },
+  "notes": "Week 53 is the thing most employers get wrong: the payroll software works it out, but where it happens HMRC applies a week 1 tax basis for that payment, which can leave the employee underpaid on tax - HMRC then issues a P800 to anyone who owes tax because of a week 53 payment, so warn affected staff rather than letting the letter surprise them. The gov.uk page does not say which years produce a week 53, only which pay frequencies can. Note the two different roles of 19 April: on this page it is the cut-off for amending the closed year by FPS, and it is also the date by which the final PAYE payment for the year must reach HMRC where paying other than electronically - the payment deadline sits on a different page and is not sourced here, so do not merge the two. The final FPS deadline is the last payday, NOT 19 April: that is a common and expensive confusion. The P60 deadline is not restated here: it is held separately in the bank and the page sourced for this entry does not state it.",
+  "used": []
+ },
+ {
+  "id": "cis-gross-payment-status-tests-and-removal",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "en",
+   "ola",
+   "bham"
+  ],
+  "title": "CIS gross payment status: the three tests, and how HMRC takes it away",
+  "official_page": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/gross-payment-status",
+  "figures": [
+   {
+    "value": "£30,000",
+    "what": "Net construction turnover a SOLE TRADER must show in the 12 months before the application date to pass the turnover test - '£30,000 if you're a sole trader'. HMRC looks at turnover for the last 12 months, ignoring VAT and the cost of materials",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/gross-payment-status",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£30,000 per partner or director",
+    "what": "The multiple turnover threshold: £30,000 multiplied by the maximum number of partners (or, for a company, 'relevant persons') at any one time in the 12 months before the application - '£30,000 for each partner in a partnership' and '£30,000 for each director of a company'. Legislative basis: FA04/Sch11/para 7(2) for partnerships and FA04/Sch11/para 11(2)(a) for companies",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/construction-industry-scheme-reform/cisr44100",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "£100,000",
+    "what": "The ALTERNATIVE turnover test, available only to partnerships and companies, not sole traders: net construction turnover of at least £100,000 in the 12 months before the application for the whole business - 'or at least £100,000 for the whole partnership' / 'at least £100,000 for the whole company'. Legislative basis: SI 2005/2045 reg 28(2) (partnerships) and reg 28(3) (companies); the sole trader standard test is reg 28(1)",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/construction-industry-scheme-reform/cisr44100",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "5 or fewer people",
+    "what": "Where a company is controlled by five or fewer people, GOV.UK states each of them must have £30,000 annual turnover",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/gross-payment-status",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "a business bank account",
+    "what": "The business test, as applied by HMRC: the applicant 'must provide details of a current bank account through which their business is conducted' and confirm they are carrying out construction operations in the UK. GOV.UK states the business must be 'run through a bank account'. HMRC's system checks the account is valid but does NOT verify that it belongs to the applicant, and cannot check building society accounts, foreign accounts, old accounts or recently opened accounts",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/construction-industry-scheme-reform/cisr43020",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "FA04/S64, tolerances in SI 2005/2045 reg 32",
+    "what": "The compliance test (HMRC's Tax Treatment Qualification Test): 'FA04/S64 specifies the conditions that must be met in order to pass the compliance test', and 'These conditions are subject to certain tolerances defined in SI2005/2045 reg 32'. In plain terms HMRC checks that you have 'paid your tax and National Insurance on time in the past'; a small amount of late returns or payments is allowed",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/construction-industry-scheme-reform/cisr43020",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "6 April 2024",
+    "what": "Date from which compliance with VAT filing and payment obligations was added to the CIS compliance test - the measure 'adds compliance with VAT filing and payment obligations to the current compliance test'. Minor VAT compliance failures are not taken into account, status is not removed where there is a reasonable excuse, and status 'will only be removed for severe and repeated non-compliance'",
+    "source": "https://www.gov.uk/government/publications/construction-industry-scheme-reform-from-6-april-2024/strengthening-the-tests-for-gross-payment-status-for-the-construction-industry-scheme",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "every year",
+    "what": "HMRC 'will review your business every year, to decide if you can keep your status'. For a limited company HMRC reviews the company itself, not its directors or shareholders",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/annual-review",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "90 days",
+    "what": "If you do not reply to HMRC's warning letter, or HMRC does not accept your explanation, HMRC writes to say it is 'withdrawing your gross payment status in 90 days'",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/annual-review",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "30 days",
+    "what": "Time from the date of HMRC's withdrawal letter in which to appeal against removal of gross payment status",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/annual-review",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "1 year",
+    "what": "After cancellation you must wait before reapplying - 'you need to wait a year from the date of the cancellation before you can reapply'",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/annual-review",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "immediate cancellation, and a 5-year bar for behaviour on or after 6 April 2026",
+    "what": "Under FA 2004 s66(4) registration for gross payment 'may be cancelled with immediate effect' where HMRC has reasonable grounds to suspect certain false, fraudulent or knowing failures. After an s66(4) cancellation the subcontractor cannot re-apply for gross payment status within ONE year of cancellation taking effect where the behaviour arose before 6 April 2026; for behaviour on or after 6 April 2026 the bar is FIVE years. Cancellation under s66(1) takes effect from the end of the period prescribed in regulations (s66(2))",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/construction-industry-scheme-reform/cisr16110",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "A CIS subcontractor - sole trader, partnership or company - carrying out construction operations in the UK that applies to be paid gross and passes all three statutory tests: the business test (business run through a bank account, construction operations in the UK), the turnover test (net construction turnover excluding VAT and materials at or above the threshold in the 12 months before the application) and the compliance test (tax, National Insurance and, since 6 April 2024, VAT returns and payments made on time, subject to the tolerances in SI 2005/2045 reg 32).",
+   "excluded": "A subcontractor who fails ANY one of the three tests gets nothing - gross payment status is all or nothing, and failing the turnover test alone is enough. A sole trader CANNOT use the £100,000 alternative turnover test; that route exists only for partnerships and companies. Turnover counted is net construction turnover, so VAT and the cost of materials are stripped out before the threshold is applied, and a business whose invoices are mostly materials can fail on a headline turnover well above £30,000. A company controlled by five or fewer people must show £30,000 for each of them. A subcontractor whose status was cancelled cannot reapply for one year from the date of cancellation - and where HMRC cancelled with immediate effect under FA 2004 s66(4) for behaviour on or after 6 April 2026, the bar is five years. HMRC's business test does not accept a building society account, a foreign account, an old account or a recently opened account as a verified business bank account.",
+   "from_when": "The three tests are in Finance Act 2004 s63-66 and Schedule 11 with thresholds in SI 2005/2045 reg 28. VAT filing and payment compliance was added to the compliance test from 6 April 2024. The five-year bar on re-applying after an immediate cancellation applies to behaviour on or after 6 April 2026.",
+   "automatic": false,
+   "how_to_claim": "Apply to HMRC for payment under gross payment status when registering as a CIS subcontractor (online, or on the paper registration forms for a sole trader, partnership or company). HMRC then applies the business, turnover and compliance tests, and reviews the business every year afterwards. There is no claim to make once granted - the contractor pays without deduction - but losing it is not automatic either: HMRC writes first, you have 30 days to appeal and withdrawal takes effect 90 days after the letter."
+  },
+  "notes": "The thresholds live in HMRC's CIS Reform manual, not on the guidance page: CISR44100 'turnover test: the threshold explained' gives £30,000 (SI 2005/2045 reg 28(1)), the multiple thresholds (FA04/Sch11/para 7(2) and para 11(2)(a)) and the £100,000 alternative (reg 28(2) and (3)). CISR43020 sets out how HMRC applies the business and compliance tests and cites FA04/S64 and SI 2005/2045 reg 32. CISR16110 covers FA 2004 s66 cancellation, including the immediate-effect power at s66(4) and the one-year / five-year bar on re-applying. Confusions to avoid: (1) the turnover test is NET construction turnover - excluding VAT and the cost of materials - not total sales; (2) £100,000 is an alternative for partnerships and companies only, never for a sole trader; (3) for a company HMRC reviews the COMPANY's compliance at the annual review, not the directors' personal records, even though the directors' count sets the turnover threshold on application; (4) removal is not instant in a compliance-failure case - 90 days' notice with a 30-day appeal window - but it IS instant under s66(4) fraud grounds; (5) do not describe gross payment status as 'no tax to pay' - it only removes the deduction at source, the tax is still due through Self Assessment or Corporation Tax.",
+  "used": []
+ },
+ {
+  "id": "cis-verifying-a-subcontractor-before-the-first-payment",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "en",
+   "ola",
+   "bham"
+  ],
+  "title": "Verifying a CIS subcontractor: before the first payment, and the 2-tax-year rule",
+  "official_page": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/verify-subcontractors",
+  "figures": [
+   {
+    "value": "before the first payment",
+    "what": "'Before making a first payment to a subcontractor the contractor must confirm that the subcontractor is registered with CIS.' GOV.UK: you must verify a new subcontractor before you pay them",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/construction-industry-scheme-reform/cisr51050",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "current or last 2 tax years",
+    "what": "You do NOT have to verify a subcontractor again if the previous payment to them was made in the current tax year or the two previous tax years; GOV.UK puts it as having to verify previously used subcontractors who 'have not been included on a CIS return' 'in the current or last 2 tax years'. CIS340 para 3.2 states a contractor need not verify if they 'last included that subcontractor on a return in the current or 2 previous tax years'",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/verify-subcontractors",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "V0004528765",
+    "what": "The format of the verification reference number HMRC gives the contractor on verifying a subcontractor - 'When HMRC verify a subcontractor, we'll give the contractor a verification reference number' (CIS340 para 3.8)",
+    "source": "https://www.gov.uk/government/publications/construction-industry-scheme-cis-340/construction-industry-scheme-a-guide-for-contractors-and-subcontractors-cis-340",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "V0004528765/A",
+    "what": "Where a subcontractor cannot be matched and verified, HMRC 'will add one or two letters to the end of the number so that it's unique to that subcontractor' - this unmatched verification number must be shown on the monthly return for that subcontractor (CIS340 para 3.8)",
+    "source": "https://www.gov.uk/government/publications/construction-industry-scheme-cis-340/construction-industry-scheme-a-guide-for-contractors-and-subcontractors-cis-340",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "what HMRC tells you",
+    "what": "On verification HMRC states 'whether they're registered for the Construction Industry Scheme' and 'what rate of deduction to use or if you can pay them without making deductions'. CIS340 para 2.17 states 'There are 2 rates of deduction' - standard and higher - with gross payment, 'that is without any deductions taken from the payment', as the third outcome (para 3.7)",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/verify-subcontractors",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "your UTR, accounts office reference and employer reference",
+    "what": "What the contractor needs in order to verify: the contractor's UTR, HMRC accounts office reference and employer reference, plus the subcontractor's UTR and related details",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/verify-subcontractors",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "less than £1,000",
+    "what": "HMRC 'can authorise deemed contractors not to apply the scheme to ... construction operations amounting to less than £1,000' (CIS340 para 2.7). The £1,000 excludes VAT and the cost of materials, and the arrangement does NOT apply to mainstream contractors",
+    "source": "https://www.gov.uk/government/publications/construction-industry-scheme-cis-340/construction-industry-scheme-a-guide-for-contractors-and-subcontractors-cis-340",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Every CIS contractor - mainstream construction businesses and deemed contractors - before making the FIRST payment to a subcontractor. Verification is done with HMRC (online CIS service or by phone) and produces a verification reference number plus the deduction rate to apply.",
+   "excluded": "You do NOT have to verify a subcontractor you have already used, provided the previous payment to them was made, or they were included on a CIS monthly return, in the current tax year or the two previous tax years. A deemed contractor (a business outside construction that is in CIS because of its construction spend) can be AUTHORISED BY HMRC not to apply the scheme at all to a contract for construction operations of less than £1,000 excluding VAT and the cost of materials - but that authorisation must be obtained from HMRC, it is not automatic, and it is not available to mainstream contractors. Verification does not change the subcontractor's status: a subcontractor HMRC cannot match is paid at the higher rate with an unmatched verification number, not left undeducted.",
+   "from_when": "Current rules under the CIS as reformed from 6 April 2007; the current-or-two-previous-tax-years rule and the verification reference number are long-standing and unchanged as at 7 December 2026.",
+   "automatic": false,
+   "how_to_claim": "The contractor must verify - it is a duty, not a relief. Verify through HMRC's CIS online service or the CIS helpline before the first payment, record the verification reference number, and use the deduction rate HMRC gives. A deemed contractor wanting the sub-£1,000 exclusion must ask HMRC for authorisation."
+  },
+  "notes": "The rule lives in two places that say the same thing differently: GOV.UK 'Verify subcontractors' states you must verify previously used subcontractors who have not been on a CIS return 'in the current or last 2 tax years', and CIS340 para 3.2 states you need not verify where you 'last included that subcontractor on a return in the current or 2 previous tax years'. HMRC's CISR manual at CISR51050 confirms verification is required 'before making a first payment'. The verification reference number and the unmatched variant with one or two letters appended are at CIS340 para 3.8. The sub-£1,000 deemed contractor authorisation is CIS340 para 2.7 - do NOT present it as a general £1,000 de minimis for all contractors; it needs HMRC authorisation and does not apply to mainstream contractors. Confusion to avoid: verification tells you the DEDUCTION RATE; the deduction is still taken from the labour element only, since materials and VAT come out first. Deduction rates themselves are already banked under cis-monthly-returns, so this entry is about the verification duty and the 2-tax-year window.",
+  "used": []
+ },
+ {
+  "id": "companies-house-change-accounting-reference-date",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "en",
+   "ola",
+   "bham"
+  ],
+  "title": "Changing your company's year end: the 18-month ceiling and the 5-year rule",
+  "official_page": "https://www.gov.uk/change-your-companys-year-end",
+  "figures": [
+   {
+    "value": "1 day",
+    "what": "The minimum amount by which a financial year can be shortened - 'the minimum period you can shorten it by is 1 day'. There is no limit on how often you can shorten: 'You can shorten your company's financial year as many times as you like'",
+    "source": "https://www.gov.uk/change-your-companys-year-end",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "18 months",
+    "what": "Maximum length of an accounting reference period after extension - 'An accounting reference period may not be extended so as to exceed 18 months' (Companies Act 2006 s392). A notice that would push the period past 18 months is ineffective. The limit does not apply where the company is in administration",
+    "source": "https://www.legislation.gov.uk/ukpga/2006/46/part/15/chapter/3",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "once every 5 years",
+    "what": "How often a company may lengthen its financial year. An extension is 'not effective if given less than five years after the end of an earlier accounting reference period' that was previously extended under Companies Act 2006 s392",
+    "source": "https://www.legislation.gov.uk/ukpga/2006/46/part/15/chapter/3",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "three exceptions to the 5-year rule",
+    "what": "GOV.UK allows more frequent lengthening where 'the company is in administration', where 'you're aligning dates with a subsidiary or parent company', or where 'you have special permission from Companies House'. Companies Act 2006 s392 puts the same exceptions as: a subsidiary or parent of another UK undertaking where the new date matches that undertaking's accounting reference date (or financial year end if it is not a company); where the Secretary of State directs otherwise; and where the company is in administration",
+    "source": "https://www.gov.uk/change-your-companys-year-end",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "you cannot change it once accounts are overdue",
+    "what": "'You cannot change your company's year end when its accounts are overdue.' Companies Act 2006 s392 puts it as: a notice may not be given in respect of a PREVIOUS accounting reference period if the filing deadline for that period's accounts and reports has already expired",
+    "source": "https://www.gov.uk/change-your-companys-year-end",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Any company on the Companies House register wanting to change its accounting reference date. The change is made by notice to the registrar and can be applied either to the company's current accounting reference period or to its immediately previous one; the notice must state whether the period is being shortened or extended.",
+   "excluded": "You cannot change the year end at all once the accounts for the period concerned are OVERDUE - the notice is ineffective if the filing deadline for that previous period has already expired, so this is not a way to buy time after missing a deadline. You cannot extend a period beyond 18 months. You cannot extend more than once in five years unless the company is in administration, you are aligning with a UK parent or subsidiary undertaking's date, or Companies House gives special permission. Shortening is unrestricted in frequency but cannot be by less than 1 day.",
+   "from_when": "Companies Act 2006 s392, in force and unchanged as at 7 December 2026.",
+   "automatic": false,
+   "how_to_claim": "File a notice of change of accounting reference date with Companies House - online through the WebFiling service, or on the paper form for change of accounting reference date. It must be filed while the accounts for the period are still within their filing deadline."
+  },
+  "notes": "The rule lives in Companies Act 2006 s392 (Part 15 Chapter 3); GOV.UK 'Change your company's year end' is the plain-English version and matches it. Confusions to avoid: (1) shortening and lengthening are treated completely differently - unlimited shortening, once-in-five-years lengthening; (2) extending the accounting period does NOT give the full nine months again in every case - for a lengthened first or shortened period the filing deadline can be three months from the new accounting reference date, which is the point most often missed, and that interaction sits in the already-banked companies-house-accounts-deadline entry; (3) this is not an extension of a filing deadline - that is a separate application, see companies-house-extend-accounts-filing-deadline; (4) the 18-month ceiling is a ceiling on the PERIOD, not on the filing deadline.",
+  "used": []
+ },
+ {
+  "id": "companies-house-extend-accounts-filing-deadline",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "en",
+   "ola",
+   "bham"
+  ],
+  "title": "Asking Companies House for more time to file accounts",
+  "official_page": "https://www.gov.uk/prepare-file-annual-accounts-for-limited-company/apply-to-extend-your-accounts-filing-deadline",
+  "figures": [
+   {
+    "value": "before your filing deadline",
+    "what": "The application must be made in time - 'You must apply for the extension before your filing deadline' (GOV.UK). Companies House's own extensions service puts it as 'You must send your application to us before your normal filing deadline'",
+    "source": "https://www.gov.uk/prepare-file-annual-accounts-for-limited-company/apply-to-extend-your-accounts-filing-deadline",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "an event outside your control",
+    "what": "The ground for an extension - 'an event outside your control - for example, if a fire destroyed company records before your filing deadline'. Companies House: 'You can apply for more time to file if something has happened that is out of your control' and the application 'should include a full explanation of why you need the extension'",
+    "source": "https://www.gov.uk/prepare-file-annual-accounts-for-limited-company/apply-to-extend-your-accounts-filing-deadline",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "you say how much time you need",
+    "what": "There is no stated standard length of extension on either page; the applicant must explain 'how much more time you'll need to file your accounts'",
+    "source": "https://www.gov.uk/prepare-file-annual-accounts-for-limited-company/apply-to-extend-your-accounts-filing-deadline",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "already extended, or shortened your accounting period",
+    "what": "The eligibility bar: 'You may not be eligible if you've already extended your filing deadline, or shortened your accounting period'",
+    "source": "https://www.gov.uk/prepare-file-annual-accounts-for-limited-company/apply-to-extend-your-accounts-filing-deadline",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "online extensions service",
+    "what": "Companies House runs a dedicated online service for applying to extend the accounts filing deadline, at find-and-update.company-information.service.gov.uk/extensions",
+    "source": "https://find-and-update.company-information.service.gov.uk/extensions",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "A company that cannot file its annual accounts by the Companies House deadline because of an event outside its control, applying to Companies House before that deadline with a full explanation and the extra time needed.",
+   "excluded": "A company that applies AFTER the filing deadline has passed gets nothing - the application must reach Companies House before the normal deadline, and the automatic late filing penalty applies from day one once the deadline is missed. GOV.UK states you may not be eligible if you have already extended your filing deadline, or if you have shortened your accounting period. Being busy, waiting on an accountant, or simply not having the records ready is not 'an event outside your control' - the example Companies House gives is a fire destroying company records. No length of extension is guaranteed: neither GOV.UK nor the Companies House service states a maximum, so do not promise three months.",
+   "from_when": "Current Companies House practice as at 7 December 2026; the online extensions service is live.",
+   "automatic": false,
+   "how_to_claim": "Apply through the Companies House online extensions service before the filing deadline, giving a full explanation of the event outside your control and how much more time you need. Companies House decides; it is not granted on request."
+  },
+  "notes": "The two primary pages are the GOV.UK guide section 'Apply to extend your accounts filing deadline' and Companies House's own extensions service page. IMPORTANT for accuracy: neither page states a maximum extension length, so any '3 months' figure in circulation comes from the WITHDRAWN COVID-era temporary measures (the Corporate Insolvency and Governance Act 2020 automatic extensions), which have ended - do not quote it. The hard eligibility point is the one most often got wrong: applying after the deadline is useless, and having already extended or having shortened the accounting period can rule you out. Pair this with the already-banked companies-house-late-filing-penalties entry: the penalty is automatic from day one with no grace period, so the extension application is the only lever and it has to be pulled early.",
+  "used": []
+ },
+ {
+  "id": "vat-reduced-rate-empty-home-renovation-two-year-rule",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-01",
+  "brands": [
+   "en",
+   "ola",
+   "bham"
+  ],
+  "title": "The 5% VAT rate on renovating an empty home: the 2-year rule",
+  "official_page": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+  "figures": [
+   {
+    "value": "5%",
+    "what": "VAT Notice 708 section 8.1.1 - you 'may be able to charge VAT at the reduced rate of 5%' on the renovation or alteration of qualifying residential premises that have been empty for the qualifying period",
+    "source": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "2 years",
+    "what": "VAT Notice 708 section 8.3.1 - the first rule: 'in the 2 years immediately before renovation works start, the qualifying residential premises has not been lived in'. If the premises WERE lived in during those 2 years, all the work is standard-rated",
+    "source": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "squatters and property guardians are ignored",
+    "what": "VAT Notice 708 section 8.3.3 - occupation by squatters or 'guardians', and non-residential use, can be ignored when deciding whether the premises have been lived in",
+    "source": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "a letter from an Empty Property Officer is enough on its own",
+    "what": "VAT Notice 708 section 8.3.2 - evidence HMRC accepts of the empty period: 'Electoral Roll and Council Tax records, utilities companies, Empty Property Officers in local authorities'. A letter from a local authority Empty Property Officer certifying 2 years empty needs no other evidence",
+    "source": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "1 year from acquisition",
+    "what": "VAT Notice 708 section 8.3.4, the 'second rule' - for a SINGLE HOUSEHOLD DWELLING only, the reduced rate can still apply even though the dwelling has been lived in recently, if: it had not been lived in for 2 years before the occupier acquired it; no renovation or alteration was carried out in the 2 years before that acquisition (minor work to keep it dry and secure is ignored); the services are supplied TO THE OCCUPIER; and 'Your services take place within 1 year of the occupier acquiring the dwelling'",
+    "source": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "four kinds of qualifying residential premises",
+    "what": "VAT Notice 708 section 8.2 - a single household dwelling; a multiple occupancy dwelling such as bed-sits; a building (or part) that when last lived in was used for a relevant residential purpose and will be used solely for that purpose after the work; and a building that was one of several on one site used together as a unit for such a purpose and will be used that way afterwards",
+    "source": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "what stays standard-rated",
+    "what": "VAT Notice 708 section 8.4 - building materials and work to the fabric of the dwelling are reduced-rated, plus certain site works for water, power, heat, access, drainage, security and waste disposal, but 'All other services are standard-rated': goods that are not building materials (HMRC's examples are 'carpets or fitted bedroom furniture'), scaffolding hire, landscaping and professional services such as architects and surveyors. Section 8.4.2 - work requiring planning consent or building control approval that has not been granted is standard-rated",
+    "source": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "changed number of dwellings conversions",
+    "what": "VAT Notice 708 section 7.1.2 - the parallel 5% relief for a 'changed number of dwellings' conversion has three basic conditions: a qualifying conversion is carried out; a valid certificate is held where necessary; and the services are qualifying services. Section 7.3 - a qualifying conversion occurs where after conversion the premises contain 'a greater or lower number (but not less than one) of single household dwellings', but not where the number in part of the premises is unchanged. Section 7.3.1 - 'Work that is unrelated to changing the number of dwellings cannot be reduced-rated'",
+    "source": "https://www.gov.uk/guidance/buildings-and-construction-vat-notice-708",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "A VAT-registered contractor supplying qualifying services of renovation or alteration of qualifying residential premises that have not been lived in during the 2 years immediately before the work starts. The contractor charges 5% instead of 20%; the customer - typically a homeowner, landlord or developer - gets the benefit through the lower price.",
+   "excluded": "Premises lived in at any point during the 2 years before work starts do not qualify at all, and the whole job is standard-rated (section 8.3.4, first rule). Under the second rule (recently occupied dwelling bought empty), the relief is given only on services supplied TO THE OCCUPIER, so a SUBCONTRACTOR must standard-rate its work, and the second rule applies to single household dwellings only - never to multiple occupancy dwellings or relevant residential purpose buildings. Goods that are not building materials - HMRC names carpets and fitted bedroom furniture - scaffolding hire, landscaping and professional fees (architects, surveyors) stay at 20%. Work that needs planning consent or building control approval that has not been granted is standard-rated. On a changed number of dwellings conversion, work unrelated to changing the number of dwellings cannot be reduced-rated, and there is no relief where the number of dwellings in part of the premises is unchanged. This is a rate the supplier charges, not a refund scheme: a homeowner buying materials for themselves cannot apply 5% to that purchase.",
+   "from_when": "Long-standing relief, restated in the current edition of VAT Notice 708 as read on 7 December 2026. Rates and conditions unchanged at that date.",
+   "automatic": false,
+   "how_to_claim": "The supplier applies the 5% rate on the invoice for the qualifying supply and must hold evidence that the premises were empty for the qualifying period - a letter from the local authority's Empty Property Officer is sufficient on its own, otherwise Electoral Roll, Council Tax, or utility company records. There is no claim to HMRC. Where a certificate is required (relevant residential purpose premises, and certain conversions) the supplier must hold it."
+  },
+  "notes": "This lives in VAT Notice 708 sections 8.1 to 8.4 (empty residential premises) and section 7 (changed number of dwellings conversions) - the GOV.UK top-level construction pages do not carry the 2-year rule or the evidence list, so cite the notice sections. Confusions to avoid: (1) the test is 'not lived in' for 2 years, and squatters or property guardians do not break it (8.3.3), so a property that looks occupied can still qualify; (2) the second rule at 8.3.4 is the one clients hear about third-hand - it only works for a single household dwelling, only for services supplied to the occupier, only within 1 year of acquisition, and it knocks subcontractors out of the relief entirely; (3) the 5% is NOT a DIY reclaim - that is the separate DIY Housebuilders Scheme, already banked; (4) a 10-year empty property converted so the number of dwellings changes may qualify under section 7 instead, on different conditions; (5) the notice is very long (around 262,000 characters) and sections 7 and 8 are not reachable in a single fetch - read from around character 55,000.",
+  "used": []
+ },
+ {
+  "id": "vat-self-billing-arrangements",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "en",
+   "ola",
+   "bham"
+  ],
+  "title": "VAT self-billing: raising your supplier's invoices without losing the input tax",
+  "official_page": "https://www.gov.uk/guidance/self-billing-notice-70062",
+  "figures": [
+   {
+    "value": "a written agreement with a start and expiry date",
+    "what": "VAT Notice 700/62 section 3.1 - a valid self-billing agreement must 'bind both you and your supplier - this means it should be in writing, either on paper or in electronic form', must contain a start date and an expiry date, must record the supplier's agreement not to raise its own VAT invoices for the supplies covered and to accept each self-billed invoice, and must require the supplier to tell the self-biller if it deregisters, transfers its business or gets a new VAT number",
+    "source": "https://www.gov.uk/guidance/self-billing-notice-70062",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "every 12 months",
+    "what": "VAT Notice 700/62 section 3.3.2 - 'It is advisable to carry out a review every 12 months.' Section 3.3.1 - if you continue self-billing after the agreement's expiry date you must review it and be able to give HMRC evidence that the supplier agreed to a further period",
+    "source": "https://www.gov.uk/guidance/self-billing-notice-70062",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "'SELF-BILLING'",
+    "what": "VAT Notice 700/62 section 4.2 - 'You must clearly mark each self-billed invoice you raise with the reference: SELF-BILLING.' This marking is a legal requirement. Section 4.1 - the invoice must also show the supplier's name, address and VAT registration number plus the other details of a full VAT invoice. HMRC advises adding the wording that the VAT shown is the supplier's output tax due to HMRC",
+    "source": "https://www.gov.uk/guidance/self-billing-notice-70062",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "never for an unregistered or deregistered supplier",
+    "what": "VAT Notice 700/62 section 4.1 - you must not issue self-billed invoices 'on behalf of suppliers who are not registered, or who have cancelled their VAT registration'. Section 1.1 - you may only self-bill suppliers who have agreed to the method and have a self-billing agreement with you",
+    "source": "https://www.gov.uk/guidance/self-billing-notice-70062",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "assessment, penalty and interest",
+    "what": "VAT Notice 700/62 section 3.4 - where there is no agreement, 'HMRC may assess you for tax and charge you a penalty if you have claimed input tax on them'. Section 4.6 - if you break the self-billing rules 'the self-billed invoices you issue will not be proper invoices' and the supplier then has to issue its own. Section 4.7 - incorrectly claimed input tax can lead to an assessment, possibly with a penalty and interest",
+    "source": "https://www.gov.uk/guidance/self-billing-notice-70062",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "A VAT-registered customer (the self-biller) that has a written self-billing agreement with its VAT-registered supplier, under which the customer raises the VAT invoice for the supply on the supplier's behalf and the supplier agrees not to issue its own.",
+   "excluded": "You must NOT self-bill for a supplier that is not VAT registered, or that has cancelled its VAT registration - and the agreement must oblige the supplier to tell you if that happens. Self-billing without a written agreement binding both parties gets you nothing: HMRC may assess the input tax claimed and charge a penalty. An invoice not clearly marked 'SELF-BILLING', or raised after the agreement's expiry date without a documented further agreement, is not a proper VAT invoice, so the input tax on it is not recoverable and the supplier has to issue its own invoice instead. The supplier remains liable for the output tax shown on invoices the customer raises, which is why the arrangement is only as safe as its paperwork.",
+   "from_when": "Current edition of VAT Notice 700/62, read 7 December 2026; underlying rules in the VAT invoicing regulations (SI 2003/3220 amended the VAT Regulations 1995 to give effect to self-billing).",
+   "automatic": false,
+   "how_to_claim": "Put a written self-billing agreement in place with each supplier BEFORE self-billing starts, with a start and expiry date; mark every self-billed invoice 'SELF-BILLING'; review the agreement every 12 months and keep evidence of the supplier's agreement to any further period; keep copies of the agreements and of all self-billed invoices, including those raised for the supplier."
+  },
+  "notes": "The conditions live in VAT Notice 700/62 sections 1.1, 3.1, 3.3.1, 3.3.2, 3.4, 4.1, 4.2, 4.6 and 4.7 - the general VAT invoice guidance in Notice 700 section 16 only mentions in passing that a supplier need not issue an invoice where the customer self-bills, so cite 700/62 for the rules. HMRC publishes an example self-billing agreement alongside the notice. Confusions to avoid: (1) self-billing does not move the VAT liability - the SUPPLIER still owes the output tax shown on an invoice the customer raised; (2) the expiry date is not decoration - carrying on past it without a documented renewal invalidates the invoices; (3) the 'SELF-BILLING' marking is mandatory, not best practice; (4) a self-biller cannot recover input tax on a self-billed invoice raised for a supplier who has deregistered, even if the supply was real. HMRC's assurance approach to self-billers is at VATREC15050 for anyone needing the internal manual view.",
+  "used": []
+ },
+ {
+  "id": "sdlt-group-relief-clawback-change-of-control-oct-2026",
+  "verified": "2026-12-07",
+  "recheck_after": "2027-04-30",
+  "brands": [
+   "bham"
+  ],
+  "title": "SDLT group relief: winding-up no longer blocks clawback if control changes within 3 years",
+  "official_page": "https://www.gov.uk/government/publications/stamp-duty-land-tax-changes-to-group-relief",
+  "figures": [
+   {
+    "value": "29 October 2026",
+    "what": "Effective date of transaction from which the new change-of-control test for the winding-up exception applies",
+    "source": "https://www.gov.uk/government/publications/stamp-duty-land-tax-changes-to-group-relief",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "3 years",
+    "what": "Period after the group-relieved land transaction within which a change of control of the purchasing company triggers withdrawal of group relief and an additional SDLT charge",
+    "source": "https://www.gov.uk/government/publications/stamp-duty-land-tax-changes-to-group-relief",
+    "read": "2026-12-07"
+   },
+   {
+    "value": "England and Northern Ireland",
+    "what": "The only parts of the UK where SDLT applies at all - 'SDLT is a tax on land transactions in England and Northern Ireland'",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/stamp-duty-land-tax-manual/sdltm00030",
+    "read": "2026-12-07"
+   }
+  ],
+  "scope": {
+   "nation": "England and Northern Ireland only",
+   "who": "Companies that claimed SDLT group relief on a land or property transaction with an effective date on or after 29 October 2026, where the winding-up exception to the degrouping clawback would otherwise have applied and control of the purchasing company then changes within 3 years of that transaction",
+   "excluded": "Land transactions in Scotland (LBTT applies instead) and in Wales (LTT applies instead) - SDLT does not apply there at all, so the change cannot bite; transactions with an effective date before 29 October 2026, which keep the old winding-up exception; purchasers that never claimed group relief; groups where control of the purchasing company does not change within the 3 year window",
+   "from_when": "Transactions with an effective date on or after 29 October 2026",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim - this is a withdrawal of relief, not a relief. Group relief itself is claimed on the SDLT return; the clawback operates by law when the conditions are met and gives rise to an additional SDLT charge, so the purchaser must self-assess and report it."
+  },
+  "notes": "Rule lives in the SDLT group relief withdrawal provisions (FA 2003 Sch 7 Part 1); HMRC's narrative is the policy paper 'Stamp Duty Land Tax: changes to group relief'. Nation point is confirmed at SDLTM00030 ('SDLT is a tax on land transactions in England and Northern Ireland'), with SDLTM00010 pointing to LBTT (Scotland) and LTT (Wales). Confusion to avoid: this is NOT a change to who can claim group relief, and NOT a new clawback period - the 3 year window already existed. What changed is that winding up the vendor no longer shelters the group from clawback once control of the purchaser changes in that window. Do not state this as UK-wide. HMRC's own policy paper does not state the nation, so the nation must be cited from SDLTM00030.",
+  "used": []
  }
 ]
