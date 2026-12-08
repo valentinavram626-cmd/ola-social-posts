@@ -4281,7 +4281,9 @@
    "how_to_claim": "Nothing to claim and no return to file - HMRC issues the PA302 by post or to your Personal Tax Account. Check the figures against your own records, pay by the date on the letter, and report a query to HMRC within 60 days if anything is wrong."
   },
   "notes": "The practical warning is that a PA302 looks like a letter and gets filed in a drawer. It is a legally enforceable assessment with a payment date, and penalties and interest follow if it is ignored. The two-stage dispute route matters: you first raise a query within 60 days of the issue date - that is not an appeal - and only once HMRC closes the query do you have 30 days to appeal in writing. An unresolved query auto-closes after 6 months, which can quietly start the appeal clock. Note also that the payment date is not always 31 January: if HMRC's reconciliation ran after 24 October, the due date is 3 months and 7 days from the reconciliation date, which is why letters carry their own date. Nation differences: none in the mechanism; Scottish and Welsh taxpayers can receive a Simple Assessment calculated at their own income tax rates. Commonly confused with: the P800 tax calculation (same look, different legal status - a P800 is not an assessment and often shows a refund); Self Assessment itself (a Simple Assessment is HMRC assessing you, not you assessing yourself); and the P2 tax code notice, which changes future deductions rather than billing for a past year.",
-  "used": []
+  "used": [
+   "2026-12-09"
+  ]
  },
  {
   "id": "hmrc-payment-clearing-times-31-january",
@@ -22528,7 +22530,9 @@
    "how_to_claim": "apply to Birmingham City Council. It is a means-tested discount on the council tax bill, not a cash payment. Non-dependant deductions reduce the award where other adults who are not your partner and not dependent on you live with you"
   },
   "notes": "Birmingham calls it Council Tax Support; the statutory name is Council Tax Reduction. Councils in England set their own working-age schemes, so the 80% cap and the protected-group list are Birmingham's own choices - the same claimant a few miles away in Solihull or Sandwell faces different rules. Pension-age Council Tax Reduction is prescribed nationally, which is why pensioners still reach 100%. Separate and easily confused: Birmingham's Council Tax Support Fund additional award and its Council Tax Discretionary Fund, both of which sit on top. Scotland and Wales run their own schemes; Northern Ireland has domestic rates, not council tax.",
-  "used": []
+  "used": [
+   "2026-12-09"
+  ]
  },
  {
   "id": "luton-council-tax-reduction-local-scheme",
@@ -23106,7 +23110,9 @@
    "how_to_claim": "tick the voluntary Class 2 box on the Self Assessment return and pay it with the Self Assessment bill; if not paid that way, ask HMRC for a payment request. People outside Self Assessment pay annually or by Direct Debit; those self-employed abroad can only pay an annual lump sum"
   },
   "notes": "Three traps. The rates table calls £3.65 simply the Class 2 weekly rate and reserves the word voluntary for Class 3, so the voluntary character comes from the manual and the self-employed rates page rather than the rate table. There is no late payment penalty for missing 31 January, but higher rate provisions can apply so paying late can cost more and can affect entitlement to some contributory benefits. Class 4 is unaffected by the election. For a State Pension qualifying-year claim, cite the State Pension pages rather than the National Insurance manual. No nation differences - National Insurance is reserved. Re-verified 8 December 2026. Every figure unchanged: £3.65 a week Class 2 and £18.40 a week Class 3 for 2026-27 on the voluntary contributions rates page; £7,105 Class 2 Small Profits Threshold and £12,570 Class 4 Lower Profits Limit on the rates and allowances publication, with £7,105 independently confirmed on the self-employed guidance; and NIM72050 still reads 'Payment of the voluntary Class 2 NICs should be made by the following 31 January' for the same three groups of contributor. Practical point for this window: 31 January 2027 is a SUNDAY, so anyone paying voluntary Class 2 alongside a Self Assessment bill has to allow for a weekend, and HMRC counts cleared funds. The guidance page /self-employed-national-insurance-rates/class-2-contributions does not use the phrase 'Small Profits Threshold' at all - it says only 'If your profits are £7,105 or more a year' - so the term itself should be cited to the rates and allowances publication, which is where it appears. The payment-dates sub-page carries no deadline, so the 31 January date must be cited to NIM72050, not to the guidance.",
-  "used": []
+  "used": [
+   "2026-12-09"
+  ]
  },
  {
   "id": "register-partnership-and-partners-sa400-sa401-sa402",
@@ -25401,7 +25407,9 @@
    "how_to_claim": "Nothing to claim for the thresholds - payroll software applies them once it is updated for the new tax year. The Employment Allowance is different: it must be claimed through payroll software by an Employer Payment Summary, and the claim must be made again each tax year."
   },
   "notes": "Figures are from Annex A of the Budget 2026 Overview of Tax Legislation and Rates, which tabulates them under the column heading 'Tax year 2027 to 2028'. Treat them as announced but not yet in the main 'Rates and thresholds for employers' guidance - that page for 2027 to 2028 had not been published when this was checked, so the Annex A table is the source. The Lower Earnings Limit is the only Class 1 threshold moving in 2027-28 (£129 to £133); everything else is frozen. Two confusions to avoid: the £133 Lower Earnings Limit is no longer a condition for Statutory Sick Pay (that condition was removed from 6 April 2026) but it still gates statutory maternity, adoption, paternity, shared parental, bereavement and neonatal care pay; and the Secondary Threshold (£96) is far below the Primary Threshold (£242), so an employer can owe National Insurance on a wage on which the employee owes none. The truncated section of Annex A did not yield a Class 1A or Class 1B rate for 2027-28, so none is stated here.",
-  "used": []
+  "used": [
+   "2026-12-09"
+  ]
  },
  {
   "id": "statutory-sick-pay-rate-2027-28",
@@ -25791,7 +25799,9 @@
    "how_to_claim": "The contractor must verify - it is a duty, not a relief. Verify through HMRC's CIS online service or the CIS helpline before the first payment, record the verification reference number, and use the deduction rate HMRC gives. A deemed contractor wanting the sub-£1,000 exclusion must ask HMRC for authorisation."
   },
   "notes": "The rule lives in two places that say the same thing differently: GOV.UK 'Verify subcontractors' states you must verify previously used subcontractors who have not been on a CIS return 'in the current or last 2 tax years', and CIS340 para 3.2 states you need not verify where you 'last included that subcontractor on a return in the current or 2 previous tax years'. HMRC's CISR manual at CISR51050 confirms verification is required 'before making a first payment'. The verification reference number and the unmatched variant with one or two letters appended are at CIS340 para 3.8. The sub-£1,000 deemed contractor authorisation is CIS340 para 2.7 - do NOT present it as a general £1,000 de minimis for all contractors; it needs HMRC authorisation and does not apply to mainstream contractors. Confusion to avoid: verification tells you the DEDUCTION RATE; the deduction is still taken from the labour element only, since materials and VAT come out first. Deduction rates themselves are already banked under cis-monthly-returns, so this entry is about the verification duty and the 2-tax-year window.",
-  "used": []
+  "used": [
+   "2026-12-09"
+  ]
  },
  {
   "id": "companies-house-change-accounting-reference-date",
@@ -26417,7 +26427,9 @@
    "how_to_claim": "ask your employer whether they run a Payroll Giving scheme and complete their form; the employer deducts the donation each payday before PAYE. An employer without a scheme sets one up by contacting an approved Payroll Giving agency"
   },
   "notes": "The useful angle for a higher or additional rate taxpayer: the full relief arrives in the payslip immediately, with nothing to reclaim later - unlike Gift Aid, where a higher rate taxpayer has to claim the extra relief back through their tax return. Flip side: no Gift Aid top-up for the charity, and no National Insurance saving. If the employer runs no scheme the route is closed, which is the single most common reason a client cannot use it. Same across all four UK nations, though the cash cost per £1 differs for a Scottish taxpayer because Scottish income tax rates differ.",
-  "used": []
+  "used": [
+   "2026-12-09"
+  ]
  },
  {
   "id": "child-benefit-backdating-ni-credits",
