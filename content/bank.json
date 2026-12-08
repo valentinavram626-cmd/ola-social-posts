@@ -687,8 +687,8 @@
  },
  {
   "id": "cis-monthly-returns",
-  "verified": "2026-12-05",
-  "recheck_after": "2027-01-15",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-02-15",
   "brands": [
    "en"
   ],
@@ -697,33 +697,51 @@
   "figures": [
    {
     "value": "the 19th",
-    "what": "The return must REACH HMRC by the 19th of the month after the tax month",
+    "what": "The return must REACH HMRC by the 19th of the month after the tax month - 'Send your monthly returns to HMRC by the 19th of every month following the last tax month', with the worked example that a return for 6 May to 5 June must reach HMRC by 19 June",
     "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/file-your-monthly-returns",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "14 days, with no weekend or bank holiday extension",
+    "what": "The statutory deadline: regulation 4(1)(a) requires the return not later than 14 days after the end of every tax month, and the regulation contains no provision extending it when the day falls on a Saturday, Sunday or bank holiday. Fourteen days after the 5th is the 19th, so the 19th does not move",
+    "source": "https://www.legislation.gov.uk/uksi/2005/2045/regulation/4/made/data.xht",
+    "read": "2026-12-08"
    },
    {
     "value": "20%",
     "what": "Deduction for a subcontractor registered for CIS",
-    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/how-payments-are-made",
-    "read": "2026-12-05"
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/make-deductions-and-pay-subcontractors",
+    "read": "2026-12-08"
    },
    {
     "value": "30%",
-    "what": "Deduction where the subcontractor is not registered, or HMRC cannot match their details",
-    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/how-payments-are-made",
-    "read": "2026-12-05"
+    "what": "Deduction for an unregistered subcontractor",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/make-deductions-and-pay-subcontractors",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "0%",
+    "what": "Deduction where the subcontractor has gross payment status",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/make-deductions-and-pay-subcontractors",
+    "read": "2026-12-08"
    },
    {
     "value": "£100 / £200 / £300 or 5%",
-    "what": "Penalties at 1 day, 2 months, and 6 and 12 months late",
+    "what": "Penalties at 1 day late, 2 months late, and 6 months late (£300 or 5% of the CIS deductions on the return, whichever is higher); the 12-month penalty is the same as the 6-month one",
     "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/file-your-monthly-returns",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
-    "value": "up to 3,000 pounds",
-    "what": "penalty for giving the wrong employment status for a subcontractor on a monthly CIS return",
+    "value": "up to £3,000 or 100% of the deductions",
+    "what": "additional penalty, whichever is higher, for returns later than 12 months - separate from and on top of the fixed penalty scale",
     "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/file-your-monthly-returns",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "up to £3,000",
+    "what": "penalty for giving the wrong employment status for a subcontractor on a monthly CIS return - a different penalty from the very-late-return one above",
+    "source": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/file-your-monthly-returns",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
@@ -732,9 +750,9 @@
    "excluded": "Householders having work done on their own home are not contractors and file nothing. Subcontractors do not file these returns at all — the duty is the contractor's. A contractor who has notified HMRC of a period of inactivity, up to 6 months. Further exceptions at primary source: CIS does not apply to work paid for by a charity or trust; work paid for by a governing body or head teacher of a maintained school on behalf of the local education authority; or work on the subcontractor's own property worth less than 1,000 pounds excluding materials (a CIS helpline exemption is required). For a deemed contractor it also does not apply to work on property not for sale or rent that is for its own business use, or to a construction contract worth less than 1,000 pounds excluding materials. Work outside the scheme includes architecture and surveying, scaffolding hire with no labour, carpet fitting, delivering materials, and work on construction sites that is clearly not construction such as running a canteen or site facilities.",
    "from_when": "Ongoing, every tax month",
    "automatic": false,
-   "how_to_claim": "File the CIS300 online by the 19th. With no payments made, file a nil return or notify inactivity by the same date."
+   "how_to_claim": "File the CIS300 online by the 19th. With no payments made, file a nil return showing payments of 0, or make an inactivity request telling HMRC you have temporarily stopped using subcontractors, by the same date."
   },
-  "notes": "The 19th is a RECEIPT deadline and does not move for weekends or bank holidays. Penalties stack. The 30% rate also applies when HMRC simply cannot match the subcontractor's details. Deductions come from the LABOUR element only — materials and VAT are excluded. Budget 2026 contained no CIS measure. RE-CHECKED 21 November 2026: the 19th receipt deadline, the 20%/30%/0% deduction rates and the £100/£200/£300-or-5% penalty scale all confirmed at primary source. Two additions. HMRC factsheet CC/FS18b caps the £100 and £200 fixed penalties at £3,000 in total for a new contractor's first return, and it describes the 12-month-plus penalty differently from the main guidance page, so do not publish a bare 'up to £3,000 after 12 months' line. Nil returns are compulsory for any month with no payments unless HMRC has been notified of inactivity in advance - SI 2026/289, in force 6 April 2026. UNVERIFIED THIS CYCLE: that the 19th does not move for a weekend or bank holiday. The receipt half is confirmed (\"it must reach HMRC by 19 June\"), but the \"does not move\" half is not stated on the gov.uk contractor page and could not be confirmed in a CISR manual page. This matters now: 19 December 2026 is a SATURDAY and is the due date for the 6 November to 5 December 2026 tax month. Also, the \"HMRC cannot match their details\" limb of the 30% figure is not on the gov.uk subcontractor page, which says only that contractors must deduct 30% if you do not register.",
+  "notes": "The 19th is a RECEIPT deadline and does NOT move for weekends or bank holidays - CONFIRMED 8 December 2026 at regulation 4(1)(a) of SI 2005/2045, which sets 14 days after the end of the tax month and contains no weekend or bank holiday extension, and at HMRC manual CISR12170, which states the same 14-day rule. This is now safe to publish, and it is immediately relevant: 19 December 2026 is a SATURDAY and is the due date for the 6 November to 5 December 2026 tax month. Penalties stack, and the up-to-£3,000-or-100% penalty for a return more than 12 months late is a different penalty from the up-to-£3,000 penalty for giving the wrong employment status - never merge the two. Deductions come from the LABOUR element only: VAT, consumable stores, fuel other than for travelling, plant hire, manufacturing or prefabricating materials, and materials the subcontractor paid for directly all come out first. Budget 2026 contained no CIS measure. HMRC factsheet CC/FS18b caps the £100 and £200 fixed penalties at £3,000 in total for a new contractor's first return, and it describes the 12-month-plus penalty differently from the main guidance page, so do not publish a bare 'up to £3,000 after 12 months' line. Nil returns are compulsory for any month with no payments unless HMRC has been notified of inactivity in advance - SI 2026/289, in force 6 April 2026. STILL NOT AT PRIMARY SOURCE: the claim that the 30% rate also applies when HMRC cannot match the subcontractor's details. The contractor guidance says only 20% registered, 30% unregistered, 0% gross payment status, and that HMRC tells you how much to deduct when you verify a subcontractor - so do not publish the 'cannot match their details' limb.",
   "used": [
    "2026-11-27"
   ]
@@ -907,7 +925,7 @@
  },
  {
   "id": "self-assessment-late-payment-penalties",
-  "verified": "2026-12-06",
+  "verified": "2026-12-08",
   "recheck_after": "2026-12-18",
   "brands": [
    "bham",
@@ -921,78 +939,84 @@
     "value": "5% of the tax unpaid",
     "what": "first late payment penalty under the long-standing regime, 30 days after the payment due date",
     "source": "https://www.gov.uk/self-assessment-tax-returns/penalties",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "A further 5%",
-    "what": "second penalty under that regime, at 30 days plus 5 months",
+    "what": "second penalty under that regime, at 30 days plus 5 months (SAM61250: each penalty is '5 per cent of the tax unpaid for the return year')",
     "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam61250",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "A further 5%",
     "what": "third penalty under that regime, at 30 days plus 11 months",
     "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam61250",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "No penalty up to 15 days late",
     "what": "the new regime for taxpayers in Making Tax Digital for Income Tax",
     "source": "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "3% plus 3%",
-    "what": "the new regime for 2026-27 - 3% of tax outstanding at day 15, plus a further 3% of tax outstanding at day 30",
+    "what": "the new regime at 31 days or more for 2026-27 - '3% of the tax owed at day 15, and 3% of the tax owed at day 30'",
     "source": "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "3% (2026-27) / 4% (2027-28)",
-    "what": "The 16-to-30-day band under the Making Tax Digital regime, which the bank previously omitted: a single charge of 3% of the tax owed at day 15 for 2026-27, or 4% for 2027-28, 'or no penalty if it's your first year'",
+    "what": "the 16-to-30-day band under the Making Tax Digital regime: a single charge of '3% of the tax owed at day 15, or no penalty if it's your first year' for 2026-27, and 4% on the same wording for 2027-28",
     "source": "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax",
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    },
    {
     "value": "4% plus 4%",
-    "what": "the same two charges for 2027-28",
+    "what": "the same two charges at 31 days or more for 2027-28",
     "source": "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "10% a year",
-    "what": "late payment penalty interest from day 31 under the new regime, charged daily for up to 2 years",
+    "what": "late payment penalty interest from day 31 under the new regime, applied daily on the outstanding amount for up to 2 years, in both 2026-27 and 2027-28",
     "source": "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "First-year easement",
-    "what": "In the first year of the new penalties you have 30 days from the payment due date to pay in full or contact HMRC to set up a payment plan before penalties start; after the first year this reduces to 15 days. No penalty applies at 16 to 30 days late in that first year, but the day-31 charges (3% plus 3% for 2026-27, plus the 10% annualised charge) are NOT waived.",
+    "what": "In the first year of the new penalties you have 30 days from the payment due date to pay in full or agree a payment plan before penalties start; after the first year this reduces to 15 days. No penalty applies at 16 to 30 days late in that first year, but the 31-days-or-more row carries no first-year carve-out, so the day-31 charges (3% plus 3% for 2026-27, plus the 10% annualised charge) are NOT waived.",
     "source": "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "31 January 2028 / 31 January 2029",
+    "what": "the joining dates HMRC now states expressly: join Making Tax Digital for Income Tax from 6 April 2026 and the new penalties first apply to the 2026-27 return due 31 January 2028; join from 6 April 2027 and they first apply to the 2027-28 return due 31 January 2029. Earlier years stay under the current penalties.",
+    "source": "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax",
+    "read": "2026-12-08"
    },
    {
     "value": "8.00%",
-    "what": "HMRC late payment interest rate, from 24 November 2026 (previous rate 7.75% from 9 January 2026). Set at Bank of England base rate plus 4% from 6 April 2025, having been base rate plus 2.5% on or before 5 April 2025.",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
+    "what": "HMRC late payment interest rate, from 24 November 2026 (previous rate 7.75%). HMRC's stated formula is Bank of England base rate plus 4% (base rate plus 2.5% on or before 5 April 2025), and the base rate is 4.00%.",
+    "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
+    "read": "2026-12-08"
    },
    {
     "value": "3.00%",
-    "what": "HMRC repayment interest rate, from 24 November 2026. Set at Bank of England base rate minus 1%, with a lower limit of 0.5%.",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
+    "what": "HMRC repayment interest rate, from 24 November 2026. HMRC's stated formula is base rate minus 1% with a 0.5% lower limit, and the base rate is 4.00%.",
+    "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
    "nation": "UK",
-   "who": "anyone who pays a Self Assessment income tax liability late. WHICH REGIME APPLIES FOR 2026-27 depends on Making Tax Digital: the new 3% plus 3% plus 10% penalties apply to the 2026-27 return only for individuals who joined Making Tax Digital for Income Tax from 6 April 2026. Anyone joining from 6 April 2027 or later stays on the 5%, 5% and 5% scale for 2026-27",
-   "excluded": "the new Making Tax Digital penalty regime does NOT apply to trust and estate returns, partnership returns, or non-resident company returns, nor to any individual not yet mandated or signed up to Making Tax Digital for Income Tax. The penalties also do not apply to PAYMENTS ON ACCOUNT at all - they bite on balancing payments and on amounts due after an amendment or assessment. The 30-day first-year period is given only once: anyone who used Making Tax Digital for Income Tax voluntarily and now has to use it continues to have 15 days. An unpaid payment on account does not escape penalty indirectly - per SAM61250 the balancing payment liable to a late payment penalty includes any part of a payment on account still outstanding at the balancing payment due date, so \"penalties never touch payments on account\" is misleading on its own. HMRC also does not automatically apply a late payment penalty where the customer is bankrupt, is subject to an Individual Voluntary Arrangement, in respect of partnership returns, or where a Time to Pay arrangement was agreed before a trigger date - though the penalty is raised if the customer later defaults on that arrangement. The first-year carve-out ('no penalty if it's your first year') appears on the 16-to-30-day row of HMRC's table ONLY. The 31-days-or-more row carries no first-year carve-out, so the day-31 charges are not waived - but note HMRC does NOT state this in words anywhere on the page, and its narrative sentence 'After 30 days, we'll start to apply penalties' reads the other way. This is the better reading of the table and matches the FA 2021 Sch 26 first-penalty/second-penalty split, but it is NOT verified HMRC wording and must not be published as a direct quotation of HMRC guidance. The easement never touches interest, which runs from the first day the payment is late.",
-   "from_when": "the long-standing regime continues; the new regime applies to taxpayers in Making Tax Digital for Income Tax, first affecting 2026-27 returns for those who joined on 6 April 2026. HMRC guidance also states that \"from April 2027, the new penalties will apply to everyone who submits a personal Self Assessment tax return\"; read with the table year columns this appears to mean tax year 2027-28, but the page does not say so expressly, so this must not be published as a resolved date.",
+   "who": "anyone who pays a Self Assessment income tax liability late. WHICH REGIME APPLIES FOR 2026-27 depends on Making Tax Digital: the new 3% plus 3% plus 10% penalties apply to the 2026-27 return only for individuals who joined Making Tax Digital for Income Tax from 6 April 2026. Anyone joining from 6 April 2027 or later stays on the 5%, 5% and 5% scale for 2026-27, with the new penalties first biting on their 2027-28 return due 31 January 2029",
+   "excluded": "the new Making Tax Digital penalty regime does NOT apply to non-resident company returns, trust or estate returns, or partnership returns, nor to any individual not yet mandated or signed up to Making Tax Digital for Income Tax - all four stay under the current penalties. The new penalties also do not apply to PAYMENTS ON ACCOUNT at all; they bite on balancing payments and on amounts due after an amendment or assessment. The 30-day first-year period is given only once: anyone who used Making Tax Digital for Income Tax voluntarily and now has to use it continues to have 15 days. An unpaid payment on account does not escape penalty indirectly - per SAM61250 the balancing payment liable to a late payment penalty 'will include any part of a payment on account outstanding at the balancing payment due date', so 'penalties never touch payments on account' is misleading on its own. HMRC also does not automatically apply a late payment penalty where the customer is subject to bankruptcy, is subject to an Individual Voluntary Arrangement, in respect of partnership returns, or where a Time to Pay arrangement was agreed before a trigger date - though a penalty is raised on the amount outstanding at the trigger date if the customer later defaults on that arrangement. The first-year carve-out ('or no penalty if it's your first year') appears on the 16-to-30-day row of HMRC's table ONLY. The 31-days-or-more row carries no first-year carve-out, so the day-31 charges are not waived - but HMRC does NOT state this in words anywhere on the page, and its narrative sentence 'After 30 days, we'll start to apply penalties' reads the other way. This is the better reading of the table and matches the FA 2021 Sch 26 first-penalty/second-penalty split, but it is NOT verified HMRC wording and must not be published as a direct quotation of HMRC guidance. The easement never touches interest, which runs from the first day the payment is late.",
+   "from_when": "the long-standing regime continues; the new regime applies to taxpayers in Making Tax Digital for Income Tax, first affecting 2026-27 returns for those who joined on 6 April 2026. HMRC guidance also states that 'from April 2027, the new penalties will apply to everyone who submits a personal Self Assessment tax return'; read with the table year columns this appears to mean tax year 2027-28, but the page does not say so expressly, so this must not be published as a resolved date.",
    "automatic": true,
    "how_to_claim": "not a claim - HMRC charges the penalties, with the usual reasonable excuse appeal route"
   },
-  "notes": "CORRECTED 4 December 2026, and this is the most dangerous entry in the bank to get wrong. The previous entry stated a single 5%, 5%, 5% scale as though it were universal. For 2026-27 there are TWO parallel regimes, and for clients who joined Making Tax Digital for Income Tax on 6 April 2026 the scale is 3% at day 15 plus 3% at day 30 plus 10% annualised from day 31, with nothing at all before day 15 - materially different trigger dates as well as rates. Never publish a flat 5%, 5%, 5% without saying which clients it applies to. The 3%, 3% and 10% rates replaced 2%, 2% and 4% from 1 April 2025. No nation differences: Scottish and Welsh taxpayers pay devolved rates but the penalty rules are identical. Re-verified 6 December 2026 against the MTD penalties page as updated 19 November 2026. HMRC's joining sections are now explicit and are the dates to publish: join from 6 April 2026 and the new penalties apply to the 2026-27 return, with current penalties still applying to 2025-26; join from 6 April 2027 and the new penalties apply to the 2027-28 return due 31 January 2029, with current penalties still applying to the 2026-27 return due 31 January 2028. The separate sentence 'from April 2027, the new penalties will apply to everyone who submits a personal Self Assessment tax return' STILL gives only a month and year, still conflicts with the joining table, and still must not be published as a resolved date.",
+  "notes": "This is the most dangerous entry in the bank to get wrong. For 2026-27 there are TWO parallel regimes, and for clients who joined Making Tax Digital for Income Tax on 6 April 2026 the scale is 3% at day 15 plus 3% at day 30 plus 10% annualised from day 31, with nothing at all before day 15 - materially different trigger dates as well as rates. Never publish a flat 5%, 5%, 5% without saying which clients it applies to. The 3%, 3% and 10% rates replaced 2%, 2% and 4% from 1 April 2025. No nation differences: Scottish and Welsh taxpayers pay devolved rates but the penalty rules are identical. Re-verified 8 December 2026 against the MTD penalties page as last updated 19 November 2026, the Self Assessment penalties page, and SAM61250 - nothing changed. HMRC's joining sections remain explicit and are the dates to publish. The separate sentence 'from April 2027, the new penalties will apply to everyone who submits a personal Self Assessment tax return' STILL gives only a month and year, still conflicts with the joining table, and still must not be published as a resolved date. SOURCING CAVEAT on the two interest figures: HMRC's printed rates and allowances table could not be opened on 8 December 2026, so 8.00% and 3.00% are sourced to the gov.uk news story stating the formulas (base rate plus 4%, base rate minus 1% with a 0.5% floor) and the 24 November 2026 effective date, read together with the Bank of England page confirming the current Bank Rate at 4.00%. The arithmetic is exact (4.00+4 and 4.00-1), but if a printed-figure citation is needed for publication, open the rates and allowances table itself. RECHECK TIMING: the Bank of England's next decision is 17 December 2026, which would move both interest figures, so any copy using 8.00% or 3.00% must carry an 'as at' date and recheck_after is set to 18 December 2026.",
   "used": [
    "2026-11-29"
   ]
@@ -2535,8 +2559,8 @@
  },
  {
   "id": "winter-fuel-payment",
-  "verified": "2026-12-05",
-  "recheck_after": "2027-01-15",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-01-20",
   "brands": [
    "en",
    "ola",
@@ -2549,139 +2573,151 @@
     "value": "21 to 27 September 2026",
     "what": "the qualifying week for winter 2026 to 2027",
     "source": "https://www.gov.uk/winter-fuel-payment/eligibility",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "Born on or before 27 June 1960",
     "what": "the age condition",
     "source": "https://www.gov.uk/winter-fuel-payment/eligibility",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£300",
     "what": "living alone, or no one you live with is eligible, and born before 28 September 1946",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£200",
     "what": "living alone, or no one you live with is eligible, and born 28 September 1946 to 27 June 1960",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£150 each",
     "what": "living with another eligible person, no qualifying benefit, both born before 28 September 1946",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£100 each",
     "what": "living with another eligible person, no qualifying benefit, both born 28 September 1946 to 27 June 1960",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£200 and £100",
     "what": "living with another eligible person, no qualifying benefit, mixed ages - the older one gets £200 and the younger £100",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£150",
     "what": "care home resident born before 28 September 1946",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£100",
     "what": "care home resident born 28 September 1946 to 27 June 1960",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£35,000",
     "what": "income threshold above which HMRC recovers the whole payment; it is the individual's own income only, and a partner's income does not count",
     "source": "https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "31 March 2027",
     "what": "deadline to make a claim for winter 2026 to 2027 where a claim is needed",
     "source": "https://www.gov.uk/winter-fuel-payment/how-to-claim",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "between £100 and £300",
     "what": "overall range of Winter Fuel Payment for winter 2026 to 2027",
     "source": "https://www.gov.uk/winter-fuel-payment",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£200",
     "what": "born 28 September 1946 to 27 June 1960, living alone or with no one else eligible",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£300",
     "what": "born before 28 September 1946, living alone or with no one else eligible",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£100 each",
     "what": "two eligible people living together, both born 28 September 1946 to 27 June 1960, neither getting Pension Credit, Universal Credit or income-related ESA",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£150 each",
     "what": "two eligible people living together, both born before 28 September 1946, neither getting Pension Credit, Universal Credit or income-related ESA",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£100 (born 28 September 1946 to 27 June 1960) or £150 (born before 28 September 1946)",
     "what": "care home residents who are eligible",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£200 (both born 28 September 1946 to 27 June 1960) or £300 (one or both born before 28 September 1946)",
     "what": "paid to one of a couple living together who jointly claim Pension Credit, Universal Credit or income-related ESA",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "born on or before 27 June 1960",
     "what": "date of birth condition for winter 2026 to 2027",
     "source": "https://www.gov.uk/winter-fuel-payment/eligibility",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "21 to 27 September 2026",
     "what": "qualifying week for winter 2026 to 2027",
     "source": "https://www.gov.uk/winter-fuel-payment/eligibility",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "over £35,000",
     "what": "total income level above which HMRC takes the Winter Fuel Payment back; a partner's income does not count towards your total",
     "source": "https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£100",
     "what": "Two eligible people living together, where YOU were born between 28 September 1946 and 27 June 1960 but the person you live with was born before 28 September 1946, and neither of you gets Pension Credit, Universal Credit or income-related ESA",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£200",
     "what": "Two eligible people living together, where YOU were born before 28 September 1946 but the person you live with was born between 28 September 1946 and 27 June 1960, and neither of you gets Pension Credit, Universal Credit or income-related ESA",
     "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "£200 or £300",
+    "what": "a person who gets Pension Credit, Universal Credit or income-related ESA but not as a joint claim - £200 if born 28 September 1946 to 27 June 1960, £300 if born before 28 September 1946",
+    "source": "https://www.gov.uk/winter-fuel-payment/how-much-youll-get",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "Not available in Scotland",
+    "what": "Scottish residents cannot get the Winter Fuel Payment; the gov.uk page points them to Pension Age Winter Heating Payment instead",
+    "source": "https://www.gov.uk/winter-fuel-payment",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
@@ -2692,7 +2728,7 @@
    "automatic": true,
    "how_to_claim": "most people are paid automatically, including those on State Pension or Pension Credit, and get a letter in October or November. A claim is needed only by people on none of the listed benefits who have either never had the payment or have deferred their State Pension since their last payment"
   },
-  "notes": "CORRECTED 4 December 2026. The previous entry gave a flat £200 for anyone born 28 September 1946 to 27 June 1960, which is wrong for a large group: that figure only holds for someone living alone or on a qualifying benefit. The same person living with another eligible person and claiming no qualifying benefit gets £100, and in a care home gets £100. There are five amounts in play - £100, £150, £200, £300 and the care home rates - and the previous entry omitted the £150 band entirely. Recovery: for income over £35,000 HMRC usually collects through the tax code, or through the Self Assessment bill as a Winter Fuel Payment charge for anyone in Self Assessment. If you do not opt out, HMRC changes the code again in April 2027 to collect the 2026 payment and the 2027 payment in advance, so two years can land in one code. Scotland does NOT have the Winter Fuel Payment - Scottish residents get Pension Age Winter Heating Payment from Social Security Scotland instead, so Scottish clients must be pointed there. Northern Ireland IS included in the gov.uk scheme. Read-back note, 4 December 2026: the earlier entry already carried the £150 band, the care home rates and the £35,000 recovery, contrary to the re-verification summary that prompted this edit. Those figures have been restored alongside the corrected set, so nothing verified was lost. The substantive correction stands: a flat £200 for anyone born 28 September 1946 to 27 June 1960 is wrong unless they live alone or get a qualifying benefit.",
+  "notes": "CORRECTED 4 December 2026. The previous entry gave a flat £200 for anyone born 28 September 1946 to 27 June 1960, which is wrong for a large group: that figure only holds for someone living alone or on a qualifying benefit. The same person living with another eligible person and claiming no qualifying benefit gets £100, and in a care home gets £100. There are five amounts in play - £100, £150, £200, £300 and the care home rates - and the previous entry omitted the £150 band entirely. Recovery: for income over £35,000 HMRC usually collects through the tax code, or through the Self Assessment bill as a Winter Fuel Payment charge for anyone in Self Assessment. If you do not opt out, HMRC changes the code again in April 2027 to collect the 2026 payment and the 2027 payment in advance, so two years can land in one code. Scotland does NOT have the Winter Fuel Payment - Scottish residents get Pension Age Winter Heating Payment from Social Security Scotland instead, so Scottish clients must be pointed there. Northern Ireland IS included in the gov.uk scheme. Read-back note, 4 December 2026: the earlier entry already carried the £150 band, the care home rates and the £35,000 recovery, contrary to the re-verification summary that prompted this edit. Those figures have been restored alongside the corrected set, so nothing verified was lost. The substantive correction stands: a flat £200 for anyone born 28 September 1946 to 27 June 1960 is wrong unless they live alone or get a qualifying benefit. Re-verified 8 December 2026 against the live pages: /winter-fuel-payment (range between £100 and £300, Scotland excluded by name, £35,000 recovery and 'your partner's income does not count'), /eligibility (qualifying week 21 to 27 September 2026, born on or before 27 June 1960, England/Wales/Northern Ireland, and the hospital, visitor, public-funds, prison and care-home-from-29-June-2026 exclusions), /how-much-youll-get (every amount band) and /how-to-claim (claim deadline 31 March 2027, post from 21 September 2026, phone from 19 October 2026). Nothing had changed. Two rows were ADDED for completeness: the live page states the £200/£300 amounts for a person on a qualifying benefit who is NOT part of a joint claim as a section of its own, and the Scotland exclusion is now carried as a figure rather than only as a note. The opt-out sub-page could not be read in this run (the opt-out section's body was not served), so no opt-out deadline is banked and the evening run must not state one.",
   "used": [
    "2026-12-01"
   ]
@@ -3827,7 +3863,7 @@
  },
  {
   "id": "hmrc-interest-rates",
-  "verified": "2026-12-06",
+  "verified": "2026-12-08",
   "recheck_after": "2026-12-18",
   "brands": [
    "bham",
@@ -3835,96 +3871,66 @@
    "ola"
   ],
   "title": "HMRC Interest Rates On Late And Early Payments",
-  "official_page": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
+  "official_page": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments",
   "figures": [
    {
     "value": "4.00%",
-    "what": "Bank of England base rate, raised from 3.75% by the MPC on 5 November 2026",
+    "what": "Bank of England Bank Rate. Raised from 3.75% by a 8-1 MPC vote at the meeting ending 4 November 2026, announced 5 November 2026. Next scheduled announcement 17 December 2026.",
     "source": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "8.00%",
-    "what": "late payment interest on most HMRC taxes, from 24 November 2026 (was 7.75%)",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
+    "what": "late payment interest on most HMRC taxes, from 24 November 2026 (was 7.75%). HMRC's stated formula is base rate plus 4%, giving 4.00 + 4 = 8.00.",
+    "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
+    "read": "2026-12-08"
    },
    {
     "value": "3.00%",
-    "what": "repayment interest, from 24 November 2026 (was 2.75%)",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
-   },
-   {
-    "value": "8.00%",
-    "what": "Corporation Tax pay and file late payment interest, from 24 November 2026",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
-   },
-   {
-    "value": "3.00%",
-    "what": "Corporation Tax pay and file repayment interest, from 24 November 2026",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
-   },
-   {
-    "value": "6.50%",
-    "what": "Corporation Tax quarterly instalment payments, underpaid interest, from 16 November 2026 (was 6.25%)",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
-   },
-   {
-    "value": "3.75%",
-    "what": "Corporation Tax quarterly instalment payments, overpaid interest, from 16 November 2026 (was 3.50%)",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
+    "what": "repayment interest, from 24 November 2026 (was 2.75%). HMRC's stated formula is base rate minus 1% with a 0.5% lower limit, giving 4.00 - 1 = 3.00.",
+    "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
+    "read": "2026-12-08"
    },
    {
     "value": "base rate plus 4%",
     "what": "formula for late payment interest, in force since 6 April 2025 (previously base rate plus 2.5%)",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
+    "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
+    "read": "2026-12-08"
    },
    {
     "value": "base rate minus 1%, floor 0.5%",
     "what": "formula for repayment interest",
-    "source": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
-    "read": "2026-12-05"
+    "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
+    "read": "2026-12-08"
    },
    {
     "value": "16 and 24 November 2026",
-    "what": "the two effective dates from one base rate decision: 16 November for quarterly instalment rates, 24 November for everything else",
+    "what": "the two effective dates from one base rate decision: 16 November 2026 for quarterly instalment rates, 24 November 2026 for everything else",
     "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
-    "value": "16 November 2026",
-    "what": "effective date of the new interest rates for companies on quarterly instalment payments, two weeks before the date that applies to everyone else",
-    "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
-    "read": "2026-12-05"
-   },
-   {
-    "value": "3.00%",
-    "what": "repayment interest, being base rate minus 1% with a 0.5% floor, at a 4.00% base rate",
-    "source": "https://www.gov.uk/government/news/hmrc-interest-rates-update--2",
-    "read": "2026-12-05"
+    "value": "5 November 2026",
+    "what": "date the base rate rise from 3.75% to 4.00% was announced, which is what prompted HMRC's revision",
+    "source": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-november-2026.pdf",
+    "read": "2026-12-08"
    },
    {
     "value": "17 December 2026",
-    "what": "Date of the Bank of England's next scheduled MPC decision. A cut would take HMRC late payment interest to 7.75% and repayment interest to 2.75%, so any copy using 8.00% or 3.00% should carry an 'as at' date",
+    "what": "date of the Bank of England's next scheduled MPC announcement. A cut would take HMRC late payment interest to 7.75% and repayment interest to 2.75%, so any copy using 8.00% or 3.00% must carry an 'as at' date.",
     "source": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    }
   ],
   "scope": {
    "nation": "UK",
-   "who": "every taxpayer who pays an HMRC tax late, or who is owed money by HMRC. Quarterly instalment rates apply only to companies large enough to be in the instalment regime.",
-   "excluded": "companies outside the quarterly instalment regime never use 6.50% or 3.75% and use the 8.00% and 3.00% pay-and-file rates instead; repayment interest is not paid below the 0.5% floor and runs only from the statutory start date for the tax, so a quickly refunded overpayment can attract none; Inheritance Tax has its own interest rates on a separate page; Scottish and Welsh devolved taxes are collected by Revenue Scotland and the Welsh Revenue Authority under their own interest rules and are outside this page.",
+   "who": "every taxpayer who pays an HMRC tax late, or who is owed money by HMRC. The 8.00% and 3.00% rates are the main late payment and repayment rates from 24 November 2026.",
+   "excluded": "companies in the Corporation Tax quarterly instalment regime do NOT use the 8.00% and 3.00% rates for the instalment period - they have their own separate underpaid and overpaid rates on HMRC's rates table, effective 16 November 2026 rather than 24 November, and those percentages are not stated in this entry so they must not be published from it. Repayment interest is not paid below the 0.5% floor and runs only from the statutory start date for the tax, so a quickly refunded overpayment can attract none. Inheritance Tax has its own interest rates on a separate page. Scottish and Welsh devolved taxes are collected by Revenue Scotland and the Welsh Revenue Authority under their own interest rules and are outside this page.",
    "from_when": "16 November 2026 for quarterly instalment rates; 24 November 2026 for all other rates",
    "automatic": true,
    "how_to_claim": "nothing to claim; interest is charged or paid automatically by operation of law"
   },
-  "notes": "This is an INCREASE, not a cut. Base rate went up from 3.75% to 4.00% on 5 November 2026, so HMRC's charges rose. Anyone working from a pre-November note has both the wrong number and the wrong direction. Two effective dates come out of the one decision and swapping them is the easiest error here. The spread is wide: 8.00% charged against 3.00% paid. This entry moves on every Bank Rate change, so it must be re-checked after each MPC announcement. RECHECK TIMING: the 17 December 2026 MPC decision is a JANUARY problem, not a December one. On the November precedent HMRC published new rates the day after the decision, effective ~11 days later for quarterly instalments and ~19 days later for everything else - so a 17 December move lands around 28 December 2026 and 5 January 2027, inside the 31 January peak. Base rate 4.00% confirmed at bankofengland.co.uk on 30 November 2026 ('Current Bank Rate 4%', next due 17 December 2026); the MPC meeting ended 4 November and the decision was announced 5 November. Re-verified 4 December 2026: the 8.00% late payment rate from 24 November 2026 and the 4.00% base rate from 5 November 2026 both hold. This was a RISE, from 3.75%, so interest went up. The next Monetary Policy Committee decision is the meeting ending 16 December 2026 with minutes on 17 December, so the base rate cannot change before then. The 8.00% and 3.00% figures follow HMRC's own published formulas of base rate plus 4% and base rate minus 1%; if a printed-figure citation is needed, open the rates and allowances table itself. The Bank of England base rate is 4.00%, raised from 3.75% by the MPC on 5 November 2026; the next MPC publication is 17 December 2026, so no further movement is possible before then. The two effective dates are 16 November 2026 for quarterly instalment payments and 24 November 2026 for everything else. VAT is in the main table for periods starting on or after 1 January 2023; Alcohol Duty joined from 1 September 2025 and Vaping Products Duty from 1 October 2026. Re-verified 6 December 2026: 8.00% and 3.00% both still current, and the rates page reconciles exactly against a 4.00% base rate (4.00+4 and 4.00-1). No change has been announced since 24 November 2026. The Bank of England's next decision is 17 December 2026, which is why recheck_after is set to 18 December 2026.",
+  "notes": "This is an INCREASE, not a cut. Bank Rate went up from 3.75% to 4.00% on 5 November 2026, so HMRC's charges rose. Anyone working from a pre-November note has both the wrong number and the wrong direction. Two effective dates come out of the one decision and swapping them is the easiest error here. The spread is wide: 8.00% charged against 3.00% paid. Re-verified 8 December 2026: Bank Rate still 4.00% at bankofengland.co.uk, the MPC decision confirmed in the November 2026 minutes (8-1 to raise by 0.25 points, meeting ended 4 November, published 5 November), and no HMRC change announced since 24 November 2026. SOURCING CAVEAT: HMRC's printed rates and allowances table could not be opened on 8 December 2026 by any route - the inner rates document was unreachable and both DMBM400030 and gov.uk/corporation-tax-interest-charges only link out to it. So 8.00% and 3.00% in this entry are the arithmetic of HMRC's own published formulas (base rate plus 4%, base rate minus 1% floor 0.5%) at the confirmed 4.00% base rate, not figures read off the table this cycle. The arithmetic is exact, but if a printed-figure citation is wanted, open the rates and allowances table before publishing. The Corporation Tax quarterly instalment underpaid and overpaid percentages, previously banked as 6.50% and 3.75%, have been REMOVED because they could not be re-read at primary source and are not derivable from any formula on a page that opened - do not reinstate them without reading the table. RECHECK TIMING: the 17 December 2026 MPC decision is a JANUARY problem, not a December one. On the November precedent HMRC published new rates the day after the decision, effective about 11 days later for quarterly instalments and about 19 days later for everything else - so a 17 December move lands around 28 December 2026 and 5 January 2027, inside the 31 January peak. That is why recheck_after is 18 December 2026. VAT is in the main table for periods starting on or after 1 January 2023; Alcohol Duty joined from 1 September 2025 and Vaping Products Duty from 1 October 2026.",
   "used": [
    "2026-12-04"
   ]
@@ -7516,8 +7522,8 @@
  },
  {
   "id": "paye-cis-monthly-payment-deadlines-22nd",
-  "verified": "2026-12-05",
-  "recheck_after": "2027-01-20",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-01-23",
   "brands": [
    "bham",
    "en",
@@ -7530,37 +7536,49 @@
     "value": "22nd of the next tax month",
     "what": "deadline for electronic payment of PAYE, NICs and CIS deductions if you pay monthly — 22 December 2026 for the 6 November to 5 December tax month, and 22 January 2027 for the 6 December to 5 January tax month",
     "source": "https://www.gov.uk/pay-paye-tax",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "19th of the month",
     "what": "deadline if you pay by cheque through the post — the cheque must reach HMRC by the 19th",
     "source": "https://www.gov.uk/pay-paye-tax",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "22nd after the end of the quarter",
     "what": "deadline for quarterly payers, for example 22 July for the 6 April to 5 July quarter; the 6 October to 5 January quarter is therefore due 22 January 2027",
     "source": "https://www.gov.uk/pay-paye-tax",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£1,500 a month",
     "what": "employers paying more than £1,500 per month (or £18,000 or more a year) must pay monthly; below that average they may pay quarterly",
     "source": "https://www.gov.uk/hmrc-internal-manuals/debt-management-and-banking/dmbm520055",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "cleared funds by the 22nd",
     "what": "what HMRC counts as electronic payment on time and in full — HMRC must have received cleared funds for the full amount by the 22nd",
     "source": "https://www.gov.uk/hmrc-internal-manuals/debt-management-and-banking/dmbm520935",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "cleared funds",
     "what": "what payment on time means: the money must have been transferred into HMRC's bank account by the payment date for the payment method used. Unless paying by CHAPS or Faster Payments, it can take three bank working days to reach HMRC.",
     "source": "https://www.gov.uk/hmrc-internal-manuals/debt-management-and-banking/dmbm520935",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "19 January 2027 and 22 January 2027",
+    "what": "due dates for the 6 October to 5 January quarter for quarterly payers - 19 January by cheque, 22 January electronically, per the quarterly table in DMBM520055",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/debt-management-and-banking/dmbm520055",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "Monday 4 January 2027",
+    "what": "extra bank holiday in Scotland only (2nd January substitute day), which cuts the banking days available before the 22 January 2027 deadline for employers banking in Scotland. 25 December 2026, 28 December 2026 and 1 January 2027 are bank holidays in all of England and Wales, Scotland and Northern Ireland",
+    "source": "https://www.gov.uk/bank-holidays",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
@@ -7571,7 +7589,7 @@
    "automatic": false,
    "how_to_claim": "Nothing to claim. Pay HMRC by the due date using your 13-character accounts office reference plus the 4-digit period number, electronically by the 22nd or by posted cheque reaching HMRC by the 19th."
   },
-  "notes": "Two traps in this window. First, 19 December 2026 is a Saturday, so an employer still paying by posted cheque has in practice to get it to HMRC by Friday 18 December. Second, HMRC's own manual measures the electronic deadline as CLEARED FUNDS in its account by the 22nd, not as the day you press send — Faster Payments usually land same or next day, but Bacs and cheques need several working days, and the bank holidays on 25 and 28 December 2026 and 1 January 2027 cut the number of banking days available. 22 December 2026 is a Tuesday and 22 January 2027 is a Friday, so neither date itself falls on a weekend. The 22nd due date itself never moves for a weekend; what moves is the last safe initiation date. DMBM520935 gives a table: where the 22nd falls on a Saturday the latest initiation is Wednesday the 19th by telephone, internet, Bacs Direct credit, Bank Giro or Santander Corporate Banking, or Friday the 21st by CHAPS or Paymaster, with Saturday the 22nd still possible by Faster Payments; where the 22nd falls on a Sunday, Wednesday the 18th, or Friday the 20th by CHAPS or Paymaster, with Sunday the 22nd by Faster Payments. HMRC's own caveat: the table ignores bank holidays, which need to be taken account of. NOTHING IN THIS WINDOW SHIFTS: 22 December 2026 is a Tuesday and 22 January 2027 a Friday, neither a weekend nor a holiday in any nation. The \"Friday 18 December\" cheque advice is a practical inference, not a rule: primary source says only that cheques must be received in an HMRC office by the 19th. The cleared-funds quote belongs to the large-employer section of DMBM520935.",
+  "notes": "Two traps in this window. First, 19 December 2026 is a Saturday, so an employer still paying by posted cheque has in practice to get it to HMRC by Friday 18 December. Second, HMRC's own manual measures the electronic deadline as CLEARED FUNDS in its account by the 22nd, not as the day you press send — Faster Payments usually land same or next day, but Bacs and cheques need several working days, and the bank holidays on 25 and 28 December 2026 and 1 January 2027 cut the number of banking days available. 22 December 2026 is a Tuesday and 22 January 2027 is a Friday, so neither date itself falls on a weekend. The 22nd due date itself never moves for a weekend; what moves is the last safe initiation date. DMBM520935 gives a table: where the 22nd falls on a Saturday the latest initiation is Wednesday the 19th by telephone, internet, Bacs Direct credit, Bank Giro or Santander Corporate Banking, or Friday the 21st by CHAPS or Paymaster, with Saturday the 22nd still possible by Faster Payments; where the 22nd falls on a Sunday, Wednesday the 18th, or Friday the 20th by CHAPS or Paymaster, with Sunday the 22nd by Faster Payments. HMRC's own caveat: the table ignores bank holidays, which need to be taken account of. NOTHING IN THIS WINDOW SHIFTS: 22 December 2026 is a Tuesday and 22 January 2027 a Friday, neither a weekend nor a holiday in any nation. The \"Friday 18 December\" cheque advice is a practical inference, not a rule: primary source says only that cheques must be received in an HMRC office by the 19th. The cleared-funds quote belongs to the large-employer section of DMBM520935. Re-verified 8 December 2026. The 22nd/19th split is unchanged on /pay-paye-tax and /pay-paye-tax/deadlines, and DMBM520055 still gives the £1,500 a month / £18,000 a year test in the SHOULD/CAN wording already recorded, with the quarterly table Q1 19 or 22 July, Q2 19 or 22 October, Q3 19 or 22 January, Q4 19 or 22 April. Two corrections to the DMBM520935 weekend table as it was summarised here. First, the group that must initiate by the Wednesday also includes POST OFFICE payments, not only telephone, internet, Bacs Direct credit, Bank Giro and Santander Corporate Banking. Second, the live table groups CHAPS, FPS and Paymaster together for the Friday option, with FPS additionally able to pay on the Saturday or Sunday 22nd itself - the earlier wording implied Faster Payments sat outside that group. HMRC's caveat that the table ignores bank holidays is unchanged. Date arithmetic re-checked and unchanged: 19 December 2026 is a Saturday, 22 December 2026 a Tuesday, 22 January 2027 a Friday. Added this run: gov.uk/bank-holidays confirms an extra Scotland-only bank holiday on Monday 4 January 2027 (2nd January substitute), which the earlier note omitted; it does not move the 22 January due date but it removes a banking day for employers banking in Scotland.",
   "used": [
    "2026-11-25"
   ]
@@ -7772,7 +7790,7 @@
  },
  {
   "id": "uk-bank-holidays-december-2026-january-2027",
-  "verified": "2026-12-05",
+  "verified": "2026-12-08",
   "recheck_after": "2027-01-05",
   "brands": [
    "bham",
@@ -7780,72 +7798,84 @@
    "ola"
   ],
   "title": "Bank holidays over Christmas 2026 and New Year 2027, and what they do to payment timing",
-  "official_page": "https://www.gov.uk/bank-holidays.json",
+  "official_page": "https://www.gov.uk/bank-holidays",
   "figures": [
    {
     "value": "Friday 25 December 2026",
-    "what": "Christmas Day, a bank holiday in all three nations",
+    "what": "Christmas Day, a bank holiday in all three divisions (England and Wales, Scotland, Northern Ireland)",
     "source": "https://www.gov.uk/bank-holidays.json",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "Monday 28 December 2026",
-    "what": "Boxing Day substitute day in all three nations, because 26 December 2026 is a Saturday",
+    "what": "Boxing Day substitute day in all three divisions, flagged 'Substitute day' in the feed, because 26 December 2026 is a Saturday",
     "source": "https://www.gov.uk/bank-holidays.json",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "Friday 1 January 2027",
-    "what": "New Year's Day, a bank holiday in all three nations",
+    "what": "New Year's Day, a bank holiday in all three divisions",
     "source": "https://www.gov.uk/bank-holidays.json",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "Monday 4 January 2027",
-    "what": "2 January substitute day in SCOTLAND ONLY, because 2 January 2027 is a Saturday",
+    "what": "'2nd January' substitute day in SCOTLAND ONLY, flagged 'Substitute day' in the feed, because 2 January 2027 is a Saturday; it does not appear in the England and Wales or Northern Ireland lists",
     "source": "https://www.gov.uk/bank-holidays.json",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "Monday 30 November 2026",
-    "what": "St Andrew's Day, Scotland only",
+    "what": "St Andrew's Day, Scotland only - now in the past",
     "source": "https://www.gov.uk/bank-holidays.json",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "Friday 29 January 2027",
-    "what": "the last working day before the Sunday 31 January 2027 deadline, in all three nations",
+    "what": "the last working day before the Sunday 31 January 2027 deadline, in all three nations - there is no bank holiday between 4 January and 31 January 2027 in any division",
     "source": "https://www.gov.uk/pay-self-assessment-tax-bill",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "same or next day",
-    "what": "HMRC clearing time for Faster Payments, CHAPS, debit or corporate credit card, or paying at a bank with a paying-in slip",
+    "what": "HMRC clearing time for online or telephone banking (Faster Payments), CHAPS, debit or corporate credit card online, or paying at a bank or building society with an HMRC paying-in slip",
     "source": "https://www.gov.uk/pay-self-assessment-tax-bill",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "3 working days",
     "what": "HMRC clearing time for Bacs, or a Direct Debit already set up with HMRC",
     "source": "https://www.gov.uk/pay-self-assessment-tax-bill",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "5 working days",
-    "what": "HMRC clearing time for a Direct Debit not already set up with HMRC",
+    "what": "HMRC clearing time for a Direct Debit not previously set up with HMRC",
     "source": "https://www.gov.uk/pay-self-assessment-tax-bill",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "11:59pm on 30 December 2026",
+    "what": "deadline to submit the online return if you want the Self Assessment bill collected through your tax code; miss it and you must pay another way",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "11:59pm on 31 January 2027",
+    "what": "deadline to file the online return and to pay the balancing payment and first payment on account",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
-   "nation": "three separate lists: England and Wales, Scotland, Northern Ireland",
+   "nation": "three separate lists in the official feed: England and Wales, Scotland, Northern Ireland",
    "who": "anyone whose payment or filing deadline falls near a bank holiday or weekend, and anyone relying on banking clearing times",
-   "excluded": "England, Wales and Northern Ireland do NOT get 4 January 2027 — that substitute day is Scotland only. Nobody gets 26 December 2026 or 2 January 2027 in their own right, as both are Saturdays replaced by substitute days. Bank holidays are not a statutory right to paid leave, so no employee is entitled to the day off by virtue of this.",
+   "excluded": "England, Wales and Northern Ireland do NOT get 4 January 2027 - that substitute day appears only in the Scotland list. Northern Ireland and England and Wales do not get 30 November 2026 St Andrew's Day either, which is Scotland only. Nobody gets 26 December 2026 or 2 January 2027 in their own right, as both are Saturdays replaced by substitute days. Bank holidays are not a statutory right to paid leave, so no employee is entitled to the day off by virtue of this. The 'last working day before' rule does not bind anyone paying by Faster Payments or by debit or credit card, who can pay on the deadline itself.",
    "from_when": "as published for December 2026 and January 2027",
    "automatic": true,
    "how_to_claim": "nothing to claim"
   },
-  "notes": "31 January 2027 is a Sunday and HMRC does not extend the deadline for it. gov.uk's instruction is that where a deadline falls on a weekend or bank holiday the payment must reach HMRC on the last working day before — Friday 29 January 2027 — unless paying by Faster Payments, debit or credit card. With four non-working days over Christmas in England and Wales, and five in Scotland's January window, a Direct Debit set up late and needing 5 working days will not clear in time. Also in the window: 30 December 2026 is the deadline to file online if you want the bill collected through your tax code. The gov.uk bank holidays HTML page could not be fetched this run, so this entry cites the official gov.uk machine-readable feed, which is the same publication. The gov.uk bank holidays HTML page fetched normally on 5 December 2026 and is the citation for the substitute-day rule: if a bank holiday is on a weekend, a substitute weekday becomes a bank holiday, normally the following Monday. gov.uk also now states that you can no longer pay at the Post Office. The 30 November 2026 St Andrew's Day figure is now in the past.",
+  "notes": "31 January 2027 is a Sunday and HMRC does not extend the deadline for it. gov.uk's instruction is that where a deadline falls on a weekend or bank holiday the payment must reach HMRC on the last working day before - Friday 29 January 2027 - unless paying by Faster Payments or by debit or credit card. With four consecutive non-working days over Christmas in England and Wales (Fri 25, Sat 26, Sun 27, Mon 28 December) and a second four-day block in Scotland's January window (Fri 1, Sat 2, Sun 3, Mon 4 January), a Direct Debit set up late and needing 5 working days will not clear in time. Also in the window: 30 December 2026 is the deadline to file online if you want the bill collected through your tax code. gov.uk also states that you can no longer pay at the Post Office. The 30 November 2026 St Andrew's Day figure is in the past and should not be written as upcoming. RE-VERIFIED 8 December 2026 against the official feed: all dates and all three division lists are exactly as banked, and the gov.uk bank holidays HTML page now fetches normally (HTTP 200), so it is cited as the official page rather than the machine-readable feed.",
   "used": [
    "2026-11-24"
   ]
@@ -8540,8 +8570,8 @@
  },
  {
   "id": "ct61-return-income-tax-on-company-interest-14-january",
-  "verified": "2026-12-05",
-  "recheck_after": "2027-01-20",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-01-23",
   "brands": [
    "bham",
    "en",
@@ -8554,42 +8584,60 @@
     "value": "20%",
     "what": "Basic rate Income Tax the company must deduct from yearly interest and certain other payments, using the rate in force on the date the payment is made",
     "source": "https://assets.publishing.service.gov.uk/media/5a7e0a5ce5274a2e8ab4573c/ct61-notes-2010.pdf",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "14 days",
     "what": "Time after the end of each return period to send the CT61 and pay the tax, without waiting for a demand",
     "source": "https://assets.publishing.service.gov.uk/media/5a7e0a5ce5274a2e8ab4573c/ct61-notes-2010.pdf",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "14 January 2027",
     "what": "Due date for the CT61 return and payment for the return period ended 31 December 2026",
     "source": "https://assets.publishing.service.gov.uk/media/5a7e0a5ce5274a2e8ab4573c/ct61-notes-2010.pdf",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "31 March, 30 June, 30 September, 31 December",
     "what": "The standard quarter dates on which CT61 return periods end; a company may also need an extra return period to match its accounting period end",
     "source": "https://assets.publishing.service.gov.uk/media/5a7e0a5ce5274a2e8ab4573c/ct61-notes-2010.pdf",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "14 days",
     "what": "statutory deadline to deliver the return after the end of the return period - ITA 2007 s.949(3). Income tax is payable on the same date without HMRC making any assessment (s.951).",
     "source": "https://www.legislation.gov.uk/ukpga/2007/3/section/949",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "yearly interest only",
+    "what": "the duty to deduct income tax at source applies to a payment of YEARLY interest arising in the UK made by a company - ITA 2007 s.874(1). Interest that is not yearly interest is outside the duty, so there is nothing to deduct and nothing to report on a CT61",
+    "source": "https://www.legislation.gov.uk/ukpga/2007/3/section/874",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "31 March, 30 June, 30 September, 31 December; building societies 28 or 29 February, 31 May, 31 August, 30 November",
+    "what": "return period end dates, confirmed on a live gov.uk manual page as well as in the 2010 notes PDF; the same page states returns are due within 14 days from the end of the return period",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm35110",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "payable without an assessment",
+    "what": "ITA 2007 s.951(3) - the income tax is payable by the person without an officer of Revenue and Customs making any assessment, and s.951(1) makes it due on the date the return is due",
+    "source": "https://www.legislation.gov.uk/ukpga/2007/3/part/15/chapter/15",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
    "nation": "UK-wide (Corporation Tax and Income Tax deduction at source, not devolved)",
    "who": "A company that pays yearly interest to someone other than a UK bank - most commonly interest on a loan from a director, a family member or a private individual - and also certain royalties, annuities and other annual payments, alternative finance payments, and payments under non-charitable deeds of covenant. The company deducts 20%, pays it to HMRC and reports it on form CT61.",
-   "excluded": "No deduction and no CT61 where the recipient is a UK-resident company, or a listed tax-exempt body such as a charity, local authority or approved pension fund. Interest paid to a UK bank is outside it. Donations to charities and interest on quoted Eurobonds are not subject to deduction. Short interest - interest on a loan not capable of lasting a year or more - is not yearly interest and is not caught. A company that makes no such payments in a quarter has no CT61 to file for that quarter. Limited liability partnerships do not use form CT61: an LLP must instead send a letter stating that it is an LLP, quoting its Unique Taxpayer Reference with details of the payment made and the tax deducted, to Self Assessment, HM Revenue and Customs, BX9 1AS. Building societies use different return-period quarter dates - the last day of February, May, August and November (ITA 2007 s.947(4)(b)) - not March, June, September and December.",
+   "excluded": "No deduction and no CT61 where the recipient is a UK-resident company, or a listed tax-exempt body such as a charity, local authority, approved pension fund or government department (payments made after 30 September 2002, ITA 2007 s.936 bodies). Interest paid to a UK bank is outside it. Donations to charities and interest on quoted Eurobonds are not subject to deduction. The duty applies only to YEARLY interest (ITA 2007 s.874(1)), so interest that is not yearly interest - short-term borrowing not capable of running for a year or more - is not caught and does not go on a CT61. A company that makes no such payments in a quarter has no CT61 to file for that quarter. Limited liability partnerships do not use form CT61: an LLP must instead send a letter stating that it is an LLP, quoting its Unique Taxpayer Reference with details of the payment made and the tax deducted, to Self Assessment, HM Revenue and Customs, BX9 1AS. Building societies use different return-period quarter dates - 28 or 29 February, 31 May, 31 August and 30 November (ITA 2007 s.947(4), CTM35110) - not March, June, September and December.",
    "from_when": "Current rules; return period ended 31 December 2026 is due 14 January 2027",
    "automatic": false,
    "how_to_claim": "Request form CT61 from HMRC, complete it for the return period and send it with payment to the Accounts Office within 14 days of the period end. Form CT61 cannot be downloaded and must be requested online."
   },
-  "notes": "This is the deadline owner-managed companies miss most often, because nothing in the payroll or VAT cycle prompts it. If a company pays interest on a director's loan, or on a loan from a family member, it must withhold 20% and account for it quarterly on a CT61 - the director then shows the gross interest and the tax credit on their own Self Assessment return. Paying the director the gross amount and sorting it out at the year end is not an option: the obligation is quarterly and the 14-day window is short. There is no CT61 for interest paid to a UK bank or to another UK company, which is why most companies never meet the form. The deducted tax is not Corporation Tax and does not go on the CT600. The 14-day rule and the quarter dates are better cited to statute than to the 2010 CT61 notes PDF: ITA 2007 s.949(3) for the 14-day return deadline, s.951 for payment being due without an assessment, and s.947 for the quarter definitions. The date 14 January 2027 is DERIVED from s.949(3) on a return period ended 31 December 2026; it is not quoted on any gov.uk page. 14 January 2027 is a Thursday and is not a bank holiday in any of the three nations.",
+  "notes": "This is the deadline owner-managed companies miss most often, because nothing in the payroll or VAT cycle prompts it. If a company pays interest on a director's loan, or on a loan from a family member, it must withhold 20% and account for it quarterly on a CT61 - the director then shows the gross interest and the tax credit on their own Self Assessment return. Paying the director the gross amount and sorting it out at the year end is not an option: the obligation is quarterly and the 14-day window is short. There is no CT61 for interest paid to a UK bank or to another UK company, which is why most companies never meet the form. The deducted tax is not Corporation Tax and does not go on the CT600. The 14-day rule and the quarter dates are better cited to statute than to the 2010 CT61 notes PDF: ITA 2007 s.949(3) for the 14-day return deadline, s.951 for payment being due without an assessment, and s.947 for the quarter definitions. The date 14 January 2027 is DERIVED from s.949(3) on a return period ended 31 December 2026; it is not quoted on any gov.uk page. 14 January 2027 is a Thursday and is not a bank holiday in any of the three nations. Re-verified 8 December 2026. Unchanged: the 20% basic rate with the rate in force on the payment date, the 14-day rule, the quarter dates, the LLP letter route and BX9 1AS, and that form CT61 cannot be downloaded and must be requested online (confirmed on the live publication page). Sourcing strengthened this run. The 14-day rule and the quarter dates, including the building society dates, are now also confirmed on a live gov.uk manual page, CTM35110, which states 'Returns are due within 14 days from the end of the return period' and gives the building society periods as 28 or 29 February, 31 May, 31 August and 30 November - so the entry no longer rests on a 2010 PDF alone. ITA 2007 s.949(3) confirms the 14-day return deadline and s.951(3) that the tax is payable without an assessment. The short-interest exclusion has been re-worded: it is now stated as the sourced statutory point that the duty applies only to YEARLY interest under s.874(1), rather than as a definition of short interest, which is case law and not quoted on any primary page. ITA 2007 s.947 could not be fetched directly in this run (the section page was blocked); the building society dates are instead carried on CTM35110 and on the Part 15 Chapter 15 text. 14 January 2027 re-checked: a Thursday, and gov.uk/bank-holidays shows no bank holiday on that date in England and Wales, Scotland or Northern Ireland. The date remains DERIVED from s.949(3) on a return period ended 31 December 2026 and is not quoted on any gov.uk page.",
   "used": [
    "2026-11-24"
   ]
@@ -10581,8 +10629,8 @@
  },
  {
   "id": "unfair-dismissal-award-limits-2026-27",
-  "verified": "2026-12-05",
-  "recheck_after": "2027-01-02",
+  "verified": "2026-12-08",
+  "recheck_after": "2026-12-28",
   "brands": [
    "bham",
    "en",
@@ -10595,78 +10643,78 @@
     "value": "£123,543",
     "what": "maximum compensatory award for unfair dismissal in Great Britain, s.124(1ZA)(a) ERA 1996, up from £118,223",
     "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£123,785",
     "what": "maximum compensatory award for unfair dismissal in Northern Ireland, art 158(1) of the 1996 Order, up from £118,455",
     "source": "https://www.legislation.gov.uk/nisr/2026/57/schedule?view=plain",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£751",
     "what": "the limit on a week's pay in Great Britain, s.227(1) ERA 1996, up from £719",
     "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£783",
     "what": "the limit on a week's pay in Northern Ireland, art 23(1) of the 1996 Order, up from £749",
     "source": "https://www.legislation.gov.uk/nisr/2026/57/schedule?view=plain",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£9,157",
-    "what": "minimum basic award where the dismissal is unfair under s.100(1)(a) or (b), 101A(d), 102(1) or 103 ERA 1996 — health and safety, working time, trustee or employee-representative dismissals, s.120(1), up from £8,763",
+    "what": "minimum basic award where the dismissal is unfair under s.100(1)(a) or (b), 101A(d), 102(1) or 103 ERA 1996 - health and safety, working time, trustee or employee-representative dismissals, s.120(1), up from £8,763; the same £8,763 to £9,157 uprating applies to the minimum basic award under s.156(1) of the 1992 Act",
     "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£41",
     "what": "limit on a guarantee payment per day, s.31(1) ERA 1996, up from £39; the same £41 applies in Northern Ireland under art 63(1)",
     "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "£5,366",
     "what": "limit on the compensatory award for failing to allocate and pay tips fairly, s.27M(1), and for failing to have a written tips policy or keep records, s.27O(2), up from £5,135",
     "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "6 April 2026",
-    "what": "date the new limits came into force, art 1(2); they do not apply where the appropriate date falls before that day, art 4(1)",
+    "what": "date the new limits came into force, art 1(2); the Order extends to England, Wales and Scotland only, art 1(3); the new sums do not apply where the appropriate date falls before that day, art 4(1)",
     "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "Removed from 1 January 2027",
-    "what": "section 25(3) of the Employment Rights Act 2025 removes the cap on the compensatory award entirely in Great Britain, so awards become uncapped",
+    "what": "section 25(3) of the Employment Rights Act 2025 OMITS section 124 of ERA 1996 (limit of compensatory award etc) for England, Wales and Scotland, so compensatory awards there become uncapped; the section's extent heading on legislation.gov.uk reads E+W+S",
     "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/25",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "1 January 2027",
-    "what": "appointed commencement date for section 25 and Schedule 3",
+    "what": "appointed commencement date for section 25 and Schedule 3, SI 2026/559 reg 3",
     "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "six months",
-    "what": "the unfair dismissal qualifying period from 1 January 2027, reduced from two years by ERA 2025 s.25(2); applies where the effective date of termination falls on or after 1 January 2027",
+    "what": "the unfair dismissal qualifying period from 1 January 2027, reduced from two years by ERA 2025 s.25(2) which substitutes 'six months' for 'two years' in s.108(1) and (2) ERA 1996; applies where the effective date of termination falls on or after 1 January 2027, SI 2026/559 reg 4(1)",
     "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    }
   ],
   "scope": {
-   "nation": "United Kingdom, but with different amounts in Northern Ireland — Great Britain uses SI 2026/310, Northern Ireland uses NISR 2026/57",
+   "nation": "United Kingdom, but with different amounts in Northern Ireland - Great Britain uses SI 2026/310 (which by art 1(3) extends to England, Wales and Scotland only), Northern Ireland uses NISR 2026/57",
    "who": "Any employer facing a tribunal claim; the limits cap what a tribunal can award against them.",
-   "excluded": "The new figures do not apply where the appropriate date falls before 6 April 2026 — for unfair dismissal awards that date is the effective date of termination under s.97, so a dismissal on 5 April 2026 is still capped at the old £118,223. The compensatory award cap does not apply at all to dismissals for whistleblowing or for a discriminatory reason, where compensation is uncapped. A worker who is not an employee cannot bring ordinary unfair dismissal, which also still needs the qualifying period of service. The qualifying period is two years where the effective date of termination falls before 1 January 2027, and six months where it falls on or after that date. Northern Ireland is unaffected: ERA 2025 s.25 extends to England, Wales and Scotland only.",
-   "from_when": "6 April 2026, for cases whose appropriate date falls on or after that day. From 1 January 2027 (commenced by SI 2026/559 reg 3), ERA 2025 s.25(3) OMITS section 124 of the Employment Rights Act 1996 (limit of compensatory award etc) in its entirety for England, Wales and Scotland - a repeal of the section, not merely the removal of a cap. By SI 2026/559 reg 4(1) the change has effect in any case where the employee is dismissed before 1 January 2027 but the EFFECTIVE DATE OF TERMINATION falls on or after that date, and does NOT have effect where the effective date of termination falls before 1 January 2027. ERA 2025 s.25(2) was commenced on the same date and on the same effective-date-of-termination basis, substituting \"six months\" for \"two years\" in s.108(1) ERA 1996 (the unfair dismissal qualifying period).",
+   "excluded": "The new figures do not apply where the appropriate date falls before 6 April 2026 - for unfair dismissal awards that date is the effective date of termination under s.97, so a dismissal on 5 April 2026 is still capped at the old £118,223. The compensatory award cap does not apply at all to dismissals for whistleblowing or for a discriminatory reason, where compensation is uncapped. A worker who is not an employee cannot bring ordinary unfair dismissal, which also still needs the qualifying period of service. The qualifying period is two years where the effective date of termination falls before 1 January 2027, and six months where it falls on or after that date. Northern Ireland is unaffected by the repeal: ERA 2025 s.25 extends to England, Wales and Scotland only.",
+   "from_when": "6 April 2026, for cases whose appropriate date falls on or after that day. From 1 January 2027 (commenced by SI 2026/559 reg 3), ERA 2025 s.25(3) OMITS section 124 of the Employment Rights Act 1996 (limit of compensatory award etc) in its entirety for England, Wales and Scotland - a repeal of the section, not merely the removal of a cap; SI 2026/559's own Explanatory Note calls it 'the repeal of section 124 of the Employment Rights Act 1996'. By SI 2026/559 reg 4(1) the change has effect in any case where the employee is dismissed before 1 January 2027 but the EFFECTIVE DATE OF TERMINATION falls on or after that date, and does NOT have effect where the effective date of termination falls before 1 January 2027. ERA 2025 s.25(2) was commenced on the same date and on the same effective-date-of-termination basis, substituting 'six months' for 'two years' in s.108(1) ERA 1996 (the unfair dismissal qualifying period).",
    "automatic": true,
-   "how_to_claim": "Nothing to file — these are the caps a tribunal applies. The employer's practical duty is to budget redundancy and settlement figures on the correct year's cap and the correct nation's cap, checking which year applies by reference to the effective date of termination, not the hearing date."
+   "how_to_claim": "Nothing to file - these are the caps a tribunal applies. The employer's practical duty is to budget redundancy and settlement figures on the correct year's cap and the correct nation's cap, checking which year applies by reference to the effective date of termination, not the hearing date."
   },
-  "notes": "The nation point is the trap: Northern Ireland's week's pay cap (£783) and compensatory award (£123,785) are HIGHER than Great Britain's (£751 and £123,543), set by a separate NI instrument. Quoting a single UK-wide figure is wrong. The £751 week's pay cap is the same figure that drives statutory redundancy pay, covered separately. The compensatory award is also subject to the separate statutory cap of 52 weeks' actual pay, so £123,543 is a ceiling, not an expectation. URGENT, added 4 December 2026: the Great Britain cap on the compensatory award is REMOVED from 1 January 2027 by section 25(3) of the Employment Rights Act 2025, commenced by SI 2026/559. From that date compensatory awards in Great Britain are uncapped, and the £123,543 figure becomes historic. This entry is therefore safe to publish only before 1 January 2027, and only if the removal is stated. The Northern Ireland limit is unaffected by that section. The trigger is the effective date of termination, not the date notice is given, so a dismissal served in December 2026 with an effective date of termination in January 2027 is already uncapped. legislation.gov.uk's s.25 page does not yet carry a commencement annotation for 1 January 2027 (it shows only s.25(5) in force from 1 July 2026), so the commencement must be cited to SI 2026/559 itself.",
+  "notes": "The nation point is the trap: Northern Ireland's week's pay cap (£783) and compensatory award (£123,785) are HIGHER than Great Britain's (£751 and £123,543), set by a separate NI instrument. Quoting a single UK-wide figure is wrong. The £751 week's pay cap is the same figure that drives statutory redundancy pay, covered separately. The compensatory award is also subject to the separate statutory cap of 52 weeks' actual pay, so £123,543 is a ceiling, not an expectation. URGENT: the Great Britain cap on the compensatory award is REMOVED from 1 January 2027 by section 25(3) of the Employment Rights Act 2025, commenced by SI 2026/559 reg 3. From that date compensatory awards in Great Britain are uncapped, and the £123,543 figure becomes historic. This entry is therefore safe to publish only before 1 January 2027, and only if the removal is stated; recheck_after is deliberately set to 28 December 2026 for that reason. The Northern Ireland limit is unaffected by that section. The trigger is the effective date of termination, not the date notice is given, so a dismissal served in December 2026 with an effective date of termination in January 2027 is already uncapped. RE-VERIFIED 8 December 2026: every figure still reads as banked at primary source, and legislation.gov.uk's s.25 page STILL carries no commencement annotation for 1 January 2027 - it shows only 'S. 25 not in force at Royal Assent, see s. 159(3)' and 'S. 25(5) in force at 1.7.2026 for specified purposes by S.I. 2026/559, reg. 2(a)' - so the 1 January 2027 commencement must be cited to SI 2026/559 itself, not to the s.25 page.",
   "used": []
  },
  {
@@ -13701,7 +13749,7 @@
  },
  {
   "id": "aeoi-service-closes-15-december-2026",
-  "verified": "2026-12-05",
+  "verified": "2026-12-08",
   "recheck_after": "2026-12-16",
   "brands": [
    "bham",
@@ -13713,50 +13761,62 @@
   "figures": [
    {
     "value": "3pm on 15 December 2026",
-    "what": "exact time the existing AEOI online service closes",
+    "what": "exact time the existing AEOI online service closes - 'will close at 3pm on 15 December 2026'",
     "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "January 2027",
-    "what": "when the replacement service starts launching, in phases",
+    "what": "when the replacement service starts launching - 'A new service will launch in phases from January 2027'",
     "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "later in 2027",
-    "what": "when reports can actually be submitted on the new service",
+    "what": "when reports can actually be submitted on the new service; nothing can be submitted between the old service closing and that point",
     "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "31 May",
-    "what": "annual filing deadline for the year ending the preceding 31 December",
+    "what": "annual filing deadline - 'The filing date for returns for each year ending 31 December is the following 31 May'",
     "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "CRS schema version 3.0 and FATCA schema version 2.0.1",
-    "what": "the schemas required for all XML submissions from when the new service opens in 2027, including corrections and resubmissions for previous calendar years. CRS version 3.0 is the amended CRS XML schema published by the OECD in October 2024; FATCA version 2.0.1 was published by the IRS in January 2017 and updated 10 June 2025. Filers must also check the HMRC CRS and FATCA business rules.",
+    "what": "the schemas required for all XML submissions from when the new service opens in 2027, including corrections and resubmissions for previous calendar years. Filers must also check the HMRC CRS and FATCA business rules. Added to the guidance page by its 1 December 2026 update.",
     "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
    },
    {
     "value": "1 January 2026",
     "what": "date the CRS financial institution definitions were expanded",
     "source": "https://www.gov.uk/guidance/automatic-exchange-of-information-financial-institutions",
-    "read": "2026-12-05"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "Annex II for FATCA, Section VIII Paragraph B for CRS, plus Qualified Non-Profit Entities from 1 January 2026",
+    "what": "the complete set of Non-Reporting Financial Institution routes. IEIM400925: FATCA exclusions 'are identified in Annex II of the IGA with the USA'; for CRS 'the only Non-Reporting Financial Institutions are those [in Section VIII Paragraph B] and, from 1 January 2026, Qualified Non-Profit Entities'",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim400925",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "no UK low-risk exclusions defined",
+    "what": "IEIM400925: 'The UK has not defined in domestic law any Financial Institutions excluded by reference to Sub-paragraph B(1)(c)' of CRS Section VIII - the low-risk Non-Reporting Financial Institution route is therefore not available in the UK",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim400925",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
    "nation": "UK",
    "who": "UK financial institutions, and UK branches of non-resident financial institutions. Reporting Financial Institutions and Trustee-Documented Trusts must report whether or not they have anything to report. Covers both FATCA and CRS. Agents and group members who file on behalf of an institution are affected too.",
-   "excluded": "anyone who is not a financial institution — ordinary trading companies, individual taxpayers and non-financial entities have nothing to do here. Among financial institutions: Non-Reporting Financial Institutions are out of scope, meaning those in Annex II of the UK-US agreement for FATCA, and for CRS only those defined in Section VIII Paragraph B of the Standard plus Qualified Non-Profit Entities from 1 January 2026. The UK has defined no institutions under the CRS low-risk category, so that exemption route is not available here. Accounts held outside the UK are not reported to HMRC and nil returns are usually unnecessary. Nil returns, full rule at primary source: you will not normally need to submit a nil return, but if you are in a nil reporting position because you applied the de-minimis 50,000 dollar or 250,000 dollar threshold on pre-existing accounts, you should submit a report.",
-   "from_when": "service closes 3pm on 15 December 2026; new service phases in from January 2027",
+   "excluded": "anyone who is not a financial institution - ordinary trading companies, individual taxpayers and non-financial entities have nothing to do here. Among financial institutions: Non-Reporting Financial Institutions are out of scope, meaning those in Annex II of the UK-US agreement for FATCA, and for CRS only those defined in Section VIII Paragraph B of the Standard plus Qualified Non-Profit Entities from 1 January 2026 (all three confirmed at IEIM400925 and IEIM400995). The UK has NOT defined any institutions under the CRS low-risk category at Sub-paragraph B(1)(c), so that exemption route is not available here. Accounts held outside the UK are not reported to HMRC. Nil returns, full rule at primary source: you 'will not normally need to submit a nil return', but if you are in a nil reporting position because you applied the de-minimis 50,000 dollar or 250,000 dollar threshold on pre-existing accounts, you should submit a report.",
+   "from_when": "service closes 3pm on 15 December 2026; new service phases in from January 2027, with reporting only later in 2027",
    "automatic": true,
-   "how_to_claim": "the reporting obligation is mandatory, not a claim. Submit all outstanding reports, corrections and amendments before 3pm on 15 December 2026. Existing users do NOT need to register again — the migration is automatic."
+   "how_to_claim": "the reporting obligation is mandatory, not a claim. Submit all outstanding reports, corrections and amendments before 3pm on 15 December 2026. Existing users do NOT need to register again - 'If you already use the service, you will not need to register again'."
   },
-  "notes": "The practical trap is a reporting blackout: the old service dies on 15 December 2026 and the new one cannot accept reports until later in 2027, with only account management arriving in January. Corrections and amendments to earlier years must go in before the deadline or they wait. Do not tell anyone to re-register — the separate registration guidance page has not been updated for the closure and still shows a 31 December 2025 deadline, so a reader landing there gets no warning at all. The AEOI service availability page is also stale and must not be cited for the closure. HMRC may charge a penalty for late returns. UPDATE 5 December 2026: the registration guidance page was updated on 20 November 2026 and now DOES carry the closure warning, so the previous note saying it gave no warning is no longer true. It does however still separately state a 31 December 2025 registration deadline, so that stale wording should not be quoted. The main guidance page was itself updated on 1 December 2026 to add the closure and the new schemas; nothing in that update contradicts the closure figures. NOT RE-VERIFIED THIS CYCLE: the Annex II, Section VIII Paragraph B, Qualified Non-Profit Entities and CRS low-risk clauses in the excluded field are carried over from an earlier run.",
+  "notes": "SHELF LIFE: this subject is only usable up to 15 December 2026 and is dead the moment the service closes. Re-read on 8 December 2026 with all figures unchanged, so there are SEVEN usable days left - if it is to be published at all it should be published this week, and it must be rewritten or retired on 16 December. The practical trap is a reporting blackout: the old service dies at 3pm on 15 December 2026 and the new one cannot accept reports until later in 2027, with only account management arriving in January. Corrections and amendments to earlier years must go in before the closure or they wait. Do not tell anyone to re-register - the migration is automatic for existing users. The registration guidance page was updated on 20 November 2026 and now DOES carry the closure warning, but it still separately states a 31 December 2025 registration deadline, so that stale wording must not be quoted. The AEOI service availability page is also stale and must not be cited for the closure. HMRC may charge a penalty for late returns. 8 December 2026: the Annex II, Section VIII Paragraph B, Qualified Non-Profit Entity and CRS low-risk clauses are no longer carried over unverified - they are now read at IEIM400925 and IEIM400995 and cited as figures. Nation differences: none, this is a UK-wide reporting obligation.",
   "used": []
  },
  {
@@ -14553,104 +14613,110 @@
  },
  {
   "id": "cgt-founders-relief-april-2027",
-  "verified": "2026-12-04",
+  "verified": "2026-12-08",
   "recheck_after": "2027-01-05",
   "brands": [
    "bham",
    "en",
    "ola"
   ],
-  "title": "CGT Founders' Relief — proposed, not yet law",
+  "title": "CGT Founders' Relief - proposed, not yet law",
   "official_page": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
   "figures": [
    {
-    "value": "PROPOSED, not enacted",
-    "what": "legislation will be introduced through amendments to the Finance Bill 2026; a technical consultation opened 28 October 2026",
+    "value": "PROPOSED, not enacted as at 8 December 2026",
+    "what": "gov.uk states 'Legislation will be introduced through amendments to the Finance Bill 2026'; the technical consultation ran 28 October to 30 November 2026 and gov.uk now says 'We are analysing your feedback', with no outcome published; the Finance Bill is at Committee stage in the Commons and has not received Royal Assent",
     "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "10%",
-    "what": "proposed CGT rate under Founders' Relief, against 18% and 24% on share gains now",
+    "what": "proposed CGT rate under Founders' Relief, against the 18% and 24% rates on share gains now under s.1H TCGA 1992",
     "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
-    "read": "2026-11-27"
+    "read": "2026-12-08"
    },
    {
     "value": "£10,000,000",
     "what": "proposed lifetime limit of eligible gains per individual, reduced by any BADR and Investors' Relief claimed from 6 April 2027",
-    "source": "https://www.gov.uk/government/consultations/founders-relief-technical-consultation/cgt-founders-relief-technical-consultation",
-    "read": "2026-11-27"
+    "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
+    "read": "2026-12-08"
    },
    {
     "value": "25%",
-    "what": "ordinary share capital the founder must have held when the trade, or preparation for it, began",
-    "source": "https://www.gov.uk/government/consultations/founders-relief-technical-consultation/cgt-founders-relief-technical-consultation",
-    "read": "2026-11-27"
+    "what": "ordinary share capital the founder must have held at the point when the trading activity the company was formed for, or preparation for that trade, commenced",
+    "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
+    "read": "2026-12-08"
    },
    {
-    "value": "5 years",
-    "what": "minimum period the shares must be held before disposal",
+    "value": "5 tax years",
+    "what": "minimum period the shares or securities must be held before disposal - gov.uk says 'at least 5 tax years', not five calendar years",
     "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
-    "read": "2026-11-27"
+    "read": "2026-12-08"
    },
    {
     "value": "5 continuous tax years",
     "what": "minimum UK residence before disposal, under the Statutory Residence Test",
     "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
-    "read": "2026-11-27"
+    "read": "2026-12-08"
    },
    {
-    "value": "£10m turnover and 15 qualifying full-time employees",
+    "value": "£10m turnover and 15 qualifying full-time equivalent employees",
     "what": "company scale test for the accounting period ending in the year before disposal",
-    "source": "https://www.gov.uk/government/consultations/founders-relief-technical-consultation/cgt-founders-relief-technical-consultation",
-    "read": "2026-11-27"
+    "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "5 accounting periods",
+    "what": "the company must also have had a substantial UK presence for the 5 accounting periods before disposal, and be in scope of UK Corporation Tax",
+    "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
+    "read": "2026-12-08"
    },
    {
     "value": "2 of 3 growth tests",
-    "what": "25% compound turnover growth, 25% compound employee growth, or at least £1.5m qualifying R&D with relief claimed",
-    "source": "https://www.gov.uk/government/consultations/founders-relief-technical-consultation/cgt-founders-relief-technical-consultation",
-    "read": "2026-11-27"
+    "what": "25% annual average compound turnover growth across 3 consecutive accounting periods in the 10 years before disposal, 25% annual average compound growth in qualifying full-time equivalent employees on the same basis, or at least £1.5m qualifying R&D expenditure with R&D tax relief claimed for a period ending within the three years before disposal",
+    "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
+    "read": "2026-12-08"
    },
    {
     "value": "6 April 2027",
-    "what": "proposed commencement, for qualifying disposals on or after that date",
+    "what": "proposed operative date, for qualifying disposals on or after that date",
     "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
-    "read": "2026-11-27"
+    "read": "2026-12-08"
    },
    {
-    "value": "30 November 2026",
-    "what": "closing date of the technical consultation",
-    "source": "https://www.gov.uk/government/consultations/founders-relief-technical-consultation/cgt-founders-relief-technical-consultation",
-    "read": "2026-11-27"
+    "value": "30 November 2026 (now past)",
+    "what": "closing date of the technical consultation, which opened 28 October 2026; gov.uk now shows the consultation as closed and the responses as being analysed, with no outcome published",
+    "source": "https://www.gov.uk/government/consultations/founders-relief-technical-consultation",
+    "read": "2026-12-08"
    },
    {
     "value": "around 600 individuals a year",
-    "what": "HMRC's own estimate of how many will be eligible, across about 400 businesses",
+    "what": "HMRC's own estimate of how many will be eligible, across approximately 400 businesses a year",
     "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
-    "read": "2026-11-27"
+    "read": "2026-12-08"
    },
    {
     "value": "£500,000",
-    "what": "BADR lifetime limit from 6 April 2027, cut from £1,000,000 on the same date",
+    "what": "proposed BADR lifetime limit for qualifying disposals on or after 6 April 2027, cut from £1,000,000; also only announced for Finance Bill 2026-27 and therefore not law either",
     "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
-    "read": "2026-11-27"
+    "read": "2026-12-08"
    },
    {
     "value": "Reduced by earlier claims",
-    "what": "the £10 million lifetime limit is reduced by any Business Asset Disposal Relief and Investors' Relief claims made from 6 April 2027",
+    "what": "the £10 million lifetime limit will be reduced by any Business Asset Disposal Relief and Investors' Relief claims made from 6 April 2027",
     "source": "https://www.gov.uk/government/publications/capital-gains-tax-introduction-of-a-founder-relief/capital-gains-tax-introduction-of-a-new-founders-relief",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    }
   ],
   "scope": {
-   "nation": "UK",
-   "who": "proposed for individuals only who founded the company: held 25% of ordinary share capital when the trade began, held the shares at least 5 years, UK resident at least 5 continuous tax years, with the company a trading company within UK Corporation Tax meeting the scale and growth tests. More than one founder of the same company could claim.",
-   "excluded": "anyone who is not an individual, so no companies, trusts or personal representatives; anyone below 25% when the trade began, which rules out later investors and most employee shareholders; anyone holding under 5 years; anyone not UK resident for 5 continuous tax years; companies in the trades excluded from EIS, such as dealing in land, financial services and property development; companies with substantial non-trading activity; companies that have changed the nature of their trade; companies below £10m turnover or below 15 qualifying employees, where directors, contract workers and agency workers do not count toward the employee test; companies meeting fewer than 2 of the 3 growth tests. Above all: nobody gets it yet, because it is not law.",
-   "from_when": "proposed for disposals on or after 6 April 2027",
+   "nation": "UK. Capital Gains Tax is not devolved, so there is no Scottish, Welsh or Northern Irish variation.",
+   "who": "proposed for individuals only who founded the company: held 25% of ordinary share capital when the trade, or preparation for it, began, held the shares or securities at least 5 tax years, UK resident at least 5 continuous tax years, with the company in scope of UK Corporation Tax, having a substantial UK presence for the 5 accounting periods before disposal, and a trading company or holding company of a trading group meeting the scale and growth tests. More than one founder of the same company could claim. Companies may be listed or unlisted.",
+   "excluded": "anyone who is not an individual, so no companies, trusts or personal representatives; anyone below 25% when the trade or its preparation began, which rules out later investors and most employee shareholders; anyone holding under 5 tax years; anyone not UK resident for 5 continuous tax years; companies in the trades excluded from the Enterprise Investment Scheme, such as dealing in land, financial services and property development; companies with substantial non-trading or non-qualifying trading activity; companies that have made a major change in the nature of the trade, or that no longer continue the new trade they were established for when the founder's shares were issued; companies without a substantial UK presence for the 5 accounting periods before disposal; companies below £10m turnover or below 15 qualifying full-time equivalent employees; companies meeting fewer than 2 of the 3 growth tests. Above all: nobody gets it yet, because it is not law.",
+   "from_when": "proposed for qualifying disposals on or after 6 April 2027",
    "automatic": false,
-   "how_to_claim": "would be claimed on the Self Assessment return using a supplementary form, if enacted"
+   "how_to_claim": "would be claimed to HMRC in the individual's Self Assessment return, with additional information submitted through a supplementary form, if enacted"
   },
-  "notes": "NOT LAW. This is a Budget 2026 announcement under technical consultation that does not even close until 30 November 2026, to be legislated by amendments to Finance Bill 2026-27. No draft clauses are published and the rules can still change. Any post treating it as settled April 2027 law is wrong — say 'proposed'. It is also far narrower than readers will assume: HMRC expects about 600 people a year. And it does not stack cleanly on the existing reliefs: the £10m limit is reduced by BADR and Investors' Relief claims, while BADR's own lifetime limit falls from £1m to £500,000 on the very same date. CORRECTED 4 December 2026: the figures hold, but this must be labelled PROPOSED rather than settled law - it is to be legislated by amendment to the Finance Bill 2026 and a technical consultation opened on 28 October 2026. Companies in sectors excluded by the Enterprise Investment Scheme rules, including land dealing, financial services and property development, would not qualify. Capital Gains Tax is not devolved, so there is no Scottish or Welsh variation.",
+  "notes": "NOT LAW. STATUS AS AT 8 DECEMBER 2026: the technical consultation closed at 11:59pm on 30 November 2026 and gov.uk says the responses are being analysed, with no outcome or summary of responses published. The measure is to be legislated by amendments to the Finance Bill, which had its 1st reading on 3 November 2026, 2nd reading on 23 November 2026, Committee of the whole House on 30 November and 1 December 2026, and is now at Committee stage in the Commons with no Royal Assent. legislation.gov.uk lists only one Finance Act 2026 (2026 c. 11), which does not contain this relief. No draft clauses for Founders' Relief are published and the rules can still change. Any post treating it as settled April 2027 law is wrong - say 'proposed'. It is also far narrower than readers will assume: HMRC expects around 600 individuals a year across about 400 businesses. And it does not stack cleanly with the existing reliefs: the £10m limit is reduced by BADR and Investors' Relief claims made from 6 April 2027, while BADR's own lifetime limit is proposed to fall from £1,000,000 to £500,000 on the very same date - and that cut is itself only an announcement for Finance Bill 2026-27, not yet law, so neither side of the interaction is settled. Companies in sectors excluded by the Enterprise Investment Scheme rules, including land dealing, financial services and property development, would not qualify.",
   "used": []
  },
  {
@@ -17942,8 +18008,8 @@
  },
  {
   "id": "cbam-eu-eea-swiss-origin-exemption-draft",
-  "verified": "2026-12-04",
-  "recheck_after": "2027-01-05",
+  "verified": "2026-12-08",
+  "recheck_after": "2026-12-29",
   "brands": [
    "bham",
    "en",
@@ -17953,51 +18019,57 @@
   "official_page": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
   "figures": [
    {
-    "value": "STILL DRAFT as at 4 December 2026",
-    "what": "the draft legislation is subject to the parliamentary process and may change before it is enacted",
+    "value": "STILL DRAFT as at 8 December 2026",
+    "what": "gov.uk states 'The draft legislation is subject to the Parliamentary process and may change before it is enacted'; the page is unchanged since first publication on 23 November 2026, the Finance Bill that would carry it is at Committee stage in the Commons, and no Finance Act containing the exemption has been made",
     "source": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
-    "read": "2026-12-04"
-   },
-   {
-    "value": "£50,000",
-    "what": "the CBAM registration threshold, by rolling value of CBAM goods imported",
-    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
-    "read": "2026-11-27"
-   },
-   {
-    "value": "1 January 2027",
-    "what": "date UK CBAM takes effect, when record-keeping starts even for those not liable, and the intended start of the exemption",
-    "source": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
-    "read": "2026-11-27"
-   },
-   {
-    "value": "1 January 2028",
-    "what": "date the CBAM registration service opens",
-    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
-    "read": "2026-11-27"
-   },
-   {
-    "value": "after 1 January 2027",
-    "what": "when the exemption legislation is expected to receive Royal Assent, taking effect retrospectively once enacted",
-    "source": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
-    "read": "2026-11-27"
+    "read": "2026-12-08"
    },
    {
     "value": "Royal Assent expected AFTER 1 January 2027",
-    "what": "the exemption is intended to take effect retrospectively once enacted, so importers are not exempt from day one",
+    "what": "gov.uk: 'As the legislation providing for the exemption is expected to receive Royal Assent after this date, it will take effect retrospectively once enacted' - so importers are not exempt from day one",
     "source": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "£50,000",
+    "what": "the minimum CBAM registration threshold, set by the total value of CBAM goods imported or expected to be imported, assessed by liability tests applied to goods passing the tax point on or after 1 January 2027; eligible EU, EEA and Swiss-origin goods would not count towards it",
+    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "1 January 2027",
+    "what": "date UK CBAM commences, when record-keeping obligations bite even for those not yet liable, and the intended start of the exemption",
+    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "1 January 2028",
+    "what": "date registration for CBAM opens; ordinarily 30 days to register from becoming liable, but in the first calendar year businesses have until 31 January 2028",
+    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "place of origin, not country of export",
+    "what": "the exemption would be based on where the goods originate, using the normal customs rules of origin",
+    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "20 November 2026",
+    "what": "date of the UK-EU political declaration under which the UK and EU agreed to link their emissions trading schemes, the basis for the draft framework to extend exemptions to other linked-scheme countries",
+    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
-   "nation": "goods imported into the UK. The CBAM framework itself is in Part 5 of Finance Act 2026.",
-   "who": "importers of CBAM goods originating in the EU, the EEA or Switzerland. If enacted, CBAM will not be charged on their embodied emissions, they will not count toward the £50,000 threshold, and they will not be reported on a UK CBAM return. The draft also creates a framework to extend exemptions to other countries whose emissions trading schemes link to the UK ETS.",
-   "excluded": "goods of any origin outside the EU, EEA and Switzerland; goods not within the eligible CBAM commodity codes; and, as at today, NOBODY has this exemption, because it is not enacted",
-   "from_when": "intended for goods imported from 1 January 2027, if enacted",
+   "nation": "goods imported into the UK. The CBAM framework itself is in Part 5 of Finance Act 2026 (2026 c. 11).",
+   "who": "importers of CBAM goods originating in the EU, the EEA or Switzerland. If enacted, CBAM will not be charged on the emissions embodied in their goods, those goods will not count towards the £50,000 registration threshold, and they will not need to be reported on a UK CBAM return even where the importer exceeds the threshold. The draft also creates a framework to extend exemptions to other countries or territories whose emissions trading schemes are linked, directly or indirectly, to the UK ETS.",
+   "excluded": "goods of any origin outside the EU, EEA and Switzerland; goods not within the eligible CBAM commodity codes; goods whose origin cannot be evidenced under the normal customs rules of origin, since the exemption turns on origin and not on the country goods are exported from; and, as at today, NOBODY has this exemption, because it is not enacted - gov.uk states that until it is, liable persons must continue to meet the requirements of the legislation in force.",
+   "from_when": "intended for eligible goods imported into the UK from 1 January 2027, if enacted, taking effect retrospectively once Royal Assent is given - which gov.uk expects to be after that date",
    "automatic": true,
-   "how_to_claim": "an exemption rather than a claim, once enacted. In the meantime keep records, including evidence of the origin of the goods, and register from 1 January 2028 if liable."
+   "how_to_claim": "an exemption rather than a claim, once enacted. In the meantime keep all relevant records, including evidence demonstrating the origin of the goods, and register when registration opens on 1 January 2028 if liable."
   },
-  "notes": "CORRECTED 4 December 2026 - this is a status correction and it matters. The previous entry asserted the exemption and the 1 January 2027 effect as settled. It is NOT. This is draft legislation only, Royal Assent is expected after 1 January 2027, and it will apply retrospectively once enacted. Importers of EU, EEA and Swiss-origin CBAM goods therefore face a period from 1 January 2027 in which the exemption is not yet in force, and any content telling them they are exempt from day one is wrong. The CBAM policy summary says the same. No nation differences.",
+  "notes": "STATUS AS AT 8 DECEMBER 2026: still draft only. Royal Assent is expected after 1 January 2027 and the exemption will apply retrospectively once enacted, so importers of EU, EEA and Swiss-origin CBAM goods face a period from 1 January 2027 in which the exemption is NOT yet in force. Any content telling them they are exempt from day one is wrong. THE TRAP FOR A WRITER: the two gov.uk pages do not agree. The CBAM policy summary, updated 23 November 2026, states flatly that 'From 1 January 2027, CBAM will not be charged on eligible CBAM goods originating in the EU, European Economic Area or Switzerland', with no draft or retrospective caveat; only the draft-legislation page carries the caveat. Cite the draft-legislation page for status. In the gap, the obligation is unchanged: keep the CBAM records, including origin evidence. CBAM itself commences 1 January 2027, but registration does not open until 1 January 2028, with a concession to 31 January 2028 in the first year. CBAM applies UK-wide; it is not devolved, though the policy summary carries specific mechanics for goods leaving Northern Ireland for processing in the EU and returning, so do not write 'no Northern Ireland difference' flatly.",
   "used": []
  },
  {
@@ -21539,8 +21611,8 @@
  },
  {
   "id": "eco4-energy-company-obligation",
-  "verified": "2026-12-04",
-  "recheck_after": "2027-01-10",
+  "verified": "2026-12-08",
+  "recheck_after": "2026-12-18",
   "brands": [
    "en"
   ],
@@ -21549,50 +21621,62 @@
   "figures": [
    {
     "value": "31 December 2026",
-    "what": "ECO4 end date after a nine-month extension (previously 31 March 2026)",
-    "source": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
-    "read": "2026-12-03"
-   },
-   {
-    "value": "1 April 2022",
-    "what": "Date from which measures count towards ECO4",
+    "what": "ECO4 end date after a nine-month extension (previously 31 March 2026) - now also stated on Ofgem's own ECO landing page as 'will run until 31 December 2026, following a nine-month extension'",
     "source": "https://www.ofgem.gov.uk/environmental-and-social-schemes/energy-company-obligation-eco",
-    "read": "2026-12-03"
-   },
-   {
-    "value": "under £31,000",
-    "what": "Combined gross annual household income threshold for an ECO4 Flex referral route",
-    "source": "https://www.ofgem.gov.uk/environmental-and-social-schemes/energy-company-obligation-eco/homeowners-and-tenants",
-    "read": "2026-12-03"
+    "read": "2026-12-08"
    },
    {
     "value": "31 March 2026",
-    "what": "Date the Great British Insulation Scheme closed - it was NOT covered by the ECO4 extension",
+    "what": "the previous ECO4 end date, before the nine-month extension",
     "source": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
-    "read": "2026-12-03"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "1 April 2022",
+    "what": "Date from which measures count towards ECO4; the ECO4 Order itself came into force in July 2022",
+    "source": "https://www.ofgem.gov.uk/environmental-and-social-schemes/energy-company-obligation-eco",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "under £31,000",
+    "what": "Combined gross annual household income threshold for an ECO4 Flex referral route - Ofgem's wording is 'You have a combined gross annual household income under £31,000'",
+    "source": "https://www.ofgem.gov.uk/environmental-and-social-schemes/energy-company-obligation-eco/homeowners-and-tenants",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "31 March 2026",
+    "what": "Date the Great British Insulation Scheme closed - 'GBIS will end as planned on 31 March 2026'; it was NOT covered by the ECO4 extension",
+    "source": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
+    "read": "2026-12-08"
    },
    {
     "value": "No successor supplier obligation",
-    "what": "there will be no scheme replacing ECO4 - there is no ECO5",
+    "what": "'there will be no successor supplier obligation to ECO4' - there is no ECO5, and carry-over and conversion methodologies will not be implemented",
     "source": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "£1.5 billion",
-    "what": "additional grant funding to be directed to upgrading low-income households instead of a successor obligation",
+    "what": "additional grant funding to be directed to upgrading low-income households instead of a successor obligation, bringing the Warm Homes Plan to just under £15 billion of capital investment",
     "source": "https://www.gov.uk/government/consultations/extending-the-eco4-end-date/outcome/extending-the-eco4-end-date-government-response-html",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "2027/28",
+    "what": "from this year the Warm Homes Social Housing Fund and the Warm Homes Local Grant merge into a single low-income capital scheme with an area-based approach; the merged scheme is not yet named",
+    "source": "https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
    "nation": "Great Britain - England, Scotland and Wales. Northern Ireland is not covered by ECO. In Scotland and Wales the devolved government, as well as councils, can make Flex referrals.",
    "who": "Owner-occupiers and tenants (including social housing tenants) whose property needs energy efficiency upgrades, on the standard route if someone in the household receives at least one of: Child Benefit, Pension Guarantee Credit, income-related Employment and Support Allowance, income-based Jobseeker's Allowance, Income Support, Universal Credit, Housing Benefit or Pension Credit Savings Credit. Measures are set by a retrofit assessment of the home, and may include insulation and heating upgrades.",
-   "excluded": "Northern Ireland is outside the scheme entirely, because ECO is a Great Britain scheme; tenants without their landlord's permission, since you must own your home or have the landlord's permission; properties that do not require energy efficiency upgrades; and anyone assuming entitlement, because meeting the criteria does not mean a supplier or installer will decide to install - there is no entitlement",
-   "from_when": "ECO4 covers measures installed from 1 April 2022 and now runs to 31 December 2026 - about four weeks from the date of verification. The Great British Insulation Scheme, which ran alongside it, closed to new installations on 31 March 2026.",
+   "excluded": "Northern Ireland is outside the scheme entirely, because ECO is a Great Britain scheme; tenants without their landlord's permission, since you must own your home or have the landlord's permission, including where a management company owns the property; properties that a retrofit assessment finds do not require energy efficiency upgrades; households wanting to combine ECO4 with another grant, because ECO4 measures cannot be blended with funding from the Warm Home Discount, the Boiler Upgrade Scheme, the Social Housing Decarbonisation Fund or the Home Upgrade Grant; and anyone assuming entitlement, because meeting the criteria does not mean a supplier or installer will decide to install - suppliers choose which measures to fund and there is no entitlement",
+   "from_when": "ECO4 covers measures installed from 1 April 2022 and runs to 31 December 2026 - 23 days from the date of verification. The Great British Insulation Scheme, which ran alongside it, closed to new installations on 31 March 2026.",
    "automatic": false,
-   "how_to_claim": "Contact any obligated energy supplier directly - it does not have to be your own supplier. Alternatively ask your local council (or, in Scotland and Wales, the devolved administration) about an ECO4 Flex referral; some councils allow self-referral. Flex also covers households with persistent fuel debt or hardship-related prepayment disconnection, and households including someone with a severe or long-term cardiovascular, respiratory, mobility or immunosuppression condition made worse by a cold home. Installers must be TrustMark accredited (except district heating connections). Only agree to work under a contract."
+   "how_to_claim": "Contact any obligated energy supplier directly - it does not have to be your own supplier; Ofgem links a contact list. Alternatively ask your local council (or, in Scotland and Wales, the devolved administration) about an ECO4 Flex referral; some councils allow self-referral. Flex also covers households with persistent fuel debt or hardship-related prepayment disconnection, and households including someone with a cardiovascular, respiratory, limited-mobility or immunosuppression condition made worse by a cold home. Installers must be TrustMark accredited (except district heating connections). Only agree to work once you have received a contract."
   },
-  "notes": "TIME-CRITICAL AND NOT SAFE TO PUBLISH AS EVERGREEN. ECO4 closes on 31 December 2026, 28 days after verification; the recheck_after date of 2027-06-01 follows the house rule but is far too late for this entry - re-verify before any use after December 2026. The Great British Insulation Scheme half of this subject is closed and was dropped as a separate entry (see __dropped). Ofgem's GBIS page words the closure as 'began in April 2023 and ended in April 2026' while the gov.uk government response gives 31 March 2026; prefer the gov.uk date. Ofgem's own ECO landing and homeowner pages do not state whether the scheme is open to new applications, so do not promise a household can still get measures installed in the remaining weeks. No EPC band requirement is stated for ECO4 on Ofgem's homeowner page - the EPC D-G and council tax band A-D test belonged to GBIS, not ECO4, so do not carry it across. CORRECTED 4 December 2026: the end date of 31 December 2026 and the nine-month extension from the previous 31 March 2026 date both hold, but the successor question is now settled - there will be NO successor supplier obligation and no ECO5, with £1.5 billion of grant funding taking its place. Any copy hinting that ECO5 will follow must be corrected. Great Britain only; Northern Ireland has no ECO. The Flex routes are run by local authorities and by the Scottish and Welsh governments, so income and health criteria are applied locally and self-referral is allowed in some areas but not others.",
+  "notes": "TIME-CRITICAL AND NOT SAFE TO PUBLISH AS EVERGREEN. ECO4 closes on 31 December 2026, 23 days after this verification, and recheck_after has been set to 2026-12-18 so the entry cannot be used into January 2027 - the previous recheck_after of 2027-01-10 fell after closure. RE-VERIFIED 8 December 2026: every figure holds. The end date is now confirmed on Ofgem's own ECO landing page as well as in the gov.uk government response, which is an improvement - on 4 December only gov.uk said it. There will be NO successor supplier obligation and no ECO5; £1.5 billion of grant funding takes its place, and from 2027/28 the Warm Homes Social Housing Fund and Warm Homes Local Grant merge into a single, as-yet unnamed low-income capital scheme. Any copy hinting that ECO5 will follow is wrong. Ofgem's homeowner page still does not state whether the scheme is open to new applications, and neither does the landing page, so do not promise a household can still get measures installed in the remaining weeks - frame it as 'closing on 31 December, ask your supplier now'. Ofgem's GBIS page words the closure as 'began in April 2023 and ended in April 2026' while the gov.uk government response gives 31 March 2026; prefer the gov.uk date. No EPC band requirement applies to ECO4 - the EPC D-G and council tax band A-D test belonged to GBIS, not ECO4, so do not carry it across. Great Britain only; Northern Ireland has no ECO. The Flex routes are run by local authorities and by the Scottish and Welsh governments, so income and health criteria are applied locally and self-referral is allowed in some areas but not others.",
   "used": []
  },
  {
@@ -21896,8 +21980,8 @@
  },
  {
   "id": "employment-rights-act-2025-commencement-dates",
-  "verified": "2026-12-04",
-  "recheck_after": "2027-01-10",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-01-02",
   "brands": [
    "bham",
    "en",
@@ -21908,62 +21992,80 @@
   "figures": [
    {
     "value": "18 December 2025",
-    "what": "Royal Assent of the Employment Rights Act 2025",
+    "what": "Royal Assent of the Employment Rights Act 2025, which is 2025 chapter 36",
     "source": "https://www.legislation.gov.uk/ukpga/2025/36",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "6 April 2026",
-    "what": "in force: collective redundancy protective award doubled, day-one paternity leave and unpaid parental leave, stronger whistleblowing protection for sexual harassment disclosures, Bereaved Partner's Paternity Leave, and removal of Statutory Sick Pay waiting days and the lower earnings limit",
+    "what": "in force: collective redundancy protective award doubled, day-one paternity leave and unpaid parental leave, stronger whistleblowing protection for sexual harassment disclosures, Bereaved Partner's Paternity Leave, removal of Statutory Sick Pay waiting days and the lower earnings limit, and voluntary gender equality and menopause action plans",
     "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "1 October 2026",
-    "what": "in force: employment tribunal claim time limit raised from 3 months to 6 months",
+    "what": "in force: employment tribunal claim time limit raised from 3 months to 6 months; for breach of contract claims in Scotland this took effect on 9 November 2026",
     "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "30 October 2026",
-    "what": "in force: the all reasonable steps duty to prevent sexual harassment, the duty not to permit third-party harassment, and trade union workplace access and recognition provisions",
-    "source": "https://www.legislation.gov.uk/uksi/2026/1065/made",
-    "read": "2026-12-04"
+    "what": "in force: the all reasonable steps duty to prevent sexual harassment, the duty not to permit third-party harassment, and trade union access, recognition and derecognition provisions including union rep rights and detriment protection for industrial action",
+    "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
+    "read": "2026-12-08"
    },
    {
     "value": "1 January 2027",
-    "what": "commencement date appointed for the unfair dismissal qualifying period dropping to 6 months and removal of the compensation cap, plus the duty to inform workers of their right to join a union and strengthened tipping law",
+    "what": "commencement date APPOINTED BY MADE REGULATIONS for section 25 and Schedule 3 in full: the unfair dismissal qualifying period dropping to 6 months and removal of the compensation cap. The timeline update puts the duty to inform workers of their right to join a union and strengthened tipping law on the same date",
     "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "By January 2027",
+    "what": "government-stated: NDA provisions preventing workers speaking out about harassment or discrimination become void, and an Adult Social Care Negotiating Body is established in England",
+    "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "March 2027",
+    "what": "government-stated intended date, not yet confirmed by regulations: fire and rehire protections, and menopause action plans becoming mandatory for public authorities",
+    "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
+    "read": "2026-12-08"
    },
    {
     "value": "April 2027",
-    "what": "government-stated intended date, not yet confirmed by regulations: bereavement leave including pregnancy loss, mandatory action plans for private and voluntary sector employers, extended blacklisting protections and an organisation-wide collective redundancy threshold",
+    "what": "government-stated intended date, not yet confirmed by regulations: bereavement leave including pregnancy loss, mandatory menopause action plans for private and voluntary sector employers, extended blacklisting protections covering AI-drafted and third-party blacklists, and an organisation-wide collective redundancy threshold",
     "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "August to December 2027",
+    "what": "government-stated intended dates, not yet confirmed by regulations: August 2027 electronic balloting for statutory recognition and derecognition ballots; October 2027 enhanced dismissal protections for pregnant women and new mothers, and flexible working; December 2027 regulation of umbrella companies",
+    "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
+    "read": "2026-12-08"
    },
    {
     "value": "No date set",
-    "what": "ending exploitative zero hours contracts - guaranteed hours, reasonable notice of shifts and payment for short-notice changes - and their application to agency workers; timings to follow consultation",
+    "what": "ending exploitative zero hours contracts - guaranteed hours, reasonable notice of shifts and payment for shifts cancelled or changed at short notice - and their application to agency workers; timings will be updated after consultation",
     "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    }
   ],
   "scope": {
    "nation": "Great Britain for most provisions; some are UK-wide, and the sexual harassment and equality measures do not extend to Northern Ireland",
    "who": "employers and workers in Great Britain",
-   "excluded": "Northern Ireland for the equality, discrimination and most employment-rights provisions, because employment and equality law are devolved to the NI Assembly; the genuinely self-employed and contractors outside worker status; and the Crown and armed forces exceptions carried over from the Employment Rights Act 1996. Provisions still awaiting commencement bind NOBODY yet, and that includes everything listed above for March 2027 onwards",
-   "from_when": "Royal Assent 18 December 2025, with staged commencement through 2025 to 2027 and beyond",
+   "excluded": "Northern Ireland for the equality, discrimination and most employment-rights provisions, because employment and equality law are devolved to the NI Assembly; the genuinely self-employed and contractors outside worker status; and the Crown and armed forces exceptions carried over from the Employment Rights Act 1996. Provisions still awaiting commencement bind NOBODY yet, and that includes everything listed above for March 2027 onwards and the zero hours package, which has no date at all",
+   "from_when": "Royal Assent 18 December 2025, with staged commencement through 2026 to 2027 and beyond",
    "automatic": true,
-   "how_to_claim": "not a claim. Employers track the commencement instruments: SI 2026/3, SI 2026/323, SI 2026/373, SI 2026/559 and SI 2026/1065"
+   "how_to_claim": "not a claim. Employers track the commencement instruments: SI 2026/3, SI 2026/323, SI 2026/373, SI 2026/559, SI 2026/954 and SI 2026/1065"
   },
-  "notes": "The Act is the Employment Rights Act 2025, NOT 2026 - any copy saying 2026 is wrong. There is no day-one unfair dismissal right and no statutory probation period: the July 2025 roadmap said day one, and the December 2026 timeline update supersedes it with a 6-month qualifying period from 1 January 2027. Use the timeline update, not the roadmap. gov.uk warns that all future dates are subject to parliamentary process and may change, so anything dated March 2027 or later must be published as intended rather than settled. Northern Ireland runs its own employment law.",
+  "notes": "The Act is the Employment Rights Act 2025, NOT 2026 - any copy saying 2026 is wrong. There is no day-one unfair dismissal right and no statutory probation period: the July 2025 roadmap said day one, and the timeline update supersedes it with a 6-month qualifying period from 1 January 2027. Use the timeline update, not the roadmap. RE-VERIFIED 8 December 2026 and the timeline update was itself last updated 2 December 2026. The distinction that matters for copy: everything up to and including 1 December 2026 has taken effect; 1 January 2027 is fixed by MADE regulations (SI 2026/559, made 26 May 2026), so it can be stated as settled law taking effect; everything from March 2027 onwards is government intention only and gov.uk warns all future dates are subject to parliamentary process and may change, so it must be published as intended rather than settled. Northern Ireland runs its own employment law.",
   "used": []
  },
  {
   "id": "unfair-dismissal-qualifying-period-six-months-2027",
-  "verified": "2026-12-04",
-  "recheck_after": "2027-01-10",
+  "verified": "2026-12-08",
+  "recheck_after": "2026-12-31",
   "brands": [
    "bham",
    "en",
@@ -21974,44 +22076,44 @@
   "figures": [
    {
     "value": "2 years",
-    "what": "the qualifying period of continuous service for ordinary unfair dismissal that is STILL the law today",
+    "what": "the qualifying period of continuous service for ordinary unfair dismissal that is STILL the law until 31 December 2026 - the factsheet says employees need 'a minimum of 2 years'",
     "source": "https://www.gov.uk/government/publications/employment-rights-bill-factsheets/unfair-dismissal",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "6 months",
-    "what": "the replacement qualifying period, from 1 January 2027",
-    "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/25",
-    "read": "2026-12-04"
+    "what": "the replacement qualifying period, substituted for 'two years' in section 108(1) and 108(2) of the Employment Rights Act 1996 by section 25(2) of the Employment Rights Act 2025",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/25/enacted",
+    "read": "2026-12-08"
    },
    {
     "value": "1 January 2027",
-    "what": "appointed commencement date for section 25 and Schedule 3 of the Employment Rights Act 2025",
+    "what": "commencement date appointed by regulation 3 of SI 2026/559, made 26 May 2026, for section 25 and Schedule 3 of the Employment Rights Act 2025 'to the extent not already in force'. Not revoked or amended; SI 2026/954 does not move it",
     "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "£123,543 or 52 weeks' gross pay, whichever is lower",
-    "what": "the current cap on the compensatory award, which section 25(3) REMOVES entirely from 1 January 2027 - awards become uncapped",
+    "what": "the cap on the compensatory award as at 6 April 2026, which section 25(3) REMOVES entirely from 1 January 2027 by omitting section 124 of the Employment Rights Act 1996 - awards become uncapped",
     "source": "https://www.gov.uk/government/publications/employment-rights-bill-factsheets/unfair-dismissal",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "2 years to 6 months",
-    "what": "the same reduction applies to the right to request written reasons for dismissal",
-    "source": "https://www.gov.uk/government/publications/employment-rights-bill-factsheets/unfair-dismissal",
-    "read": "2026-12-04"
+    "what": "the same reduction applies to the right to request written reasons for dismissal: Schedule 3 paragraph 1(2) substitutes 'six months' for 'two years' in section 92(3) of the Employment Rights Act 1996. The 2-year period already does not apply to dismissals during pregnancy, maternity leave or adoption leave",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/3/enacted",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
    "nation": "England, Wales and Scotland",
-   "who": "employees. From 1 January 2027 employees who already have 6 months' service gain protection immediately on that date; others gain it when they reach 6 months. The transitional rule applies the change where the employee is dismissed before 1 January 2027 but the effective date of termination falls on or after it",
+   "who": "employees. From 1 January 2027 employees who already have 6 months' service gain protection immediately on that date; others gain it when they reach 6 months. The transitional rule in regulation 4(1) of SI 2026/559 applies the change where the employee is dismissed before 1 January 2027 but the effective date of termination falls on or after it",
    "excluded": "Northern Ireland, because employment law is devolved there and section 25 does not extend to it; workers and the genuinely self-employed, because ordinary unfair dismissal is an EMPLOYEE right only; employees whose effective date of termination falls BEFORE 1 January 2027, for whom the 2-year period still governs; employees already outside any qualifying period because the dismissal is automatically unfair, such as pregnancy and maternity, whistleblowing, trade union activity or asserting a statutory right, who already have day-one protection; and categories still excluded by the Employment Rights Act 1996 such as the police service and share fishermen",
    "from_when": "1 January 2027, judged by the effective date of termination",
    "automatic": true,
-   "how_to_claim": "the employee brings an unfair dismissal claim to an employment tribunal after Acas early conciliation; the claim time limit has been 6 months since 1 October 2026"
+   "how_to_claim": "the employee brings an unfair dismissal claim to an employment tribunal after Acas early conciliation; the claim time limit has been 6 months since 1 October 2026, and since 9 November 2026 for breach of contract claims in Scotland"
   },
-  "notes": "There is NO statutory probation period and NO day-one unfair dismissal right in the Act as passed - do not publish either. The gov.uk factsheet is explicit that it describes only employers' own discretionary probationary periods. The removal of the compensation cap is the bigger commercial story for employers than the qualifying period itself: compensatory awards become uncapped from 1 January 2027. Section 25(2) also removes the power to vary the qualifying period by regulation, so any future change needs primary legislation. Northern Ireland is unaffected.",
+  "notes": "VERIFIED AT THE COMMENCEMENT SI, NOT JUST THE FACTSHEET. SI 2026/559 regulation 3 appoints 1 January 2027 for section 25 and Schedule 3 in full; the instrument was made on 26 May 2026 and carries no amendment or revocation notice, and SI 2026/954 does not touch the date. The gov.uk factsheet, last updated 25 November 2026, words it more softly as the date the government 'intends to commence' the change, so quote the SI if the copy needs to sound settled. There is NO statutory probation period and NO day-one unfair dismissal right in the Act as passed - do not publish either; the factsheet is explicit that it describes only employers' own discretionary probationary periods, which around 40% of businesses operate and which are mostly 6 months or less. The removal of the compensation cap is the bigger commercial story for employers than the qualifying period itself: compensatory awards become uncapped from 1 January 2027. Section 25(4), not 25(2), removes the power to vary the qualifying period by regulations, by omitting '108(1),' from section 209(5) of the Employment Rights Act 1996; Schedule 3 paragraph 1 also omits '92(3),' from that power, so a future change to either period needs primary legislation. A separate draft instrument, the Employment Rights Act 2025 (Unfair Dismissal) (Removal of Limit on Compensation) (Consequential Amendments) Regulations 2026, deals with consequential amendments to the cap removal - do not describe it as the instrument that makes the change, which is section 25(3) itself. Northern Ireland is unaffected.",
   "used": []
  },
  {
@@ -22595,7 +22697,7 @@
    "who": "people who have reached State Pension age and have had care needs during the day or night for 6 months or more because of a disability or health condition. You can apply before the 6 months have passed, in which case the award simply starts later, and you can apply without a diagnosis or while waiting for one. Terminally ill people have a separate fast-track route",
    "excluded": "anyone below State Pension age; anyone receiving Attendance Allowance, because you cannot get both at the same time; people living outside Scotland, unless they live in the EEA, Switzerland or Gibraltar and have a genuine and sufficient link to Scotland; and care home residents whose care is usually paid for by a local council - they can apply, but payment only starts when they leave the care home, whereas people paying all their own care costs are unaffected",
    "from_when": "2026-27 rates apply from April 2026; the payment opened across all of Scotland in April 2025",
-   "automatic": "false for new claims, true for transfers",
+   "automatic": false,
    "how_to_claim": "apply to Social Security Scotland. Existing Attendance Allowance awards move across automatically with no action needed, and Disability Living Allowance awards also move to Social Security Scotland automatically"
   },
   "notes": "Attendance Allowance still exists in England, Wales and Northern Ireland - only Scotland has replaced it. The two rates are deliberately aligned with Attendance Allowance, so the honest message is same money, different agency, different name: nobody is losing out, and nobody in Scotland should be told to claim Attendance Allowance. The rates also match Adult Disability Payment daily living and the Scottish Adult DLA care component, which is a common source of confusion. It is not means-tested and is unaffected by savings or income. Scotland's separate Pension Age Winter Heating Payment is a different benefit again and must not be confused with the Winter Fuel Payment.",
@@ -22890,7 +22992,7 @@
    "who": "Self Assessment taxpayers with a credit on the record who claim repayment on the return, by letter, or on form R38",
    "excluded": "credits under £10 are not repaid automatically; repayment is NOT issued automatically for trust returns, amended returns, repayments requested other than on the return, or repayments previously cancelled and being reissued; a repayment that legally belongs to a bankruptcy trustee cannot be nominated or assigned away; and an ASSIGNMENT received on or after 15 March 2023 is legally invalid, so no third party can acquire the legal right to the refund",
    "from_when": "current; the ban on assignments runs from 15 March 2023",
-   "automatic": "partly - automatic where the repayment is claimed on the return, a credit of £10 or more exists and no repayment inhibition applies; otherwise worked clerically",
+   "automatic": false,
    "how_to_claim": "tick the repayment claim on the Self Assessment return, which is the fastest and the only automatic route; otherwise by letter or on form R38. A nominee can be named on the return, on R38 or by letter"
   },
   "notes": "Nomination and assignment are different and routinely confused. A NOMINATION is still valid: the taxpayer stays legally entitled, HMRC pays the nominee at its discretion, and the taxpayer can withdraw it any time before the repayment issues. An ASSIGNMENT, transferring the legal right, is dead for anything received on or after 15 March 2023. Do not state a turnaround time: HMRC publishes no service standard for Self Assessment repayments, and its check-when-to-expect-a-reply tool is the only place to look. No nation differences.",
@@ -22942,8 +23044,8 @@
  },
  {
   "id": "voluntary-class-2-nic-below-small-profits-threshold",
-  "verified": "2026-12-04",
-  "recheck_after": "2027-01-20",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-03-01",
   "brands": [
    "bham",
    "en",
@@ -22956,31 +23058,43 @@
     "value": "£3.65 a week",
     "what": "Class 2 National Insurance rate for 2026-27, the rate paid voluntarily by self-employed people with profits under the threshold",
     "source": "https://www.gov.uk/voluntary-national-insurance-contributions/rates",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "£7,105 a year",
     "what": "Class 2 Small Profits Threshold for 2026-27",
     "source": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "£18.40 a week",
     "what": "Class 3 voluntary rate for 2026-27 - the comparison for someone who is not self-employed",
     "source": "https://www.gov.uk/voluntary-national-insurance-contributions/rates",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "£12,570 a year",
     "what": "Class 4 Lower Profits Limit 2026-27, below which no Class 4 is due either",
     "source": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
    },
    {
     "value": "The following 31 January",
     "what": "deadline to pay voluntary Class 2 for a tax year",
     "source": "https://www.gov.uk/hmrc-internal-manuals/national-insurance-manual/nim72050",
-    "read": "2026-12-04"
+    "read": "2026-12-08"
+   },
+   {
+    "value": "£7,105 a year",
+    "what": "the profit level at or above which Class 2 is treated as paid and nothing is due, and below which a self-employed person may choose to pay voluntary Class 2 - confirmed on the self-employed rates guidance as well as in the rates table",
+    "source": "https://www.gov.uk/self-employed-national-insurance-rates/class-2-contributions",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "6% and 2%",
+    "what": "Class 4 rates for 2026-27: 6% on profits over £12,570 up to £50,270 and 2% above £50,270 - the contrast with Class 2, which the voluntary election does not affect",
+    "source": "https://www.gov.uk/self-employed-national-insurance-rates",
+    "read": "2026-12-08"
    }
   ],
   "scope": {
@@ -22991,7 +23105,7 @@
    "automatic": false,
    "how_to_claim": "tick the voluntary Class 2 box on the Self Assessment return and pay it with the Self Assessment bill; if not paid that way, ask HMRC for a payment request. People outside Self Assessment pay annually or by Direct Debit; those self-employed abroad can only pay an annual lump sum"
   },
-  "notes": "Three traps. The rates table calls £3.65 simply the Class 2 weekly rate and reserves the word voluntary for Class 3, so the voluntary character comes from the manual and the self-employed rates page rather than the rate table. There is no late payment penalty for missing 31 January, but higher rate provisions can apply so paying late can cost more and can affect entitlement to some contributory benefits. Class 4 is unaffected by the election. For a State Pension qualifying-year claim, cite the State Pension pages rather than the National Insurance manual. No nation differences - National Insurance is reserved.",
+  "notes": "Three traps. The rates table calls £3.65 simply the Class 2 weekly rate and reserves the word voluntary for Class 3, so the voluntary character comes from the manual and the self-employed rates page rather than the rate table. There is no late payment penalty for missing 31 January, but higher rate provisions can apply so paying late can cost more and can affect entitlement to some contributory benefits. Class 4 is unaffected by the election. For a State Pension qualifying-year claim, cite the State Pension pages rather than the National Insurance manual. No nation differences - National Insurance is reserved. Re-verified 8 December 2026. Every figure unchanged: £3.65 a week Class 2 and £18.40 a week Class 3 for 2026-27 on the voluntary contributions rates page; £7,105 Class 2 Small Profits Threshold and £12,570 Class 4 Lower Profits Limit on the rates and allowances publication, with £7,105 independently confirmed on the self-employed guidance; and NIM72050 still reads 'Payment of the voluntary Class 2 NICs should be made by the following 31 January' for the same three groups of contributor. Practical point for this window: 31 January 2027 is a SUNDAY, so anyone paying voluntary Class 2 alongside a Self Assessment bill has to allow for a weekend, and HMRC counts cleared funds. The guidance page /self-employed-national-insurance-rates/class-2-contributions does not use the phrase 'Small Profits Threshold' at all - it says only 'If your profits are £7,105 or more a year' - so the term itself should be cited to the rates and allowances publication, which is where it appears. The payment-dates sub-page carries no deadline, so the 31 January date must be cited to NIM72050, not to the guidance.",
   "used": []
  },
  {
@@ -23648,7 +23762,7 @@
  {
   "id": "healthcare-travel-costs-scheme-england",
   "verified": "2026-12-06",
-  "recheck_after": "2027-04-30",
+  "recheck_after": "2026-12-08",
   "brands": [
    "bham",
    "en"
@@ -23695,7 +23809,7 @@
    "automatic": false,
    "how_to_claim": "Normally in person at the hospital's nominated cashiers' office with travel receipts, the appointment letter and proof of benefit. Where there is no cashier, post form HC5(T) within 3 months. Advance payments may be available in some cases from the NHS service or the integrated care board."
   },
-  "notes": "The mileage rate is set locally by each integrated care board - there is no single national pence-per-mile figure, so do not publish one. The 3-month postal deadline is the other trap.",
+  "notes": "QUARANTINED 8 December 2026 by the morning research run and NOT available to publish. Two gate failures: (1) three figures (the £435 and £935 Universal Credit earnings limits and the £5 Isles of Scilly cap) rest on https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20(V28)%2004.2026.pdf which returned HTTP 404 on 8 December 2026 - the HC11 booklet has moved; (2) the official_page and two figures are on www.nhs.uk, which is neither gov.uk, legislation.gov.uk nor a regulator, so they do not meet the standard of proof. Nothing has been deleted: re-source the HC11 figures to the current NHSBSA booklet URL and the scheme rules to an acceptable primary source, then reset recheck_after. PREVIOUS NOTES, retained: The mileage rate is set locally by each integrated care board - there is no single national pence-per-mile figure, so do not publish one. The 3-month postal deadline is the other trap.",
   "used": []
  },
  {
@@ -23963,62 +24077,56 @@
  },
  {
   "id": "collective-redundancy-protective-award-180-days",
-  "verified": "2026-12-06",
-  "recheck_after": "2026-12-07",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-03-01",
   "brands": [
    "bham",
    "en",
    "ola"
   ],
   "title": "Protective Award Doubled to 180 Days' Pay",
-  "official_page": "https://www.acas.org.uk/collective-consultation-redundancy/if-an-employer-does-not-collectively-consult",
+  "official_page": "https://www.legislation.gov.uk/ukpga/1992/52/section/189",
   "figures": [
    {
-    "value": "180 days' full pay per affected employee",
-    "what": "the maximum protective award for failing to collectively consult, 'From 6 April 2026'",
-    "source": "https://www.acas.org.uk/collective-consultation-redundancy/if-an-employer-does-not-collectively-consult",
-    "read": "2026-12-06"
+    "value": "180 days' pay per affected employee",
+    "what": "the maximum protected period for a protective award where an employer fails to consult collectively: TULRCA 1992 s.189(4), 'but shall not exceed 180 days'. Amendment note F4 records that '180' was substituted on 6 April 2026 by the Employment Rights Act 2025 (c.36), ss.30(2) and 159(3), and S.I. 2026/323 reg.3(1),(6)",
+    "source": "https://legislation.gov.uk/ukpga/1992/52/section/189/data.html",
+    "read": "2026-12-08"
    },
    {
     "value": "90 days' pay",
-    "what": "the maximum before 6 April 2026 - the figure was doubled from 90 to 180 days",
-    "source": "https://www.acas.org.uk/collective-consultation-redundancy/if-an-employer-does-not-collectively-consult",
-    "read": "2026-12-06"
+    "what": "the maximum before 6 April 2026 - s.189(4) as it stood at 1 February 2001 read 'but shall not exceed 90 days', so the cap was doubled from 90 to 180",
+    "source": "https://legislation.gov.uk/ukpga/1992/52/section/189/2001-02-01",
+    "read": "2026-12-08"
    },
    {
     "value": "20 or more",
-    "what": "the trigger: 20 or more employees proposed for redundancy within any 90-day period at a single establishment",
+    "what": "the trigger: 'making 20 or more employees redundant within any 90-day period at a single establishment'",
     "source": "https://www.gov.uk/staff-redundant/redundancy-consultations",
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    },
    {
     "value": "30 days",
     "what": "minimum consultation before the first dismissal where 20 to 99 redundancies are proposed",
     "source": "https://www.gov.uk/staff-redundant/redundancy-consultations",
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    },
    {
     "value": "45 days",
     "what": "minimum consultation before the first dismissal where 100 or more redundancies are proposed",
     "source": "https://www.gov.uk/staff-redundant/redundancy-consultations",
-    "read": "2026-12-06"
-   },
-   {
-    "value": "no qualifying service",
-    "what": "employees do not need 2 years' service to claim a protective award",
-    "source": "https://www.acas.org.uk/collective-consultation-redundancy/if-an-employer-does-not-collectively-consult",
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    }
   ],
   "scope": {
    "nation": "Great Britain. TULRCA 1992 does not extend to Northern Ireland, which has its own regime under the Employment Rights (Northern Ireland) Order 1996.",
    "who": "Employers in Great Britain proposing 20 or more redundancies at one establishment within 90 days. Consultation must be with trade union representatives or elected employee representatives, or with staff directly where there are none.",
-   "excluded": "Employers proposing fewer than 20 redundancies at an establishment have no collective duty - gov.uk says 'There are no set rules to follow'. Employers in Northern Ireland are outside this Great Britain regime. No employee is excluded on length of service, because a protective award claim needs no 2 years' service.",
+   "excluded": "Employers proposing fewer than 20 redundancies at an establishment have no collective duty - gov.uk says 'There are no set rules to follow if there are fewer than 20 redundancies planned', though it still warns a tribunal could find the dismissals unfair. Employers in Northern Ireland are outside this Great Britain regime entirely and the Northern Ireland maximum is NOT established, so no NI figure may be stated.",
    "from_when": "180 days in force from 6 April 2026, so it applies to any failure to consult on or after that date. The 90-day maximum is the historic figure.",
    "automatic": false,
    "how_to_claim": "The consultation duty is automatic on the employer. The protective award is claimed by trade union representatives, employee representatives or affected employees at an employment tribunal."
   },
-  "notes": "QUARANTINED by the research run of 7 December 2026 and not available until re-sourced. The 180-day figure is carried on acas.org.uk only, and Acas is neither the regulator nor the legislation, so it does not meet the standard of proof. The Employment Rights Act factsheet that stated the 90-to-180-day doubling returns HTTP 410 GONE. To release it: confirm the maximum protective award at legislation.gov.uk, TULRCA 1992 s189 as amended, or in the Employment Rights Act 2025 commencement SI, then set recheck_after forward again. Do not publish until then. The 20-or-more, 30-day and 45-day consultation figures in this entry ARE on gov.uk and are sound. The exposure doubled this tax year and many employers have not repriced it: 180 days' FULL pay per affected employee, uncapped by the statutory redundancy pay week's-pay cap. The 90-day window is a counting window, not a notice period, so rolling redundancies that cross 20 in 90 days trigger the duty retrospectively. A second, organisation-wide trigger is ANNOUNCED ONLY, expected 2027, with the number to be set in regulations and not yet fixed - do not publish a figure for it. The Employment Rights Act factsheet PDF that stated the 90-to-180-day doubling now returns HTTP 410 GONE and has been removed as a source; both the 180-day and the historic 90-day figures are carried on the Acas page instead. The Northern Ireland protective award maximum is NOT established, so do not state an NI figure.",
+  "notes": "RELEASED FROM QUARANTINE on 8 December 2026. The 180-day cap is now read at legislation.gov.uk, TULRCA 1992 s.189(4), with the Employment Rights Act 2025 commencement SI cited in amendment note F4 - so the entry no longer depends on acas.org.uk and meets the standard of proof. The historic 90-day cap is read at the 1 February 2001 point-in-time version of the same subsection, which is the clean way to show the doubling. The exposure doubled this tax year and many employers have not repriced it: 180 days' pay per affected employee, and the protective award is not subject to the statutory redundancy pay week's-pay cap. The 90-day window in the trigger is a counting window, not a notice period, so rolling redundancies that cross 20 within 90 days bring the duty into play. A second, organisation-wide trigger is ANNOUNCED ONLY, expected 2027, with the number to be set in regulations and not yet fixed - do not publish a figure for it, and that is what recheck_after is set for. Separately, amendment notes F8 and F11 record that words in s.189(5)(b) and (c) were substituted with effect from 1 October 2026 by the Employment Rights Act 2025 Sch.12 para.2(10) and S.I. 2026/954 - these change the tribunal TIME LIMIT, not the protected period, so do not conflate them with the 180 days. The claim that employees need no 2 years' service was carried on acas.org.uk only and has been removed rather than published unsourced; do not reinstate it without a primary source. The Employment Rights Act factsheet PDF that previously stated the doubling still returns HTTP 410 GONE and is not used.",
   "used": []
  },
  {
@@ -25957,6 +26065,412 @@
    "how_to_claim": "Nothing to claim - this is a withdrawal of relief, not a relief. Group relief itself is claimed on the SDLT return; the clawback operates by law when the conditions are met and gives rise to an additional SDLT charge, so the purchaser must self-assess and report it."
   },
   "notes": "Rule lives in the SDLT group relief withdrawal provisions (FA 2003 Sch 7 Part 1); HMRC's narrative is the policy paper 'Stamp Duty Land Tax: changes to group relief'. Nation point is confirmed at SDLTM00030 ('SDLT is a tax on land transactions in England and Northern Ireland'), with SDLTM00010 pointing to LBTT (Scotland) and LTT (Wales). Confusion to avoid: this is NOT a change to who can claim group relief, and NOT a new clawback period - the 3 year window already existed. What changed is that winding up the vendor no longer shelters the group from clawback once control of the purchaser changes in that window. Do not state this as UK-wide. HMRC's own policy paper does not state the nation, so the nation must be cited from SDLTM00030.",
+  "used": []
+ },
+ {
+  "id": "saye-bonus-rates-november-2026",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-02-15",
+  "brands": [
+   "en",
+   "ola",
+   "bham"
+  ],
+  "title": "Save As You Earn bonus rates changed again",
+  "official_page": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes",
+  "figures": [
+   {
+    "value": "0.5",
+    "what": "three-year SAYE bonus rate, effective from 20 November 2026",
+    "source": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes/bank-of-england-bank-rates-for-save-as-you-earn-saye-share-option-schemes",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "1.5",
+    "what": "five-year SAYE bonus rate, effective from 20 November 2026",
+    "source": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes/bank-of-england-bank-rates-for-save-as-you-earn-saye-share-option-schemes",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "0.67%",
+    "what": "early leaver rate, effective from 20 November 2026",
+    "source": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes/bank-of-england-bank-rates-for-save-as-you-earn-saye-share-option-schemes",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "0.4 / 1.1 / 0.50%",
+    "what": "the previous three-year, five-year and early leaver rates, in force from 2 January 2026 until 20 November 2026",
+    "source": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes/bank-of-england-bank-rates-for-save-as-you-earn-saye-share-option-schemes",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "15 days",
+    "what": "rates change on the fifteenth day following a change in the Bank of England Bank Rate",
+    "source": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes",
+    "read": "2026-12-08"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom",
+   "who": "employers operating an HMRC Schedule 3 Save As You Earn share option scheme, and the employees saving under one",
+   "excluded": "anyone not saving under an SAYE scheme; employers who do not operate one; the other tax-advantaged schemes (Share Incentive Plans, CSOP and EMI) are not affected by these rates",
+   "from_when": "20 November 2026",
+   "automatic": true,
+   "how_to_claim": "nothing to claim; the rates apply automatically to SAYE savings contracts and change on the fifteenth day after a Bank of England Bank Rate change"
+  },
+  "notes": "HMRC updated the published table on 7 December 2026. Rates are set UK-wide by HMRC, so there is no Scotland, Wales or Northern Ireland variation. Do not confuse the bonus rate with the share option discount (up to 20% off the market price), which is a separate thing. Rates were held at 0% from 30 June 2022 while the mechanism was reviewed.",
+  "used": []
+ },
+ {
+  "id": "welsh-rates-of-income-tax",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "en"
+  ],
+  "title": "Welsh Rates of Income Tax: who pays them and what they are",
+  "official_page": "https://www.gov.uk/welsh-income-tax",
+  "figures": [
+   {
+    "value": "£12,570",
+    "what": "Personal Allowance, taxed at 0%, for a Welsh taxpayer in 2026 to 2027",
+    "source": "https://www.gov.uk/welsh-income-tax",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "20% on £12,571 to £50,270",
+    "what": "Welsh basic rate of income tax, 2026 to 2027",
+    "source": "https://www.gov.uk/welsh-income-tax",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "40% on £50,271 to £125,140",
+    "what": "Welsh higher rate of income tax, 2026 to 2027",
+    "source": "https://www.gov.uk/welsh-income-tax",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "45% over £125,140",
+    "what": "Welsh additional rate of income tax, 2026 to 2027",
+    "source": "https://www.gov.uk/welsh-income-tax",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "20% / 40% / 45% on the same bands",
+    "what": "rates for England and Northern Ireland in 2026 to 2027, which are identical to the Welsh rates for that year",
+    "source": "https://www.gov.uk/income-tax-rates",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "longer than anywhere else in the UK",
+    "what": "the residence test: you pay Welsh rates if you lived in Wales for longer than anywhere else in the UK during the tax year (6 April to 5 April)",
+    "source": "https://www.gov.uk/welsh-income-tax",
+    "read": "2026-12-08"
+   }
+  ],
+  "scope": {
+   "nation": "Wales",
+   "who": "Welsh taxpayers: people whose main home, or the place they lived longest in the tax year, is in Wales. Applies to non-savings, non-dividend income such as wages, self-employed profits, pensions and rental profit",
+   "excluded": "savings interest and dividend income, which are not devolved and are taxed at the same rates as the rest of the UK; and anyone whose main home for the tax year is in England, Scotland or Northern Ireland, who pays their own nation's rates instead",
+   "from_when": "tax year 2026 to 2027 (rates shown); Welsh rates have applied since 6 April 2019",
+   "automatic": true,
+   "how_to_claim": "nothing to claim. HMRC identifies Welsh taxpayers from the address on their record and issues a tax code beginning with C, and PAYE is adjusted automatically. Changes of nation are backdated to the start of the tax year, so keeping the HMRC address up to date is the only action"
+  },
+  "notes": "For 2026 to 2027 the Welsh rates happen to match England and Northern Ireland, so a Welsh taxpayer pays the same as an English one this year - the devolution is real but the numbers currently coincide. The Senedd can change them, so this is a yearly check. Not to be confused with Scottish income tax, which has different bands and rates. Savings and dividend income is NOT devolved anywhere in the UK. The marker is the C prefix on the tax code (S is Scotland).",
+  "used": []
+ },
+ {
+  "id": "council-tax-12-instalments-request",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "The right to pay Council Tax over 12 instalments instead of 10",
+  "official_page": "https://www.legislation.gov.uk/uksi/2012/3086/made",
+  "figures": [
+   {
+    "value": "12 monthly instalments",
+    "what": "what a liable person may request in writing instead of the default 10, where the demand notice is issued before the year begins or by 15 April in that year",
+    "source": "https://www.legislation.gov.uk/uksi/2012/3086/made",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "16 April",
+    "what": "the cut-off date: where the notice is issued on or after 16 April in the relevant year, the instalments are the number of whole months remaining in the year, not 12",
+    "source": "https://www.legislation.gov.uk/uksi/2012/3086/made",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "notice in writing",
+    "what": "the form the request must take, under the inserted regulation 21(1A); it may be made before or after the demand notice is issued, for the current year or the following year",
+    "source": "https://www.legislation.gov.uk/uksi/2012/3086/made",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "1 April 2013",
+    "what": "the date the right came into force",
+    "source": "https://www.legislation.gov.uk/uksi/2012/3086/made",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "domestic rates, not an English council tax bill",
+    "what": "how residential property in Northern Ireland is billed, which is why this English instrument has no application there",
+    "source": "https://www.nidirect.gov.uk/articles/what-are-rates",
+    "read": "2026-12-08"
+   }
+  ],
+  "scope": {
+   "nation": "England",
+   "who": "the liable person for a dwelling billed by an English billing authority; the request goes to the council that issues the bill",
+   "excluded": "it does not reduce the annual bill, only spreads it; a request made on or after 16 April in the year does not give 12 instalments, only the whole months left in that year; and it does not reach Northern Ireland, where residential property is billed through domestic rates rather than by an English billing authority. Scotland and Wales operate under their own council tax regulations, which this English instrument does not amend",
+   "from_when": "1 April 2013; for 12 full instalments the request must reach the council before the year starts or by 15 April in that year",
+   "automatic": false,
+   "how_to_claim": "write to the billing authority (most councils accept an online form) asking to pay by 12 monthly instalments. Ask before 15 April for the full 12; for the year ahead, ask now and the council must write to confirm"
+  },
+  "notes": "This is a statutory right in England, not a council concession - the billing authority must do it. The headline that matters: lower monthly payments, same annual bill, and asking on or after 16 April gets you the whole months left in the year, not twelve. Northern Ireland bills homes through domestic rates, so the English right has no application there; Scotland and Wales have their own council tax regulations, not amended by this instrument. Do not confuse this with Council Tax Reduction or a discount, which do cut the bill.",
+  "used": []
+ },
+ {
+  "id": "debt-relief-order-limits",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Debt Relief Order: the qualifying limits and the fee that no longer exists",
+  "official_page": "https://www.gov.uk/guidance/how-to-get-a-debt-relief-order-dro",
+  "figures": [
+   {
+    "value": "£50,000",
+    "what": "maximum total qualifying debt: the debtor's total liabilities must not exceed this",
+    "source": "https://www.gov.uk/guidance/technical-guidance-for-official-receivers/60-debt-relief-orders",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "£75 a month",
+    "what": "maximum disposable (surplus) income after normal household expenses",
+    "source": "https://www.gov.uk/guidance/technical-guidance-for-official-receivers/60-debt-relief-orders",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "£2,000",
+    "what": "maximum total gross value of property, savings and valuable items",
+    "source": "https://www.gov.uk/guidance/technical-guidance-for-official-receivers/60-debt-relief-orders",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "£4,000",
+    "what": "maximum value of a motor vehicle the debtor may keep",
+    "source": "https://www.gov.uk/guidance/technical-guidance-for-official-receivers/60-debt-relief-orders",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "no application fee",
+    "what": "the £90 DRO application fee was removed in April 2024; gov.uk now states there is no fee",
+    "source": "https://www.gov.uk/guidance/how-to-get-a-debt-relief-order-dro",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "6 years",
+    "what": "the period since a previous DRO within which a person cannot have another",
+    "source": "https://www.gov.uk/guidance/how-to-get-a-debt-relief-order-dro",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "3 years",
+    "what": "the connection test: the debtor must have lived or worked in England and Wales within the last 3 years",
+    "source": "https://www.gov.uk/guidance/how-to-get-a-debt-relief-order-dro",
+    "read": "2026-12-08"
+   }
+  ],
+  "scope": {
+   "nation": "England and Wales",
+   "who": "people who cannot pay their debts, owe under £50,000, have disposable income of no more than £75 a month, assets under £2,000 and a vehicle worth under £4,000, and have lived or worked in England and Wales in the last 3 years. The application must go through an approved intermediary (a debt adviser)",
+   "excluded": "anyone living in Scotland or Northern Ireland and not connected to England and Wales in the last 3 years; anyone already bankrupt, subject to an undismissed bankruptcy petition, an interim order or an individual voluntary arrangement; anyone who has had a DRO in the last 6 years; anyone subject to a Bankruptcy Restrictions or Debt Relief Restrictions Order or Undertaking; and anyone who can actually pay their debts. A vehicle adapted for a disabled person is exempt from the £4,000 limit",
+   "from_when": "current limits in force; the £90 fee ended in April 2024",
+   "automatic": false,
+   "how_to_claim": "you cannot apply direct. An approved intermediary (a debt adviser at an authorised debt advice body) submits the application to the Insolvency Service on your behalf, and there is no fee"
+  },
+  "notes": "Scotland does not use DROs - it has its own statutory debt solutions, so a Scottish client needs different advice. These gov.uk pages state England and Wales; Northern Ireland has its own separate insolvency legislation and was not verified here. The surplus income figure is a monthly figure and is the one people trip over: £76 a month disposable income disqualifies you. The free-to-apply point is worth saying loudly, because anyone charging a fee for the application itself is not needed.",
+  "used": []
+ },
+ {
+  "id": "job-expenses-tax-relief-p87",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Tax relief on job expenses: the £2,500 line and the four-year window",
+  "official_page": "https://www.gov.uk/guidance/claim-income-tax-relief-for-your-employment-expenses-p87",
+  "figures": [
+   {
+    "value": "£2,500",
+    "what": "the threshold: if the amount claimed is more than £2,500 you must fill in a Self Assessment tax return instead; the online and postal P87 routes are for total expenses of £2,500 or less per tax year",
+    "source": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "4 years",
+    "what": "the backdating limit: a claim must be made within 4 years from the end of the tax year it relates to",
+    "source": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "£12 back on £60 spent",
+    "what": "HMRC's own worked example of the relief at the 20% basic rate: you get your tax rate on the amount spent, not the amount itself",
+    "source": "https://www.gov.uk/guidance/claim-income-tax-relief-for-your-employment-expenses-p87",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "receipts or other evidence",
+    "what": "required for professional fees and subscriptions, for hotel and meal costs (showing date and venue), and for exact-cost claims on uniform, work clothing and tools; flat-rate claims need no evidence",
+    "source": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "start and end postcode of every journey, plus the reason",
+    "what": "the mileage log HMRC now requires for a vehicle expenses claim",
+    "source": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "a copy of your employment contract",
+    "what": "the kind of evidence HMRC requires to show you must work from home",
+    "source": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+    "read": "2026-12-08"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide",
+   "who": "employees who use their own money on things they must buy for their job and use only for work, and who paid income tax in the year claimed",
+   "excluded": "anyone whose employer gave them all the money back or provided an alternative; the reimbursed part of a part-paid cost (only the unpaid balance can be claimed); anyone who paid no tax in the year claimed, and relief can never exceed the tax paid that year; anyone claiming more than £2,500 through the P87 or online route, who must use Self Assessment; anyone already in Self Assessment, who must claim on the tax return instead; and any year more than 4 years past its end",
+   "from_when": "current claims, and any of the last 4 tax years",
+   "automatic": false,
+   "how_to_claim": "claim online through the HMRC employment expenses service, or on form P87 by post, with the evidence HMRC lists; relief for the current year normally comes as a tax code change and for earlier years as a refund or code change. Over £2,500, or if already in Self Assessment, claim on the tax return"
+  },
+  "notes": "Two traps worth leading on: a reimbursed expense is not claimable at all, and HMRC now wants evidence up front rather than on request - including postcodes for every journey and a contract to prove required home working. The £2,500 figure is per tax year and pushes you into Self Assessment, not out of relief. The 4-year window means the oldest year closes each 5 April. Same rules across England, Wales, Scotland and Northern Ireland; only the tax rate applied to the relief differs for a Scottish taxpayer.",
+  "used": []
+ },
+ {
+  "id": "payroll-giving-before-tax",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Payroll Giving: donating from your pay before tax, with no upper limit",
+  "official_page": "https://www.gov.uk/payroll-giving",
+  "figures": [
+   {
+    "value": "no limit",
+    "what": "HMRC's charities guidance states there is no limit on the amounts an employee can give from their pay",
+    "source": "https://www.gov.uk/government/publications/charities-detailed-guidance-notes/chapter-4-payroll-giving",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "80p",
+    "what": "what a £1 donation costs a basic rate taxpayer",
+    "source": "https://www.gov.uk/donating-to-charity/donating-straight-from-your-wages-or-pension",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "60p",
+    "what": "what a £1 donation costs a higher rate taxpayer",
+    "source": "https://www.gov.uk/donating-to-charity/donating-straight-from-your-wages-or-pension",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "55p",
+    "what": "what a £1 donation costs an additional rate taxpayer",
+    "source": "https://www.gov.uk/donating-to-charity/donating-straight-from-your-wages-or-pension",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "before tax but after National Insurance",
+    "what": "where the deduction sits in the payroll: PAYE tax relief is immediate, National Insurance is still calculated on the gross pay",
+    "source": "https://www.gov.uk/payroll-giving",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "no Gift Aid",
+    "what": "Gift Aid cannot be claimed on Payroll Giving donations",
+    "source": "https://www.gov.uk/payroll-giving",
+    "read": "2026-12-08"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide",
+   "who": "employees and pension recipients paid through PAYE whose employer or pension provider runs a Payroll Giving scheme through an HMRC-approved Payroll Giving agency",
+   "excluded": "anyone whose employer does not run a scheme - there is no obligation on an employer to set one up, and without one the employee simply cannot use Payroll Giving; anyone not paid through PAYE, such as the self-employed; donations to a community amateur sports club, which are not allowed; and the donations cannot also attract Gift Aid, nor do they reduce National Insurance",
+   "from_when": "current and ongoing",
+   "automatic": false,
+   "how_to_claim": "ask your employer whether they run a Payroll Giving scheme and complete their form; the employer deducts the donation each payday before PAYE. An employer without a scheme sets one up by contacting an approved Payroll Giving agency"
+  },
+  "notes": "The useful angle for a higher or additional rate taxpayer: the full relief arrives in the payslip immediately, with nothing to reclaim later - unlike Gift Aid, where a higher rate taxpayer has to claim the extra relief back through their tax return. Flip side: no Gift Aid top-up for the charity, and no National Insurance saving. If the employer runs no scheme the route is closed, which is the single most common reason a client cannot use it. Same across all four UK nations, though the cash cost per £1 differs for a Scottish taxpayer because Scottish income tax rates differ.",
+  "used": []
+ },
+ {
+  "id": "child-benefit-backdating-ni-credits",
+  "verified": "2026-12-08",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Child Benefit: only three months backdating, and the State Pension credits you lose by not claiming",
+  "official_page": "https://www.gov.uk/child-benefit/how-to-claim",
+  "figures": [
+   {
+    "value": "3 months",
+    "what": "the maximum backdating: Child Benefit can be backdated for up to 3 months from the date you make the claim",
+    "source": "https://www.gov.uk/child-benefit/how-to-claim",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "48 hours",
+    "what": "how soon after registering the birth you can claim",
+    "source": "https://www.gov.uk/child-benefit/how-to-claim",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "National Insurance credits towards the State Pension",
+    "what": "what whoever claims receives, in addition to the money",
+    "source": "https://www.gov.uk/child-benefit/how-to-claim",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "the other advantages, like National Insurance credits",
+    "what": "what you still get if you claim but opt out of receiving the payments",
+    "source": "https://www.gov.uk/child-benefit/make-a-change-to-your-claim",
+    "read": "2026-12-08"
+   },
+   {
+    "value": "£60,000",
+    "what": "the income level from which the High Income Child Benefit Charge applies and some families choose to opt out of payments while keeping the claim",
+    "source": "https://www.gov.uk/child-benefit/make-a-change-to-your-claim",
+    "read": "2026-12-08"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide",
+   "who": "one person responsible for a child; only one person can get Child Benefit for a given child, and the person who claims is the one credited for State Pension purposes",
+   "excluded": "any period more than 3 months before the date of claim, which is lost and cannot be recovered; the second parent, because only one person can claim for the same child; and a claimant who opts out of the payments gets no money, though the National Insurance credits continue. A claimant under 16 cannot claim for themselves - someone responsible for them claims on their behalf",
+   "from_when": "claim from 48 hours after registering the birth; backdating runs 3 months from the date of claim",
+   "automatic": false,
+   "how_to_claim": "claim online or on form CH2. A family affected by the High Income Child Benefit Charge should still make the claim and opt out of receiving the payments, which keeps the National Insurance credits and the child's National Insurance number, and payments can be restarted at any time"
+  },
+  "notes": "The point that costs families real money: making the claim at a nil rate still protects the State Pension record, so a higher-earning household should claim and opt out rather than not claim. The 3-month backdating limit means every month of delay is gone for good - it is not like a tax claim with a 4-year window. The claim should normally be in the name of the parent with the weaker National Insurance record, because that is who gets the credit. UK-wide, including Northern Ireland. Not the same as Child Tax Credit or the two-child limit in Universal Credit.",
   "used": []
  }
 ]
