@@ -7788,7 +7788,9 @@
    "how_to_claim": "Report online through HMRC's PAYE service, or complete the P46(Car) on screen, print it and post it to HMRC."
   },
   "notes": "Two things get missed. First, the duty is triggered by a CHANGE — a car starting, a car being swapped, or a car being taken away — not just by a new joiner, and a withdrawn car reported late means the employee keeps paying tax on a car they no longer have. Second, this is separate from the end-of-year benefit reporting and from paying Class 1A National Insurance on the car's value. From 6 April 2027 mandatory payrolling of car and car fuel benefit changes how most employers handle this, so the P46(Car) route should be rechecked for 2027-28.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "uk-bank-holidays-december-2026-january-2027",
@@ -9698,7 +9700,9 @@
    "how_to_claim": "The member has to ask the scheme administrator to pay the arrangement out as a small lump sum (reg 11, 11A or 12) or as a trivial commutation lump sum. The payer MUST operate PAYE on the taxable part, which routinely over-deducts tax on a one-off payment; the refund is then claimed separately from HMRC, online through the pension tax refund service at gov.uk/claim-pension-tax-refund or on paper form P53."
   },
   "notes": "Two separate reliefs, constantly confused. Small pots are per ARRANGEMENT, so up to three lots of £10,000 from non-occupational schemes plus separate reg 11 and 12 pots from occupational schemes, and they are NOT restricted by the size of your total pension savings. Trivial commutation looks at your WHOLE pension wealth against a single £30,000 ceiling. Small lump sums are not relevant benefit crystallisation events, so they do not use up any lump sum allowance or lump sum and death benefit allowance; trivial commutation does require available lump sum allowance. The money-people-are-owed hook is the PAYE over-deduction: because the scheme operates PAYE on a one-off payment, the tax taken is usually too much, and the refund has to be claimed. HMRC also confirms a scheme can consolidate many tiny arrangements into one, two or three arrangements to allow the maximum small pots to be taken, without that counting as setting up a new arrangement. The exclusions printed inside the P55, P53Z and P50Z claim forms themselves have NOT been verified - do not state them.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "challenge-council-tax-band-voa",
@@ -12419,7 +12423,9 @@
    "how_to_claim": "The duties fall on the employer automatically - no claim is needed to be paid tips fairly. A worker may make a written request for their tipping records, to which the employer must respond within four weeks. A worker who is not paid fairly or on time may complain to an employment tribunal within 12 months (ERA 1996 s.27K); the tribunal must make a declaration if the complaint succeeds, may order the employer to revise an allocation or make payments (s.27L), and may award compensation for financial loss (s.27M)."
   },
   "notes": "Great Britain only - the Employment (Allocation of Tips) Act 2023 inserted Part 2B into the Employment Rights Act 1996 with extent England, Wales and Scotland. There is no equivalent Northern Ireland statute, so do not describe these duties as UK-wide. Three separate duties: (1) allocate the total tips at a place of business fairly among the workers there, having regard to the statutory Code of Practice (s.27D); (2) have a written tipping policy where qualifying tips are paid on more than an occasional and exceptional basis, made available to all workers at that place of business (s.27I); (3) keep a tipping record for three years and respond to worker requests (s.27J). The employer must pass on 100% of qualifying tips - no deductions except tax and NIC as required by law. Independent tronc arrangements are dealt with separately at s.27F. CURRENCY NOTE: a consultation on a revised tipping Code of Practice is live, so the Code (though not the three-year record period or the monthly payment deadline, which are in the Act) may be updated.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "tupe-employee-rights-on-transfer",
@@ -14815,7 +14821,9 @@
    "how_to_claim": "No claim. Check the client's Self Assessment statement for amounts marked 'transferred to digital', then check the MTD account under 'what you owe', and confirm every amount has been found before paying."
   },
   "notes": "Source is HMRC Agent Update issue 149, published 19 November 2026. This is a PRESENTATION problem, not a tax change: HMRC says moving to MTD for Income Tax does not change how much is owed or when it must be paid. The risk is underpaying on 31 January 2027 because only one of the two accounts was checked, which would then attract late-payment interest and penalties. Distinct from the MTD qualifying-income thresholds and from the MTD penalty regime. Recheck straight after 31 January 2027, when HMRC's dual-account display is expected to be resolved.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "winter-fuel-payment-on-self-assessment-income-over-35000",
@@ -18950,7 +18958,9 @@
    "how_to_claim": "The employer must issue it unprompted — the worker does not apply. If it is not given, or is incomplete, the worker can refer the matter to an employment tribunal, which can determine the particulars and (where another claim succeeds) award 2 or 4 weeks' pay. ERA 1996 s7A allows the duty to be met by giving a contract of employment, other worker's contract or letter of engagement containing the required information, provided it is given not later than the beginning of the employment; s7B treats a document given before the start as given when employment begins."
   },
   "notes": "The statement is NOT itself an employment contract — gov.uk states this expressly. The old one-month-of-service exclusion (formerly ERA 1996 s198) no longer bites: the 2018 Regulations made this a day-one right for all employees and workers from 6 April 2020, so a one-day hire is entitled. Nation: ERA 1996 Part I is Great Britain; Northern Ireland runs its own equivalent order, so do not present this as UK-wide without that caveat. Watch the Employment Rights Act 2025 implementation programme for further additions to the required particulars.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "time-off-for-dependants",
@@ -26367,7 +26377,9 @@
    "how_to_claim": "claim online through the HMRC employment expenses service, or on form P87 by post, with the evidence HMRC lists; relief for the current year normally comes as a tax code change and for earlier years as a refund or code change. Over £2,500, or if already in Self Assessment, claim on the tax return"
   },
   "notes": "Two traps worth leading on: a reimbursed expense is not claimable at all, and HMRC now wants evidence up front rather than on request - including postcodes for every journey and a contract to prove required home working. The £2,500 figure is per tax year and pushes you into Self Assessment, not out of relief. The 4-year window means the oldest year closes each 5 April. Same rules across England, Wales, Scotland and Northern Ireland; only the tax rate applied to the relief differs for a Scottish taxpayer.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "payroll-giving-before-tax",
