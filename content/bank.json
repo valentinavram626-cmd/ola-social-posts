@@ -1779,7 +1779,9 @@
    "how_to_claim": "The employee must give their employer the correct notice (28 days' notice of when SMP is to start) and proof of pregnancy — usually a doctor's letter or MATB1 maternity certificate, normally issued 20 weeks before the due date — within 21 days of the SMP start date. The employer pays SMP through payroll and reclaims it from HMRC. If the employer refuses SMP it must give the employee form SMP1."
   },
   "notes": "FIGURE CONFLICT TO RESOLVE BEFORE USE: HMRC's employer eligibility page states the earnings condition as '£125 a week (gross)', while the HMRC Statutory Payments Manual states the condition as the Lower Earnings Limit applying at the end of the qualifying week, and the 2026/27 Lower Earnings Limit on the employer rates page is £129 a week. Part of the gap is genuine — the relevant LEL is the one in force at the end of the qualifying week, which for babies due early in 2026/27 is the 2025/26 LEL — but the £125 figure on the employer page may also simply not have been uprated. Safest copy states the condition as 'average weekly earnings at or above the Lower Earnings Limit in force at the end of the qualifying week' rather than quoting a single number. Note also that HMRC's rates page says the SMP rate applies from 5 April 2026, not 6 April 2026. UK-wide, so valid for Birmingham/West Midlands and Romanian-speaking audiences across the UK. Where income tax is relevant, Scotland sets its own income tax rates and bands.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "class-1-nic-thresholds",
@@ -3451,7 +3453,9 @@
    "how_to_claim": "Usually automatic via data matching - eligible households get a letter from late October 2026 to early January 2027 confirming no action is needed, and the supplier credits the electricity bill. If the letter says you MIGHT be eligible you must call the Warm Home Discount helpline by 26 February 2027. If no letter arrives by early January 2027, contact the scheme. In Scotland you may need to apply to your energy supplier. Park home residents apply through the Park Homes scheme"
   },
   "notes": "CHANGE FOR THIS SCHEME YEAR: the high-cost-to-heat threshold has been REMOVED, so every billpayer on a qualifying means-tested benefit now qualifies - around 6 million households, up from a previously narrower group. Any copy that still carries a property or high-energy-cost condition is now wrong. The amount is unchanged at £150. Paid as a credit to the electricity account, so the money is not paid to the household; prepayment customers get it another way, for example a top-up voucher. It may be applied to the gas bill instead if the same supplier provides both. It does NOT affect and is NOT the same as the Cold Weather Payment, the Winter Fuel Payment or the £100 Household Energy Payment, and a household can receive more than one of these. Northern Ireland has no Warm Home Discount.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "free-school-meals-england",
@@ -4139,7 +4143,9 @@
    "how_to_claim": "Nothing to claim. File online by 11:59pm on 31 January 2027 and pay what you owe by the same date. Penalties are issued automatically; appeal with a reasonable excuse. A penalty itself must be paid within 30 days of the date on the penalty notice."
   },
   "notes": "RESTATED 10 December 2026 so that it is true in December. Two changes. (1) The entry can no longer be framed as a countdown to 31 October - that date passed six weeks ago. GOV.UK states plainly that HMRC must receive a paper return by 11:59pm on 31 October 2026 'or you'll get a late filing penalty', and the previous banked version carried the opposite gloss - that missing 31 October was not itself a penalty event because you could still file online by 31 January with no penalty. That gloss could NOT be verified at primary source today and has been REMOVED, not softened. Do not write it. (2) The partnership 'nine months after the accounting date' rule was previously cited to HMRC manual page SAM120545. SAM120545 loads fine (HTTP 200) but does NOT contain that rule - it covers only customers unable to file online and the 21-day unsatisfactory-return concession. The rule is real and is stated on the GOV.UK deadlines page itself, which is now the citation. The angle that works in December: the paper option for 2025-26 is gone, 31 January 2027 is both the filing and the payment date, and the 30 December 2026 date for coding a bill out through PAYE is about three weeks away. Nation differences: none for the deadlines. Income tax administration is reserved UK-wide, so Scotland and Wales do not run separate Self Assessment schemes even though they set their own income tax rates. Commonly confused with: the 5 October registration deadline; the 30 December online deadline (only for coding the bill through PAYE); and the Companies House accounts deadline, which is unrelated.",
-  "used": []
+  "used": [
+   "2026-12-10"
+  ]
  },
  {
   "id": "sa-amending-a-return-after-filing",
