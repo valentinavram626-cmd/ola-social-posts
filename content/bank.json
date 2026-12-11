@@ -27024,5 +27024,227 @@
   },
   "notes": "The 2026 qualifying week has already passed, so this must be written as a 'check your bank statement' subject, NOT as a countdown. The payment can be easy to miss because it is only £10 and may show on a statement separately from the benefit itself. It is paid across the UK and is not devolved, although several of the qualifying benefits are Scottish replacements (Adult Disability Payment, Child Disability Payment, Pension Age Disability Payment, Carer Support Payment, Scottish Adult Disability Living Allowance) and getting one of those counts. Deferring the State Pension costs you the bonus unless another qualifying benefit is in payment. Not to be confused with the Winter Fuel Payment, the Warm Home Discount, the Cold Weather Payment or Scotland's Winter Heating Payment, all of which are separate and already in the bank. Guidance page last reviewed by GOV.UK 7 November 2024; the £10 figure has not changed since the bonus was introduced.",
   "used": []
+ },
+ {
+  "id": "self-assessment-payments-on-account",
+  "verified": "2026-12-11",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Self Assessment payments on account: the 31 January and 31 July instalments",
+  "official_page": "https://www.gov.uk/understand-self-assessment-bill/payments-on-account",
+  "figures": [
+   {
+    "value": "31 January",
+    "what": "due date for the first payment on account for a tax year (the 31 January falling within that tax year), TMA 1970 s59A(2)",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "31 July",
+    "what": "due date for the second payment on account, TMA 1970 s59A(2)",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "50%",
+    "what": "each payment on account is 50 per cent of the relevant amount, being the previous year's assessed income tax less income tax deducted at source, TMA 1970 s59A(2)",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "£1,000",
+    "what": "de minimis: no payments on account are required where the previous year's relevant amount was less than £1,000",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "80%",
+    "what": "second let-out: no payments on account where more than 80 per cent of the assessed tax was met by tax deducted at source, such as through a tax code",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf303",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "Capital Gains Tax, tax deducted at source, coded-out underpayments, Self Assessment student and postgraduate loan repayments, Class 2 NIC",
+    "what": "the complete list of items deducted from the previous year's liability before payments on account are calculated; Class 4 NIC is NOT on the list and so is included in the instalments",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual/sam1100",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "SA303, or online",
+    "what": "how to claim a reduction: sign in, select the latest Self Assessment return and choose Reduce payments on account, or post form SA303",
+    "source": "https://www.gov.uk/understand-self-assessment-bill/payments-on-account",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "interest, plus a penalty up to the shortfall",
+    "what": "consequence of reducing too far: interest runs on the difference from the original due date; where the taxpayer fraudulently or negligently makes an incorrect statement in the claim, TMA 1970 s59A(6) allows a penalty not exceeding the difference. No penalty for an honest error",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/59A",
+    "read": "2026-12-11"
+   }
+  ],
+  "scope": {
+   "nation": "Whole UK",
+   "who": "individuals in Self Assessment assessed to income tax for the preceding tax year, where the excess over tax deducted at source was £1,000 or more and was 20 per cent or more of the assessed amount; a self-employed person's Class 4 NIC is included in the instalments",
+   "excluded": "anyone whose previous year's relevant amount was under £1,000; anyone who had more than 80 per cent of their assessed tax met by deduction at source; anyone not assessed to income tax for the preceding year, so a first-year Self Assessment taxpayer has no payments on account in their first year. Separately these amounts are excluded from the instalments and fall due only in the 31 January balancing payment: Capital Gains Tax, coded-out underpayments, student and postgraduate loan repayments, and Class 2 NIC",
+   "from_when": "in force for 2026-27; the 31 January 2027 instalment is the first payment on account for 2026-27, based on the 2025-26 liability",
+   "automatic": true,
+   "how_to_claim": "the instalments are set up automatically by HMRC, nothing to claim; a reduction must be claimed online or on form SA303 by 31 January following the year of assessment, stating the grounds"
+  },
+  "notes": "Class 2 NIC is excluded from payments on account but Class 4 NIC is included, which is routinely got backwards. Capital Gains Tax and student loan repayments are excluded from the instalments but not from the balancing payment, so a client with a large gain still pays it all on 31 January. The 80 per cent test is about tax met at source, not about income. A first-year Self Assessment taxpayer gets a double hit on their second 31 January: balancing payment plus first instalment. HMRC has announced that from April 2029 the two instalments will be replaced by smaller, more regular in-year payments, with 2029-30 a transition year and more detail promised in 2027; this does not affect 31 January or 31 July 2027. The £1,000 and 80 per cent figures are prescribed by regulations rather than stated in s59A itself, so cite the HMRC manual for them, not the statute.",
+  "used": []
+ },
+ {
+  "id": "property-income-allowance-1000",
+  "verified": "2026-12-11",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "The £1,000 property income allowance: full relief and partial relief",
+  "official_page": "https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income",
+  "figures": [
+   {
+    "value": "£1,000",
+    "what": "the property income allowance: a tax exemption of up to £1,000 a year for income from land or property, unchanged since it was introduced",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/property-income-manual/pim4410",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "£1,000 or less",
+    "what": "full relief: where gross property income is £1,000 or less the income is not charged to income tax, there is no need to tell HMRC and no need to declare it on a return, but records must be kept",
+    "source": "https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "up to £1,000",
+    "what": "partial relief: where gross property income exceeds £1,000 the taxpayer may elect to deduct the allowance instead of actual expenses; if the election is made no deduction is allowed for any expenses, including capital allowances",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/property-income-manual/pim4440",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "cannot create a loss",
+    "what": "the allowance cannot exceed the income it is set against, so it cannot be used to create a loss",
+    "source": "https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "£1,000 each",
+    "what": "joint owners: each owner is eligible for their own £1,000 allowance against their own share of the gross rental income",
+    "source": "https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "over £1,000 up to £2,500, or over £2,500",
+    "what": "reporting thresholds: gross property income over £1,000 up to £2,500 means contacting HMRC; over £2,500 means registering for Self Assessment",
+    "source": "https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "first anniversary of the 31 January following the tax year",
+    "what": "deadline for the election; for 2026-27 that is 31 January 2029",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/property-income-manual/pim4440",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "£1 is enough to lose it all",
+    "what": "the connected-party exclusion is absolute rather than proportionate: any rent from a connected company or firm means no part of the £1,000 is available for that tax year",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/property-income-manual/pim4426",
+    "read": "2026-12-11"
+   }
+  ],
+  "scope": {
+   "nation": "Whole UK",
+   "who": "individuals with income from a relevant property business, which covers UK property income, UK and EEA furnished holiday lettings and overseas property income, with one £1,000 shared across all of them",
+   "excluded": "not available to an individual whose relevant property income includes a payment from a company they or a connected person controls; from a firm in which they are a partner or are connected with a partner; or from their own employer or their spouse's or civil partner's employer. Also unavailable to someone with rent-a-room income who is not claiming rent-a-room relief, and to anyone claiming the tax reducer for residential property finance costs. It cannot be used against rent-a-room income itself. Companies, partnerships as such and trustees are outside the regime entirely",
+   "from_when": "6 April 2017 onwards; £1,000 for 2026-27",
+   "automatic": false,
+   "how_to_claim": "full relief, where gross property income is £1,000 or less, is automatic and need not be reported. Partial relief must be elected on the Self Assessment return: deduct the allowance on the UK property pages SA105, or for overseas property in box 14.1 of the Foreign pages SA106, and claim no other expenses. The election must be made by the first anniversary of the 31 January following the tax year"
+  },
+  "notes": "The trading allowance rises from £1,000 to £3,000 from 6 April 2027, but the property allowance is NOT changed by that measure and stays at £1,000. HMRC's own measure page covers only the trading allowance and does not mention the property allowance, so expect the two to be conflated. The allowance is per person, not per property, and is a deduction from gross receipts, so it is only worth taking where actual expenses are under £1,000. It is lost entirely, not tapered, if any of the relevant income comes from a connected party. Commonly confused with the Rent a Room Scheme, a separate £7,500 relief for letting in your own home, which is mutually exclusive with this allowance. The overseas-property point is established from HMRC's SA106 Foreign pages notes; the edition read was the 2024-25 one, so the 2026-27 notes should be re-read when published.",
+  "used": []
+ },
+ {
+  "id": "class-4-national-insurance-2026-27",
+  "verified": "2026-12-11",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Class 4 National Insurance for the self-employed in 2026-27: rates, thresholds and who is exempt",
+  "official_page": "https://www.gov.uk/self-employed-national-insurance-rates",
+  "figures": [
+   {
+    "value": "£12,570",
+    "what": "Class 4 Lower Profits Limit for 2026-27: Class 4 starts on profits above this",
+    "source": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "£50,270",
+    "what": "Class 4 Upper Profits Limit for 2026-27",
+    "source": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "6%",
+    "what": "Class 4 main rate for 2026-27, on profits between £12,570 and £50,270; independently confirmed at Budget 2026 Annex A",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "2%",
+    "what": "Class 4 rate for 2026-27 on profits above £50,270; independently confirmed at Budget 2026 Annex A",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "£7,105",
+    "what": "Class 2 Small Profits Threshold for 2026-27: at or above this, Class 2 is treated as paid and nothing is due, so the National Insurance record is protected without payment",
+    "source": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "£3.65 a week",
+    "what": "voluntary Class 2 rate for 2026-27, payable by choice where profits are below £7,105 to protect a qualifying year",
+    "source": "https://www.gov.uk/self-employed-national-insurance-rates",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "over State Pension age at the start of the tax year",
+    "what": "exception from Class 4 liability, reg 91(a) Social Security (Contributions) Regulations 2001; someone who reaches State Pension age during the year stays liable for the whole of that year",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/national-insurance-manual/nim24510",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "under 16 at the start of the tax year",
+    "what": "exception from Class 4 liability, reg 93 Social Security (Contributions) Regulations 2001",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/national-insurance-manual/nim24510",
+    "read": "2026-12-11"
+   },
+   {
+    "value": "£7,355 and £3.80 a week from 6 April 2027",
+    "what": "confirmed change for 2027-28: Class 2 Small Profits Threshold rises to £7,355 and the voluntary Class 2 rate to £3.80 a week. The Class 4 limits of £12,570 and £50,270 and the 6 per cent and 2 per cent rates are unchanged for 2027-28",
+    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+    "read": "2026-12-11"
+   }
+  ],
+  "scope": {
+   "nation": "Whole UK",
+   "who": "self-employed earners carrying on a trade, profession or vocation whose profits are chargeable as trading income, who are resident in the UK for income tax purposes, 16 or over at the start of the tax year and under State Pension age at the start of the tax year",
+   "excluded": "no Class 4 for anyone under 16 at the start of the tax year; anyone over State Pension age at the start of the tax year, though reaching it mid-year does not help; anyone not resident in the UK for income tax purposes; trustees, executors and administrators on profits received in that capacity; divers and diving supervisors on earnings taxed as trade profits; anyone whose profits are not trading profits, so landlords pay no Class 4 on rents; post-cessation receipts; and in practice anyone whose profits do not exceed £12,570",
+   "from_when": "6 April 2026 for the 2026-27 figures; the 6 per cent main rate has applied since 6 April 2024",
+   "automatic": true,
+   "how_to_claim": "nothing to claim: Class 4 is calculated from the profits on the Self Assessment return and collected with income tax, so 2026-27 Class 4 falls due with the 31 January 2028 balancing payment and is included in payments on account. A refund or deferment where the annual Class 4 maximum is exceeded because of concurrent employment does have to be applied for"
+  },
+  "notes": "Class 2 is no longer a liability for the self-employed: at or above the £7,105 Small Profits Threshold it is treated as paid and nothing is due, and below it nothing is due either but voluntary Class 2 at £3.65 a week is usually the cheapest way for a low-profit sole trader to buy a qualifying year. So someone with profits between £7,105 and £12,570 pays no Class 2 and no Class 4 and still gets a qualifying year. Class 4 gives no benefit entitlement of its own, it is a pure tax on profits. Class 2 is excluded from payments on account but Class 4 is included. The State Pension age exemption is tested at the start of the tax year. The 6 per cent main rate is still widely misquoted as the pre-April-2024 9 per cent. Landlords pay no Class 4 on rental profits.",
+  "used": []
  }
 ]
