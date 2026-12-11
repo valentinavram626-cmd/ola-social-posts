@@ -23350,7 +23350,9 @@
    "how_to_claim": "a Budget Payment Plan is set up by Direct Debit through your HMRC online account. Time to Pay uses the online set-up-a-payment-plan service, or the payment problems helpline if the online service will not take you"
   },
   "notes": "The three-way distinction here is verified and safe to publish; the NUMERIC eligibility conditions for the online Time to Pay service are not on either gov.uk page and sit behind the eligibility checker, so the figures often quoted for it must not be published from this entry - see the separate self-assessment-time-to-pay entry for the conditions that ARE sourced. A Budget Payment Plan does not replace the 31 January payment: if what you have paid does not cover the bill you pay the difference, and if you are in credit you can ask for a refund. No nation differences.",
-  "used": []
+  "used": [
+   "2026-12-11"
+  ]
  },
  {
   "id": "cgt-reporting-routes-sa-real-time-60-day",
@@ -26981,7 +26983,9 @@
    "how_to_claim": "Pay through HMRC's online card payment service, quoting the 11-character reference: your 10-digit UTR followed by K. The reference is in your HMRC online account, or on the paying-in slip if you get paper statements."
   },
   "notes": "UK-wide. This is the entry that defuses the Christmas and New Year clearing panic for card payers specifically: HMRC credits a card payment on the day you make it, weekends and bank holidays included, so a card payment made on 31 January 2027 is on time even though 31 January 2027 is a Sunday. That is NOT true of every method, which is why this sits next to the banked entry on HMRC payment clearing times rather than replacing it. The exact corporate card fee percentage is not stated on this page and HMRC's separate card fees publication was not reachable today (404), so no percentage is banked here: do not state one. If a payment is credited to the wrong tax bill, HMRC can move it on request through Self Assessment general enquiries.",
-  "used": []
+  "used": [
+   "2026-12-11"
+  ]
  },
  {
   "id": "dwp-christmas-bonus-10-pounds",
@@ -27095,7 +27099,9 @@
    "how_to_claim": "the instalments are set up automatically by HMRC, nothing to claim; a reduction must be claimed online or on form SA303 by 31 January following the year of assessment, stating the grounds"
   },
   "notes": "Class 2 NIC is excluded from payments on account but Class 4 NIC is included, which is routinely got backwards. Capital Gains Tax and student loan repayments are excluded from the instalments but not from the balancing payment, so a client with a large gain still pays it all on 31 January. The 80 per cent test is about tax met at source, not about income. A first-year Self Assessment taxpayer gets a double hit on their second 31 January: balancing payment plus first instalment. HMRC has announced that from April 2029 the two instalments will be replaced by smaller, more regular in-year payments, with 2029-30 a transition year and more detail promised in 2027; this does not affect 31 January or 31 July 2027. The £1,000 and 80 per cent figures are prescribed by regulations rather than stated in s59A itself, so cite the HMRC manual for them, not the statute.",
-  "used": []
+  "used": [
+   "2026-12-11"
+  ]
  },
  {
   "id": "property-income-allowance-1000",
