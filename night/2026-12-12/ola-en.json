@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ola-en-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Thought of the day",
+    "hero": "Everyone else is winding down and you're still going.",
+    "sub": "If December hasn't been kind, this one is for you. Pick the one job that genuinely has to happen this week, and let January have the rest.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "We write to your old accountant. <em>You don't say a word.</em>",
+    "sub": "Moving a limited company across is our job, not yours. Self-employed? There's no letter to write, so we gather your records and logins instead. First 30 minutes free.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "Half an hour, <em>free</em>, with somebody who answers the phone.",
+    "sub": "You leave that half hour knowing the fixed monthly fee. Only want one year's tax return done? Say so, and we'll price that on its own.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-04-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Joke of the day",
+    "setup": "Ask anyone in December when the paperwork is coming.",
+    "punch": "After Christmas. Same answer as last year.",
+    "hook": "Everyone means it when they say next week. We keep your dates in our diary and ask early, so January isn't a scramble.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-05-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Evening quote",
+    "line": "It is not that we have a short time to live, but that we waste much of it.",
+    "attrib": "Seneca"
+  }
+]

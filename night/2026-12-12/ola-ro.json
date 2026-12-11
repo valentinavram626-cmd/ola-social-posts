@@ -1,0 +1,123 @@
+[
+ {
+  "id": "ola-ro-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gândul zilei",
+  "hero": "În decembrie toți încetinesc. Tu încă ții o firmă pe picioare.",
+  "sub": "Nu ești în urmă, ești obosit — și nu e același lucru. Scrie trei lucruri care trebuie făcute până la Crăciun; restul rămâne pe ianuarie. Nu e un sfat fiscal, e doar un gând.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Noi scriem scrisoarea, noi cerem actele. Tu nu vorbești cu nimeni.",
+  "sub": "Trimitem o professional clearance letter fostului contabil, cerem actele firmei și le punem cap la cap. Transferul acoperă firma întreagă, nu un singur an.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Prima discuție durează <em>30 de minute</em> și este gratuită.",
+  "sub": "Ne spui unde ești cu firma, îți spunem ce urmează și cât costă. Nu e o analiză completă a unui caz încurcat — pentru asta ne trebuie actele în față.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Un singur tarif lunar fix și un om care răspunde când suni.",
+  "sub": "Știi de la început cât plătești în fiecare lună, fără surprize la final de an. Un tarif fix nu e un tarif minim, iar la telefon răspunde un om, nu un formular.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-05-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Pe 31 ianuarie plătești impozitul pe anul trecut, plus <em>50%</em> din el în avans.",
+  "sub": "Avansul se numește payments on account. Nu apare în primul an, nici sub £1,000 rămas de plată, nici dacă peste 80% din impozit s-a oprit deja automat, din salariu.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Pui bani deoparte la HMRC lunar și poți opri plățile până la <em>6&nbsp;luni</em>.",
+  "sub": "Se numește Budget Payment Plan: un Direct Debit pornit de tine. Nu se poate dacă ai sărit un termen sau ai impozit neplătit — atunci se cere Time to Pay, eșalonarea datoriei.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Plătești cu cardul de debit personal <em>fără&nbsp;comision</em>, chiar duminica.",
+  "sub": "Plata intră cu data din ziua în care o faci. Cardul de credit personal nu e acceptat, iar cardul de firmă are un comision care nu se returnează.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma zilei",
+  "setup": "— Ce ai în torpedou? — Actele. — Și în punga aia?",
+  "punch": "— Restul actelor.",
+  "hook": "Bonurile adunate într-o pungă sunt tot contabilitate, doar nesortată. Adu punga în decembrie și o punem noi în ordine.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma serii",
+  "setup": "— Cât m-ar costa, așa, aproximativ? — Vreo zi de muncă.",
+  "punch": "A ieșit o săptămână. Dar aproximativ.",
+  "hook": "Prețul spus din cap se ține minte, apoi se acoperă din marja ta. Scrie cifrele înainte, nu după.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Citatul serii",
+  "line": "Nu îndrăznim fiindcă lucrurile sunt grele; sunt grele fiindcă nu îndrăznim.",
+  "attrib": "Seneca"
+ }
+]
