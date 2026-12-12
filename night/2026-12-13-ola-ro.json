@@ -1,0 +1,123 @@
+[
+ {
+  "id": "ola-ro-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gândul zilei",
+  "hero": "Zilele liniștite de dinainte de Crăciun nu sunt timp pierdut.",
+  "sub": "Comenzile se răresc și telefonul sună mai rar. E una dintre puținele perioade din an în care te poți uita liniștit la cifrele afacerii tale.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Un singur cost pe lună, știut dinainte.",
+  "sub": "Fără facturi apărute din senin. Știi exact cât plătești, iar termenele — inclusiv 31 ianuarie — le ținem noi minte.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Prima discuție e gratuită și durează 30 de minute.",
+  "sub": "Vii cu întrebările tale și pleci cu răspunsuri, în română, explicate limpede. Nimic de plătit și nicio obligație să rămâi cu noi după.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Mutarea de la contabilul vechi o facem noi, de la început la final.",
+  "sub": "Trimitem noi scrisoarea de predare dintre contabili — professional clearance letter — și cerem actele firmei tale. Telefonul incomod nu îl dai tu.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-05-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "<em>£10</em> de la DWP, dacă primești State Pension, PIP sau Carer's Allowance.",
+  "sub": "Se numește Christmas Bonus, se plătește în Marea Britanie și vine o singură dată: pentru cine a fost aici și a avut dreptul la un beneficiu din listă în 7–13 decembrie.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Anul trecut, o returnare de impozit necerută valora în medie <em>£855</em>.",
+  "sub": "Dacă ai salariu sau pensie și HMRC ți-a scris un P800 cu impozit plătit în plus, banii se cer: butonul „Claim”. Același P800 poate arăta și bani de dat.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Până la <em>£1,000</em> chirie pe an: fără impozit și fără declarație.",
+  "sub": "În 2026-27, scutirea nu se aplică chiriei de la propria firmă, de la firma unei rude sau a unui partener de afaceri, ori de la angajatorul tău sau al soției.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma zilei",
+  "setup": "Pe 2 ianuarie mi-am promis: nu mai las totul pe ultima zi.",
+  "punch": "Pe 30 ianuarie mi-am promis din nou.",
+  "hook": "Toți râdem și toți o facem. Trimite-ne actele în decembrie, cât e liniște, și nu mai aștepți ianuarie.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma serii",
+  "setup": "Cadouri pentru clienți, cadouri pentru copii.",
+  "punch": "Pe aceeași chitanță.",
+  "hook": "Chitanța aceea nu se mai poate împărți în două în ianuarie. Plătește separat și fiecare rând ajunge unde trebuie.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Citatul serii",
+  "line": "Nu e puțin timpul pe care îl avem, ci mult cel pe care l-am pierdut.",
+  "attrib": "Seneca"
+ }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ola-en-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Thought of the day",
+    "hero": "One quiet week is coming. Use a morning of it to <em>think</em>.",
+    "sub": "Most of December goes on chasing the last invoice. Give one morning to next year instead: what to keep, what to drop, who to work with.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "Changing accountants? You do not have to ring the old one.",
+    "sub": "We write to your old accountant ourselves and ask for your records. From you we need your UTR, your company number and a yes in writing. That is the lot.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "The first half hour is free, and there is nothing to sign.",
+    "sub": "Half an hour, no charge. Bring your questions and we will tell you plainly what needs doing and whether we are the right firm for you. Or that you are fine as you are.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-04-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Joke of the day",
+    "setup": "In January I bought a folder to keep my receipts in.",
+    "punch": "The folder is immaculate.",
+    "hook": "Receipts live in the van, a coat pocket and a kitchen drawer. Bring the lot in a bag and we will go through it with you.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-05-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Evening quote",
+    "line": "It is not enough to be busy. So are the ants. The question is: what are we busy about?",
+    "attrib": "Henry David Thoreau"
+  }
+]
