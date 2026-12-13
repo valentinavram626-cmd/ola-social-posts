@@ -6672,7 +6672,9 @@
    "how_to_claim": "A person with parental responsibility opens a cash and/or stocks and shares Junior ISA with a provider. No claim to HMRC is needed - interest, dividends and capital growth are tax-free. At 16 the child can ask the provider to transfer management to them; at 18 they can withdraw or let it roll into an adult ISA."
   },
   "notes": "UK-wide: ISAs are not devolved, so the £9,000 limit and the age rules are the same across England, Scotland, Wales and Northern Ireland. The point clients most often get wrong: the money is the child's absolutely and irrevocably - a parent who funds it cannot get it back, and at 18 the child can spend it on whatever they like. Control and access are different ages: management passes at 16, withdrawal at 18. The £9,000 is per child, shared across their cash and stocks and shares Junior ISAs, and it is entirely separate from the adult £20,000 ISA allowance, so a parent's own allowance is unaffected. Commonly confused with the Child Trust Fund, which the Junior ISA replaced for children born on or after 3 January 2011 - a child cannot hold both, and an existing Child Trust Fund must be transferred rather than run alongside.",
-  "used": []
+  "used": [
+   "2026-12-13"
+  ]
  },
  {
   "id": "landlord-mortgage-interest-restriction-tax-reducer",
@@ -7776,7 +7778,9 @@
    "how_to_claim": "Report through HMRC's Capital Gains Tax on UK property account and pay within the 60 days; the gain is then also reported again on the Self Assessment return for the year if you file one."
   },
   "notes": "The 60 days run from COMPLETION, not exchange — a November completion can fall due in January, in the middle of Self Assessment season. Three further points readers get wrong: it is a separate return from Self Assessment and filing the tax return does not replace it; the tax has to be PAID inside the 60 days, not just reported; and non-residents must file even where the gain is nil. Interest and late filing penalties run from the 60-day point, although from 28 October 2026 penalties stop accruing once a Self Assessment return covering the disposal is filed.",
-  "used": []
+  "used": [
+   "2026-12-13"
+  ]
  },
  {
   "id": "iht-unused-pension-funds-and-death-benefits-april-2027",
@@ -22054,7 +22058,9 @@
    "how_to_claim": "nothing to report while the conditions hold - no P11D and no Class 1A. Salary sacrifice does not break this exemption: the sacrificed salary is outside pay for income tax and for both employee and employer Class 1. On an end-of-scheme transfer of ownership, report the taxable amount on P11D and pay Class 1A"
   },
   "notes": "The end-of-scheme buy-out is where most schemes go wrong: a £1 or 5% purchase creates a taxable benefit on the gap to market value, and HMRC publishes an optional simplified valuation approach for cycles sold after a loan or salary sacrifice period. Not the same as the cycle mileage allowance for an employee's own bike, which is a different relief. Employees in salary sacrifice may receive more expensive cycles than other employees without breaching the availability condition. Salary sacrifice cycle schemes may also need a regulated hire agreement under consumer credit law, which is outside HMRC's remit. No nation differences.",
-  "used": []
+  "used": [
+   "2026-12-13"
+  ]
  },
  {
   "id": "employment-rights-act-2025-commencement-dates",
