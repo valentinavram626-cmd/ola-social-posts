@@ -925,7 +925,7 @@
  },
  {
   "id": "self-assessment-late-payment-penalties",
-  "verified": "2026-12-10",
+  "verified": "2026-12-13",
   "recheck_after": "2026-12-16",
   "brands": [
    "bham",
@@ -3891,7 +3891,7 @@
  },
  {
   "id": "hmrc-interest-rates",
-  "verified": "2026-12-10",
+  "verified": "2026-12-13",
   "recheck_after": "2026-12-16",
   "brands": [
    "bham",
@@ -3970,7 +3970,7 @@
    "automatic": true,
    "how_to_claim": "nothing to claim; interest is charged or paid automatically by operation of law"
   },
-  "notes": "GAP CLOSED AND SOURCING FIXED. HMRC's printed rates and allowances table, which could not be opened on 8 December, opened today, so every figure in this entry is now read off the table itself rather than derived from HMRC's formulas. The two Corporation Tax quarterly instalment rates that were removed on 8 December for being unverifiable are now CONFIRMED at primary source and restored: 6.50% charged on underpaid instalments and 3.75% paid on overpaid instalments and on early payments of Corporation Tax not due by instalments, both from 16 November 2026. The earlier unverified recollection of 6.50% and 3.75% was correct. DIRECTION: this is an INCREASE. Bank Rate went up from 3.75% to 4% in November 2026, so HMRC's charges rose from 7.75% and 2.75%. Anyone working from a pre-November note has both the wrong number and the wrong direction. Two effective dates come out of the one decision and swapping them is the easiest error here. The spread is wide: 8.00% charged against 3.00% paid. RECHECK TIMING: brought forward from 18 to 16 December 2026, so the entry cannot be published on or after the 17 December Bank of England decision with a rate that may already be stale. On the November precedent HMRC published new rates the day after the decision, effective about 11 days later for quarterly instalments and about 19 days later for everything else, so a 17 December move would land around 28 December 2026 and 5 January 2027 - inside the 31 January peak. The publication page itself shows 'Last updated 6 November 2026'.",
+  "notes": "Re-verified 13 December 2026, nothing changed: late payment 8.00% and repayment 3.00% from 24 November 2026; Corporation Tax quarterly instalments 6.50% charged / 3.75% paid from 16 November 2026. Statutory formulas confirmed: base rate plus 4% for late payment, base rate minus 1% with a 0.5% floor for repayment. Bank Rate 4%, decision published 5 November 2026. TRAP: 8.00%/3.00% has been the rate pair TWICE - from 27 August 2025 and again from 24 November 2026 - so an 'as at' date in copy is not optional. The next Bank of England decision is 17 December 2026 and on the November precedent HMRC publishes a new rate the next day, taking effect in late December or early January, i.e. inside the Self Assessment peak. RECHECK DATE HELD AT 16 DECEMBER 2026 ON PURPOSE: expiry here acts as a publication BLOCK, not a reminder. Expiring on 16 December takes this entry out of the available pool before the 17 December decision, so it cannot be published with a rate that may already have moved. Do not push this date past the decision. || PREVIOUS NOTES: GAP CLOSED AND SOURCING FIXED. HMRC's printed rates and allowances table, which could not be opened on 8 December, opened today, so every figure in this entry is now read off the table itself rather than derived from HMRC's formulas. The two Corporation Tax quarterly instalment rates that were removed on 8 December for being unverifiable are now CONFIRMED at primary source and restored: 6.50% charged on underpaid instalments and 3.75% paid on overpaid instalments and on early payments of Corporation Tax not due by instalments, both from 16 November 2026. The earlier unverified recollection of 6.50% and 3.75% was correct. DIRECTION: this is an INCREASE. Bank Rate went up from 3.75% to 4% in November 2026, so HMRC's charges rose from 7.75% and 2.75%. Anyone working from a pre-November note has both the wrong number and the wrong direction. Two effective dates come out of the one decision and swapping them is the easiest error here. The spread is wide: 8.00% charged against 3.00% paid. RECHECK TIMING: brought forward from 18 to 16 December 2026, so the entry cannot be published on or after the 17 December Bank of England decision with a rate that may already be stale. On the November precedent HMRC published new rates the day after the decision, effective about 11 days later for quarterly instalments and about 19 days later for everything else, so a 17 December move would land around 28 December 2026 and 5 January 2027 - inside the 31 January peak. The publication page itself shows 'Last updated 6 November 2026'.",
   "used": [
    "2026-12-04"
   ]
@@ -4975,8 +4975,8 @@
  },
  {
   "id": "statutory-redundancy-pay-cap-2026-27",
-  "verified": "2026-12-12",
-  "recheck_after": "2027-01-02",
+  "verified": "2026-12-13",
+  "recheck_after": "2026-12-30",
   "brands": [
    "bham",
    "en",
@@ -10379,8 +10379,8 @@
  },
  {
   "id": "small-business-bonus-scheme-scotland",
-  "verified": "2026-12-10",
-  "recheck_after": "2027-01-15",
+  "verified": "2026-12-13",
+  "recheck_after": "2027-03-16",
   "brands": [
    "en"
   ],
@@ -10743,8 +10743,8 @@
  },
  {
   "id": "unfair-dismissal-award-limits-2026-27",
-  "verified": "2026-12-12",
-  "recheck_after": "2027-01-02",
+  "verified": "2026-12-13",
+  "recheck_after": "2026-12-30",
   "brands": [
    "bham",
    "en",
@@ -10791,9 +10791,9 @@
    },
    {
     "value": "£783 and £123,785",
-    "what": "The equivalent Northern Ireland limits from 6 April 2026 - different figures, separate regime",
-    "source": "https://www.economy-ni.gov.uk/news/minister-announces-increase-limits-unfair-dismissal-and-redundancy-payments",
-    "read": "2026-12-12"
+    "what": "The equivalent Northern Ireland limits from 6 April 2026 - different figures, separate regime Source upgraded 13 December 2026 from a Department for the Economy news release to the instrument itself, S.R. 2026 No. 57, articles 23(1) and 158(1), in operation 6 April 2026.",
+    "source": "https://www.legislation.gov.uk/nisr/2026/57/made",
+    "read": "2026-12-13"
    }
   ],
   "scope": {
@@ -13841,8 +13841,8 @@
  },
  {
   "id": "aeoi-service-closes-15-december-2026",
-  "verified": "2026-12-12",
-  "recheck_after": "2027-01-06",
+  "verified": "2026-12-13",
+  "recheck_after": "2026-12-16",
   "brands": [
    "bham",
    "en",
@@ -13902,7 +13902,7 @@
    "automatic": false,
    "how_to_claim": "Must be acted on - all outstanding reports, corrections and amendments submitted before the deadline. Existing registrations carry over automatically; no need to re-register"
   },
-  "notes": "Confirmed correct on 12 December 2026 and corroborated in two HMRC guidance pages and Agent Update 149. Three points of precision matter. The closure is at 3pm, not end of day. The new service opening in January 2027 does NOT mean reporting reopens - only sign-in and manage-details do, with reporting 'later in 2027'. And from 2027 CRS and FATCA become separate submissions, not one combined file. Two source traps. The HMRC AEOI service availability notice still reads 'Full service available / Planned downtime: None' and is silent on the closure - anyone relying on it alone would miss this entirely. And the IEIM internal manual frames the cut-off as the combined schema ceasing after 31 December 2026, which reads as contradicting the 15 December service closure; they are different propositions. Cite the guidance pages and Agent Update 149 for the closure date, not the availability notice or the manual.",
+  "notes": "Re-verified 13 December 2026: 3pm 15 December 2026 closure, the 31 May filing date, CRS v3.0 / FATCA v2.0.1 and the 31 January 2027 CRS registration deadline all confirmed. SOURCING DEFECT: the 'early January 2027 - sign-in and manage details only' point cites Agent Update 149 alone, but AU149 only says the first phase opens in early January 2027 with reporting later in 2027; the sign-in/manage-details wording is on the how-to-report guidance page. Cite both or the composite claim is unsupported. GOES MISLEADING AFTER 3PM 15 DECEMBER 2026: the title stays literally true but reads forward-looking, and any instruction to get outstanding reports, corrections or amendments in becomes impossible to act on, because reporting does not reopen until later in 2027. || PREVIOUS NOTES: Confirmed correct on 12 December 2026 and corroborated in two HMRC guidance pages and Agent Update 149. Three points of precision matter. The closure is at 3pm, not end of day. The new service opening in January 2027 does NOT mean reporting reopens - only sign-in and manage-details do, with reporting 'later in 2027'. And from 2027 CRS and FATCA become separate submissions, not one combined file. Two source traps. The HMRC AEOI service availability notice still reads 'Full service available / Planned downtime: None' and is silent on the closure - anyone relying on it alone would miss this entirely. And the IEIM internal manual frames the cut-off as the combined schema ceasing after 31 December 2026, which reads as contradicting the 15 December service closure; they are different propositions. Cite the guidance pages and Agent Update 149 for the closure date, not the availability notice or the manual.",
   "used": []
  },
  {
@@ -14699,8 +14699,8 @@
  },
  {
   "id": "cgt-founders-relief-april-2027",
-  "verified": "2026-12-08",
-  "recheck_after": "2027-01-05",
+  "verified": "2026-12-13",
+  "recheck_after": "2026-12-22",
   "brands": [
    "bham",
    "en",
@@ -18096,7 +18096,7 @@
  },
  {
   "id": "cbam-eu-eea-swiss-origin-exemption-draft",
-  "verified": "2026-12-12",
+  "verified": "2026-12-13",
   "recheck_after": "2027-01-02",
   "brands": [
    "bham",
@@ -20105,7 +20105,7 @@
  },
  {
   "id": "ofcom-automatic-compensation-broadband-landline",
-  "verified": "2026-12-03",
+  "verified": "2026-12-13",
   "recheck_after": "2027-04-01",
   "brands": [
    "bham",
@@ -20226,7 +20226,7 @@
  {
   "id": "water-guaranteed-standards-scheme",
   "verified": "2026-12-03",
-  "recheck_after": "2027-06-01",
+  "recheck_after": "2026-12-12",
   "brands": [
    "bham"
   ],
@@ -20308,7 +20308,7 @@
    "automatic": false,
    "how_to_claim": "Some payments are made automatically. Where the company does not pay automatically, claim from your water company within three months of the incident. If you have owed the company money for more than six weeks it will normally credit your account rather than send a cheque. For business customers under the 2017 arrangements, the retailer pays and the cost is shared with the wholesaler depending on who was at fault."
   },
-  "notes": "NOT UK-wide - do not describe the GSS as a UK scheme. It is England and Wales only, and within Wales the companies operating wholly or mainly in Wales (Welsh Water and Dee Valley Water) sit under the earlier 2008 GSS Regulations rather than the 2017 amendments, so Welsh amounts can differ. Scotland (Scottish Water) and Northern Ireland (NI Water) have their own separate customer-service guarantee arrangements, not the GSS, and no Scottish or Northern Irish figures are verified here. Ofwat's current 'The guaranteed standards scheme (GSS) summary of standards and conditions, June 2026' PDF (https://www.ofwat.gov.uk/wp-content/uploads/2026/02/The-guaranteed-standards-scheme-GSS-summary-of-standards-and-conditions-June-2026.pdf) returned a client error on two fetch attempts and could not be read - the figures above come from Ofwat's own household and non-household standards-of-service pages instead. Because a June 2026 version of the GSS summary exists, the household amounts should be rechecked against that PDF before publication. Ofwat's own tables use merged cells for the two sewer-flooding standards, so Ofwat advises confirming those amounts with the water company.",
+  "notes": "QUARANTINED 13 December 2026 - DO NOT PUBLISH. The household compensation amounts in this entry are superseded. The Water Supply and Sewerage Services (Customer Service Standards) (Amendment) Regulations 2025 (SI 2025/662, made 9 June 2025, in force 2 July and 1 October 2025) raised them: supply not restored GBP20 to GBP50; further periods GBP10 per 24 hours to GBP50 per 12 hours (the unit changed, so this is not a simple uprating); internal sewer flooding minimum GBP150 to GBP300 and maximum GBP1,000 to GBP2,000. SI 2025/662 also adds standards this entry does not cover and a CPI indexation mechanism. The corrected figures are NOT banked, because Ofwat's own standards-of-service pages still display the OLD amounts while legislation.gov.uk carries the new ones, and that conflict was not resolved by a confirmed same-day live read. Re-verify at https://www.legislation.gov.uk/uksi/2025/662/made before any use. Nation scope below is confirmed correct and must be preserved: England and Wales only, and from 2 July 2025 two sets of household amounts are in force within England and Wales - uprated for English companies, the older figures for Welsh Water and Dee Valley Water. Never call the GSS a UK scheme. || PREVIOUS NOTES: NOT UK-wide - do not describe the GSS as a UK scheme. It is England and Wales only, and within Wales the companies operating wholly or mainly in Wales (Welsh Water and Dee Valley Water) sit under the earlier 2008 GSS Regulations rather than the 2017 amendments, so Welsh amounts can differ. Scotland (Scottish Water) and Northern Ireland (NI Water) have their own separate customer-service guarantee arrangements, not the GSS, and no Scottish or Northern Irish figures are verified here. Ofwat's current 'The guaranteed standards scheme (GSS) summary of standards and conditions, June 2026' PDF (https://www.ofwat.gov.uk/wp-content/uploads/2026/02/The-guaranteed-standards-scheme-GSS-summary-of-standards-and-conditions-June-2026.pdf) returned a client error on two fetch attempts and could not be read - the figures above come from Ofwat's own household and non-household standards-of-service pages instead. Because a June 2026 version of the GSS summary exists, the household amounts should be rechecked against that PDF before publication. Ofwat's own tables use merged cells for the two sewer-flooding standards, so Ofwat advises confirming those amounts with the water company.",
   "used": []
  },
  {
@@ -21701,8 +21701,8 @@
  },
  {
   "id": "eco4-energy-company-obligation",
-  "verified": "2026-12-12",
-  "recheck_after": "2027-01-05",
+  "verified": "2026-12-13",
+  "recheck_after": "2027-01-02",
   "brands": [
    "en"
   ],
@@ -21754,7 +21754,7 @@
    "automatic": false,
    "how_to_claim": "Must be claimed - the household approaches an obligated energy supplier. The exception is ECO Flex, where the local authority may contact and refer an eligible household"
   },
-  "notes": "This entry was rewritten on 12 December 2026 because the scheme is ending. Three errors are now common in older copy and must not be repeated. (1) ECO4 is not an open ongoing offer - it has days left and there is no ECO5. The government is replacing supplier obligations with grant funding from 2027/28, integrating the Warm Homes Social Housing Fund and the Warm Homes Local Grant. (2) The Great British Insulation Scheme closed on 31 March 2026, so any copy pairing ECO4 with GBIS as live options is wrong. (3) Working Tax Credit and Child Tax Credit ended and stopped being valid eligibility evidence after 4 April 2026. Do not quote 31 March 2027 or 28 February 2027 as consumer deadlines - those are supplier and local authority notification deadlines. Installation had to be complete by 31 December 2026. Northern Ireland has no ECO and runs separate NI Executive schemes. Scotland and Wales are inside ECO4 but run parallel national schemes that cannot be blended with it. Ofgem states expressly that meeting the eligibility criteria does not guarantee a measure will be installed.",
+  "notes": "SOURCE DEFECTS recorded 13 December 2026, figures themselves confirmed exact: the GBP31,000 Flex Route 1 income cap is NOT on the cited Ofgem landing page - it is in Ofgem's ECO4/GBIS Flex Local Authority Guidance v3.0, section 6.1; and the 31 March 2026 GBIS closure is NOT on the cited page either - it is on Ofgem's separate GBIS page. Both need their source URL corrected to the document that actually carries them before either figure is quoted. Any claim that replacement grant funding starts in 2027/28 is only half-supported: the consultation response confirms no successor supplier obligation and GBP1.5bn of grant funding but gives NO start year - drop the year or source it to the Warm Homes Plan. GOES WRONG FROM 1 JANUARY 2027: from that date ECO4 does not exist and there is no successor scheme to redirect to, so it must never be framed as something a household can still apply for. Installations had to be completed by 31 December 2026; local authorities may submit flex declaration notifications until 28 February 2027, which is an administrative deadline and must never be shown to a household as theirs. || PREVIOUS NOTES: This entry was rewritten on 12 December 2026 because the scheme is ending. Three errors are now common in older copy and must not be repeated. (1) ECO4 is not an open ongoing offer - it has days left and there is no ECO5. The government is replacing supplier obligations with grant funding from 2027/28, integrating the Warm Homes Social Housing Fund and the Warm Homes Local Grant. (2) The Great British Insulation Scheme closed on 31 March 2026, so any copy pairing ECO4 with GBIS as live options is wrong. (3) Working Tax Credit and Child Tax Credit ended and stopped being valid eligibility evidence after 4 April 2026. Do not quote 31 March 2027 or 28 February 2027 as consumer deadlines - those are supplier and local authority notification deadlines. Installation had to be complete by 31 December 2026. Northern Ireland has no ECO and runs separate NI Executive schemes. Scotland and Wales are inside ECO4 but run parallel national schemes that cannot be blended with it. Ofgem states expressly that meeting the eligibility criteria does not guarantee a measure will be installed.",
   "used": []
  },
  {
@@ -22059,7 +22059,7 @@
  {
   "id": "employment-rights-act-2025-commencement-dates",
   "verified": "2026-12-12",
-  "recheck_after": "2027-01-08",
+  "recheck_after": "2026-12-12",
   "brands": [
    "bham",
    "en",
@@ -22113,13 +22113,13 @@
    "automatic": true,
    "how_to_claim": "Commencement is automatic on each date; individual rights are enforced through an employment tribunal"
   },
-  "notes": "Do NOT source commencement dates from the gov.uk implementation roadmap. It was last updated 2 December 2026, still describes April and October 2026 measures in the future tense, never states what has actually commenced, and says 'day 1' unfair dismissal protection when the Act as enacted says six months. Take every date from the commencement SIs. Instruments are currently appearing roughly monthly (September, October and December 2026), so this entry needs a standing monthly recheck, not an annual one. Measures still listed for 2027 with no commencement SI, which must be flagged as unconfirmed in any copy: gender pay gap and menopause action plans, pregnant workers' rights, blacklisting, the industrial relations framework, umbrella company regulation, the collective redundancy consultation threshold, flexible working, bereavement leave, and the zero-hours and agency worker measures. Correct citation is ukpga/2025/36. Anything citing c. 35 is wrong. A correction slip to the Act dated 21 October 2026 exists.",
+  "notes": "QUARANTINED 13 December 2026 - DO NOT PUBLISH until repaired. Three defects found on re-verification. (1) SI 2026/1293 is mis-described here: legislation.gov.uk's new-legislation listing for 11 December 2026 titles it the (Commencement No. 7) (Amendment) Regulations 2026 - an amendment to a No. 7 instrument, not the instrument that first commences sections 14, 58 and 38 or Schedule 4. The instrument could not be opened at primary source, so the 1 January 2027 dates for sections 14 and 58, the 4 January date for section 38 and Schedule 4, and the 8 December made date are UNVERIFIED and must not be published. The underlying No. 7 regulations still need finding. (2) The criticism of the gov.uk implementation roadmap below is now WRONG: the timeline page, updated 2 December 2026, does not say 'day 1', lists a six-month qualifying period under measures taking effect on 1 January 2027, and does separate what has taken effect from what has not. The advice to cite the Act rather than the roadmap still stands, but the stated reasons are false and must be rewritten. (3) The instrument count is muddled: primary source confirms commencement Nos. 1 to 6 only (SI 2026/3, 323, 373, 559, 954, 1065); three of the seven listed are amendment instruments and the originals of Nos. 2, 5 and 7 are absent from the listing. || PREVIOUS NOTES: Do NOT source commencement dates from the gov.uk implementation roadmap. It was last updated 2 December 2026, still describes April and October 2026 measures in the future tense, never states what has actually commenced, and says 'day 1' unfair dismissal protection when the Act as enacted says six months. Take every date from the commencement SIs. Instruments are currently appearing roughly monthly (September, October and December 2026), so this entry needs a standing monthly recheck, not an annual one. Measures still listed for 2027 with no commencement SI, which must be flagged as unconfirmed in any copy: gender pay gap and menopause action plans, pregnant workers' rights, blacklisting, the industrial relations framework, umbrella company regulation, the collective redundancy consultation threshold, flexible working, bereavement leave, and the zero-hours and agency worker measures. Correct citation is ukpga/2025/36. Anything citing c. 35 is wrong. A correction slip to the Act dated 21 October 2026 exists.",
   "used": []
  },
  {
   "id": "unfair-dismissal-qualifying-period-six-months-2027",
-  "verified": "2026-12-12",
-  "recheck_after": "2027-01-02",
+  "verified": "2026-12-13",
+  "recheck_after": "2026-12-30",
   "brands": [
    "bham",
    "en",
@@ -22167,7 +22167,7 @@
    "automatic": true,
    "how_to_claim": "The right arises automatically; a claim is made to an employment tribunal"
   },
-  "notes": "Confirmed at primary source on 12 December 2026 and specifically checked for deferral: SI 2026/954, SI 2026/1065 and SI 2026/1293 (the newest commencement instrument, published 11 December 2026) do not touch section 25. The trigger is the EFFECTIVE DATE OF TERMINATION, not the date notice is given - an employer who gives notice in December 2026 expiring in January 2027 is caught. That is the detail most commentary gets wrong. This is NOT a day-one right: the qualifying period is reduced to six months, not abolished, and the Act contains no statutory probation scheme in section 25. The gov.uk implementation roadmap still says 'day 1' protection and is stale on this point - cite the Act, not the roadmap. Great Britain only; Northern Ireland is unaffected. The same section also removes the compensatory award cap - see unfair-dismissal-award-limits-2026-27, which must be read with this entry.",
+  "notes": "Confirmed at primary source on 12 December 2026 and specifically checked for deferral: SI 2026/954, SI 2026/1065 and SI 2026/1293 (the newest commencement instrument, published 11 December 2026) do not touch section 25. The trigger is the EFFECTIVE DATE OF TERMINATION, not the date notice is given - an employer who gives notice in December 2026 expiring in January 2027 is caught. That is the detail most commentary gets wrong. This is NOT a day-one right: the qualifying period is reduced to six months, not abolished, and the Act contains no statutory probation scheme in section 25. Cite the Act, not the gov.uk implementation roadmap. (Corrected 13 December 2026: this entry previously said the roadmap claims 'day 1' protection. It does not - as updated 2 December 2026 it lists a six-month qualifying period under measures taking effect on 1 January 2027. Prefer the Act because it is the authority, not because the roadmap is wrong on this point.) Great Britain only; Northern Ireland is unaffected. The same section also removes the compensatory award cap - see unfair-dismissal-award-limits-2026-27, which must be read with this entry.",
   "used": []
  },
  {
@@ -25131,8 +25131,8 @@
  },
  {
   "id": "ofcom-broadband-mobile-social-tariffs-2026-27",
-  "verified": "2026-12-07",
-  "recheck_after": "2027-04-01",
+  "verified": "2026-12-13",
+  "recheck_after": "2027-03-01",
   "brands": [
    "bham",
    "en",
