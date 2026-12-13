@@ -1,0 +1,123 @@
+[
+ {
+  "id": "ola-ro-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gândul zilei",
+  "hero": "O afacere stă în picioare din lucruri mărunte, făcute la timp, lună de lună.",
+  "sub": "Nu din săptămâna în care te apuci de tot deodată. Noi lucrăm la fel: facturi, chitanțe și extrase le luăm în fiecare lună, nu toate odată înainte de Self Assessment.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Scrii pe WhatsApp și îți răspunde un om, în română.",
+  "sub": "Nu un formular și nu un robot. De luni până vineri, între 10 și 16, întrebi ce nu ai înțeles și primești răspuns în cuvinte normale.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Balanțele și declarațiile de la contabilul de dinainte le cerem noi.",
+  "sub": "Le cerem printr-o professional clearance letter, le verificăm și le punem în ordine. Tu ne dai acordul scris să vorbim cu HMRC.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Un singur cost pe lună, pe care îl știi înainte să începem.",
+  "sub": "Îl stabilim la prima discuție, pe ce ai tu nevoie, și rămâne acolo. Îl treci în cheltuielile lunii, ca pe chirie sau pe telefon.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-05-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "<em>60 de zile</em> ai ca să plătești Capital Gains Tax pe casa vândută.",
+  "sub": "Cele 60 de zile curg din ziua în care casa trece pe numele cumpărătorului, nu de la semnare. Declarația merge separat la HMRC, iar impozitul se plătește tot atunci.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "<em>Peste 50%</em> din drumuri spre muncă: bicicleta de la firmă nu se impozitează.",
+  "sub": "Dacă la capătul contractului o cumperi cu o sumă mică, diferența până la valoarea de piață devine venit impozabil: intră pe P11D și se plătește Class 1A National Insurance.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Într-un Junior ISA pui <em>£9,000</em> pe an, fără impozit pe dobânzi.",
+  "sub": "Îl deschide și îl administrează cineva cu răspundere părintească; bani poate pune oricine. Copilul trebuie să locuiască în UK sau să fie întreținut de un Crown servant.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma zilei",
+  "setup": "Factura e din octombrie. Îi scriu a treia oară, frumos.",
+  "punch": "„Îți trimit banii după sărbători.”",
+  "hook": "Cifra de afaceri se vede pe hârtie. Chiria se plătește din banii intrați în cont.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma serii",
+  "setup": "„Astea sunt toate actele.” Și pune punga pe masă.",
+  "punch": "Prima hârtie de deasupra: lista de cumpărături.",
+  "hook": "Punga o desfacem noi și o luăm hârtie cu hârtie. Adu-o în decembrie, nu în ultima săptămână dinainte de Self Assessment.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Citatul serii",
+  "line": "Lucrurile pe care trebuie să le învățăm înainte de a le face, le învățăm făcându-le.",
+  "attrib": "Aristotel"
+ }
+]

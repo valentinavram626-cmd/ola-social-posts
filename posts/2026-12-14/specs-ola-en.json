@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ola-en-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Thought of the day",
+    "hero": "It gets dark at four and you opened up <em>anyway</em>.",
+    "sub": "Two weeks of work left in the year, and getting through them takes willpower more than ideas. Ask the people who owe you money for it while they are still at their desks.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "You can sit across a desk from the person doing your books.",
+    "sub": "Two offices, Luton and Birmingham, open Monday to Friday. Send us a message and we will put half an hour aside for you, free, with nothing to sign.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "You can find out what your own numbers say about the year.",
+    "sub": "Not only what there is to pay. What you earned, what the work cost you, which months carried the quiet ones. We go through it with you in ordinary words.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-04-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Joke of the day",
+    "setup": "There is a drawer in every business. You know the drawer.",
+    "punch": "Receipts, chargers, a key to nothing.",
+    "hook": "Photograph each receipt the day you get it. Paper fades, drawers fill, and a photograph still reads months later.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-05-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Evening quote",
+    "line": "It is not that we have a short time to live, but that we waste a lot of it.",
+    "attrib": "Seneca"
+  }
+]
