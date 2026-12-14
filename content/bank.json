@@ -1859,8 +1859,8 @@
  },
  {
   "id": "p11d-benefits-deadline",
-  "verified": "2026-11-14",
-  "recheck_after": "2027-07-01",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-02-15",
   "brands": [
    "en",
    "ola",
@@ -1873,54 +1873,66 @@
     "value": "6 July following the end of the tax year",
     "what": "deadline to report expenses and benefits on P11D and P11D(b) (for 2025 to 2026 the return date was 6 July 2026)",
     "source": "https://www.gov.uk/guidance/how-to-complete-forms-p11d-and-p11db",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "6 July",
     "what": "deadline to give each director and relevant employee a copy of the information reported on their P11D",
     "source": "https://www.gov.uk/employer-reporting-expenses-benefits/deadlines",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "22 July",
     "what": "deadline to pay Class 1A National Insurance",
     "source": "https://www.gov.uk/employer-reporting-expenses-benefits/deadlines",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "19 July",
     "what": "deadline to pay Class 1A National Insurance if paying by cheque",
     "source": "https://www.gov.uk/employer-reporting-expenses-benefits/deadlines",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "15%",
     "what": "Class 1A National Insurance rate on expenses and benefits 2026/27",
     "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "£100 per 50 employees for each month or part month late",
     "what": "penalty for a late P11D(b)",
     "source": "https://www.gov.uk/employer-reporting-expenses-benefits/deadlines",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "6 April 2027",
-    "what": "date from which payrolling benefits in kind becomes mandatory; until then payrolling is voluntary and the employer must register before the start of the tax year in which it wants to payroll",
-    "source": "https://www.gov.uk/guidance/payrolling-tax-employees-benefits-and-expenses-through-your-payroll",
-    "read": "2026-11-14"
+    "what": "date from which payrolling benefits in kind becomes mandatory for a FIRST GROUP ONLY - company cars and car fuel, company vans and van fuel, and medical insurance. It is not the date all benefits move to payroll.",
+    "source": "https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "6 April 2028",
+    "what": "date from which all other benefits in kind must be payrolled, except beneficial loans and living accommodation, which stay outside mandatory payrolling",
+    "source": "https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "5 April 2027",
+    "what": "deadline to apply for an exception from mandatory payrolling for eligible globally mobile employees",
+    "source": "https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind",
+    "read": "2026-12-14"
    }
   ],
   "scope": {
    "nation": "UK",
    "who": "All UK employers that provided taxable expenses or benefits to directors or employees in the tax year. A P11D is filed for each director or relevant employee with taxable benefits not taxed through payroll, and a P11D(b) is filed to declare the Class 1A National Insurance due for the year. Employers that voluntarily payroll benefits must still work out the Class 1A National Insurance and file a P11D(b) by 6 July after the end of the tax year.",
-   "excluded": "No P11D is required for an employee whose benefits are all being taxed through payroll — HMRC states 'You do not need to submit P11D for an employee if you're paying tax on all their benefits through your payroll.' A P11D should also not be completed where there are no taxable items for that person, or where all items were taxed through payroll. However, payrolling does NOT remove the P11D(b): a P11D(b) is still needed to pay any Class 1A National Insurance owed. A P11D is still required after the end of the tax year for any employee removed from payrolling part-way through. Employers that provided no taxable expenses or benefits in the year and owe no Class 1A National Insurance have nothing to file.",
+   "excluded": "No P11D is required for an employee whose benefits are all being taxed through payroll — HMRC states 'You do not need to submit P11D for an employee if you're paying tax on all their benefits through your payroll.' A P11D should also not be completed where there are no taxable items for that person, or where all items were taxed through payroll. However, payrolling does NOT remove the P11D(b): a P11D(b) is still needed to pay any Class 1A National Insurance owed. A P11D is still required after the end of the tax year for any employee removed from payrolling part-way through. Employers that provided no taxable expenses or benefits in the year and owe no Class 1A National Insurance have nothing to file. IMPORTANT - this flips on 6 April 2027. For 2026/27 (voluntary payrolling) payrolling does NOT remove the P11D(b). From 6 April 2027, for the benefits then mandated (cars and car fuel, vans and van fuel, medical insurance), HMRC states payrolled benefits are not reported on P11D or P11D(b) and the Class 1A is reported in real time on the Full Payment Submission. Copy must keep the two states apart or it will contradict itself across the April 2027 boundary.",
    "from_when": "6 July after the end of each tax year (6 July 2027 for the 2026/27 tax year); Class 1A payment by 22 July, or 19 July by cheque",
    "automatic": false,
-   "how_to_claim": "Not a claim. The employer must submit P11D and P11D(b) to HMRC by 6 July, give each director and relevant employee their P11D information by 6 July, and pay the Class 1A National Insurance by 22 July (19 July if paying by cheque). To payroll benefits instead, the employer must register with HMRC before the start of the tax year concerned — until mandatory payrolling begins on 6 April 2027."
+   "how_to_claim": "Not a claim. The employer must submit P11D and P11D(b) to HMRC by 6 July, give each director and relevant employee their P11D information by 6 July, and pay the Class 1A National Insurance by 22 July (19 July if paying by cheque). To payroll benefits instead, the employer must register with HMRC before the start of the tax year concerned — until mandatory payrolling begins on 6 April 2027. Note from 2026/27: three benefits can no longer be registered through the voluntary payrolling service - company cars and fuel, company vans and fuel, and medical insurance - and must instead be reported through payroll software."
   },
-  "notes": "recheck_after set to 2027-07-01 for the 6 July deadline. Mandatory payrolling of benefits in kind starts 6 April 2027, so content published for the 2026/27 year should flag that this is the last year of voluntary payrolling and that employers wanting to payroll in 2027/28 need to be ready. The payrolling guidance was updated on 5 November 2026 to confirm that living accommodation and beneficial loans can now be payrolled, so older copy saying those two benefits cannot be payrolled is out of date. Class 1A National Insurance is charged at the employer rate of 15% for 2026/27. UK-wide, so valid for Birmingham/West Midlands and Romanian-speaking audiences across the UK. The deadlines page shows a visible last-updated of 10 January 2025 with page metadata of 9 November 2026; it loads and is live.",
+  "notes": "recheck_after set to 2027-07-01 for the 6 July deadline. Mandatory payrolling of benefits in kind starts 6 April 2027, so content published for the 2026/27 year should flag that this is the last year of voluntary payrolling and that employers wanting to payroll in 2027/28 need to be ready. The payrolling guidance was updated on 5 November 2026 to confirm that living accommodation and beneficial loans can now be payrolled, so older copy saying those two benefits cannot be payrolled is out of date. Class 1A National Insurance is charged at the employer rate of 15% for 2026/27. UK-wide, so valid for Birmingham/West Midlands and Romanian-speaking audiences across the UK. The deadlines page shows a visible last-updated of 10 January 2025 with page metadata of 9 November 2026; it loads and is live. CORRECTED 14 December 2026 - this was the one materially misleading entry found in the oldest-verified sweep. The 6 April 2027 figure said mandatory payrolling of benefits in kind starts then, without qualification. It is PHASED: from 6 April 2027 only company cars and car fuel, company vans and van fuel, and medical insurance; all other benefits except beneficial loans and living accommodation from 6 April 2028. Source: HMRC guidance 'Prepare for mandatory payrolling of benefits in kind', published 9 November 2026, read live 14 December 2026, corroborated in HMRC's interim guidance and legislation manual (reporting requirements, updated 9 December 2026). Recheck pulled from 1 July 2027 to 15 February 2027: this subject moved three times in the last five weeks and the April 2027 start falls inside the old window, so a July recheck would have shipped a wrong claim through the whole spring season.",
   "used": []
  },
  {
@@ -2411,7 +2423,7 @@
  },
  {
   "id": "universal-credit-standard-allowance",
-  "verified": "2026-11-14",
+  "verified": "2026-12-14",
   "recheck_after": "2027-04-06",
   "brands": [
    "en",
@@ -2425,31 +2437,31 @@
     "value": "£338.58 a month",
     "what": "standard allowance, single and under 25, 2026/27",
     "source": "https://www.gov.uk/universal-credit/what-youll-get",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "£424.90 a month",
     "what": "standard allowance, single and 25 or over, 2026/27",
     "source": "https://www.gov.uk/universal-credit/what-youll-get",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "£528.34 a month (for you both)",
     "what": "standard allowance, couple both under 25, 2026/27",
     "source": "https://www.gov.uk/universal-credit/what-youll-get",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "£666.97 a month (for you both)",
     "what": "standard allowance, couple where either is 25 or over, 2026/27",
     "source": "https://www.gov.uk/universal-credit/what-youll-get",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "£338.58 / £424.90 / £528.34 / £666.97 a month",
     "what": "same four standard allowance rates in the DWP benefit and pension rates 2026 to 2027 table",
     "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -2460,7 +2472,7 @@
    "automatic": false,
    "how_to_claim": "Must be claimed - the main route is an online Universal Credit account on GOV.UK, and existing claimants sign in to the same account."
   },
-  "notes": "Northern Ireland: Universal Credit is a separate Northern Ireland scheme - the GOV.UK guide explicitly sends NI residents to 'Universal Credit in Northern Ireland', so the figures above should not be presented as NI figures. Scotland: covered by the GOV.UK scheme (Scotland has its own disability benefits, which feed into UC elements, but the standard allowance is the same).",
+  "notes": "Northern Ireland: Universal Credit is a separate Northern Ireland scheme - the GOV.UK guide explicitly sends NI residents to 'Universal Credit in Northern Ireland', so the figures above should not be presented as NI figures. Scotland: covered by the GOV.UK scheme (Scotland has its own disability benefits, which feed into UC elements, but the standard allowance is the same). RE-VERIFIED LIVE 14 December 2026: all four monthly standard allowances confirmed verbatim against the gov.uk table and cross-checked against the DWP rate table. The 2026/27 figures are in force under the Social Security Benefits Up-rating Order 2026, SI 2026 No. 148, and no 2027 Order has been made yet. Proposed from April 2027, not in force: £353.87, £443.21, £551.11, £695.71.",
   "used": []
  },
  {
@@ -2531,7 +2543,7 @@
  },
  {
   "id": "carers-allowance",
-  "verified": "2026-11-14",
+  "verified": "2026-12-14",
   "recheck_after": "2027-04-06",
   "brands": [
    "en",
@@ -2545,31 +2557,31 @@
     "value": "£86.45 a week",
     "what": "Carer's Allowance weekly rate 2026/27",
     "source": "https://www.gov.uk/carers-allowance",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "£86.45 a week",
     "what": "same Carer's Allowance rate in the DWP benefit and pension rates 2026 to 2027 table",
     "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "£204 a week or less",
     "what": "earnings limit 2026/27 - earnings after tax, National Insurance and allowable expenses",
     "source": "https://www.gov.uk/carers-allowance/eligibility",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "£204.00 a week",
     "what": "same Carer's Allowance earnings limit in the DWP benefit and pension rates 2026 to 2027 table",
     "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    },
    {
     "value": "at least 35 hours a week",
     "what": "minimum caring hours test - GOV.UK: 'You need to spend at least 35 hours a week caring for someone'",
     "source": "https://www.gov.uk/carers-allowance/eligibility",
-    "read": "2026-11-14"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -2580,7 +2592,7 @@
    "automatic": false,
    "how_to_claim": "Must be claimed - apply online on GOV.UK or by post using form DS700. GOV.UK warns that Carer's Allowance can affect the other benefits both the carer and the person being cared for receive."
   },
-  "notes": "Scotland: Carer's Allowance has been replaced for Scottish residents by Carer Support Payment, delivered by Social Security Scotland - GOV.UK states directly that if you live in Scotland you need to apply for Carer Support Payment instead, so the £86.45 figure must not be presented to a Scottish audience as Carer's Allowance. Northern Ireland: runs its own social security system and its own Carer's Allowance via nidirect.gov.uk; the GOV.UK guide does not mention Northern Ireland at all, so NI rates were not verified here and must not be assumed to match. The earnings limit applies after tax, National Insurance and allowable expenses (which include 50% of pension contributions), not gross pay.",
+  "notes": "Scotland: Carer's Allowance has been replaced for Scottish residents by Carer Support Payment, delivered by Social Security Scotland - GOV.UK states directly that if you live in Scotland you need to apply for Carer Support Payment instead, so the £86.45 figure must not be presented to a Scottish audience as Carer's Allowance. Northern Ireland: runs its own social security system and its own Carer's Allowance via nidirect.gov.uk; the GOV.UK guide does not mention Northern Ireland at all, so NI rates were not verified here and must not be assumed to match. The earnings limit applies after tax, National Insurance and allowable expenses (which include 50% of pension contributions), not gross pay. RE-VERIFIED LIVE 14 December 2026: £86.45 weekly rate, £204 earnings limit and the 35-hour test all confirmed verbatim, and every exclusion confirmed including the State Pension overlap and the Scotland exclusion (Carer Support Payment instead). Two refinements available, neither an error: the live page adds that where State Pension is MORE than £86.45 a week no Carer's Allowance is paid but Pension Credit payments increase instead; and the cared-for person's qualifying benefit list now includes Scottish Adult Disability Living Allowance and Pension Age Disability Payment. Proposed from April 2027, not in force: rate £89.50, earnings limit £212.00.",
   "used": []
  },
  {
@@ -4655,8 +4667,8 @@
  },
  {
   "id": "shared-parental-leave-and-pay-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-01-15",
   "brands": [
    "bham",
    "en",
@@ -4669,31 +4681,31 @@
     "value": "£194.32",
     "what": "Statutory Shared Parental Pay weekly rate 2026-27, or 90% of average weekly earnings, whichever is lower",
     "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£129",
     "what": "Lower earnings limit per week 2026-27 - average weekly earnings must be at least this in the relevant period (usually the 8 weeks to the qualifying week) to get ShPP",
     "source": "https://www.gov.uk/government/publications/shared-parental-leave-and-pay-employers-technical-guide/shared-parental-leave-and-pay-employers-technical-guide-to-shared-parental-leave-and-pay-html-version",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "26 weeks",
     "what": "Continuity of employment test - continuous employment with the same employer up to and including the 15th week before the expected week of birth (or the week of matching for adoption)",
     "source": "https://www.gov.uk/government/publications/shared-parental-leave-and-pay-employers-technical-guide/shared-parental-leave-and-pay-employers-technical-guide-to-shared-parental-leave-and-pay-html-version",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
-    "value": "£30 a week in 13 of 66 weeks (£390 total)",
+    "value": "£30 a week in 13 of those 26 weeks (£390 total)",
     "what": "Employment and earnings test applied to the OTHER parent - 26 weeks' work (not necessarily consecutive) in the 66 weeks before the expected week of birth, averaging at least £30 a week in 13 of them",
     "source": "https://www.gov.uk/government/publications/shared-parental-leave-and-pay-employers-technical-guide/shared-parental-leave-and-pay-employers-technical-guide-to-shared-parental-leave-and-pay-html-version",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "50 weeks leave / 37 weeks pay",
     "what": "Maximum SPL and ShPP available, because the mother must take 2 weeks of maternity leave and 2 weeks of maternity pay; rises to 52/39 weeks if the mother dies",
     "source": "https://www.gov.uk/government/publications/shared-parental-leave-and-pay-employers-technical-guide/shared-parental-leave-and-pay-employers-technical-guide-to-shared-parental-leave-and-pay-html-version",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -4704,13 +4716,13 @@
    "automatic": false,
    "how_to_claim": "Employee gives the employer at least 8 weeks' written notice of entitlement plus a declaration that the partner meets the employment and earnings test, then books leave in up to 3 separate blocks. Employer pays ShPP through payroll and reclaims it from HMRC."
   },
-  "notes": "Commonly confused with Statutory Parental Leave (the separate 18 weeks of unpaid parental leave) and with the old Additional Paternity Leave that SPL replaced. SPL is not an extra entitlement on top of maternity leave - it converts the mother's untaken maternity leave and pay, so the pot is 52 weeks minus leave already taken and 39 weeks minus SMP/Maternity Allowance already taken. The employer is not required to verify the other parent's declaration. Nation difference: the scheme sits in Great Britain employment legislation; Northern Ireland runs a parallel scheme under its own rules, so a Birmingham employer with a Belfast-based employee must check NI guidance separately.",
+  "notes": "Commonly confused with Statutory Parental Leave (the separate 18 weeks of unpaid parental leave) and with the old Additional Paternity Leave that SPL replaced. SPL is not an extra entitlement on top of maternity leave - it converts the mother's untaken maternity leave and pay, so the pot is 52 weeks minus leave already taken and 39 weeks minus SMP/Maternity Allowance already taken. The employer is not required to verify the other parent's declaration. Nation difference: the scheme sits in Great Britain employment legislation; Northern Ireland runs a parallel scheme under its own rules, so a Birmingham employer with a Belfast-based employee must check NI guidance separately. CORRECTED 14 December 2026: the employment and earnings test figure read '13 of 66 weeks'. The employers' technical guide (updated 17 September 2026) says the 13 weeks are drawn from the 26 qualifying weeks, not from the 66-week window: the other parent must have worked 26 weeks within the 66 weeks before the expected week of birth, and have averaged at least £30 a week in 13 of those 26 weeks. The 'what' field was already correct; only the value string was misleading. Re-verified live 14 December 2026.",
   "used": []
  },
  {
   "id": "statutory-adoption-pay-and-leave-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-01-15",
   "brands": [
    "bham",
    "en",
@@ -4723,25 +4735,37 @@
     "value": "90% of average weekly earnings",
     "what": "Statutory Adoption Pay for the first 6 weeks, with no cap",
     "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£194.32",
     "what": "Statutory Adoption Pay weekly rate for the remaining weeks 2026-27, or 90% of average weekly earnings, whichever is lower",
     "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£129",
     "what": "Minimum average weekly earnings over the 8-week relevant period to qualify for Statutory Adoption Pay (the 2026-27 lower earnings limit)",
     "source": "https://www.gov.uk/employers-adoption-pay-leave/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "26 weeks",
     "what": "Continuous employment required with the same employer, up to any day in the week the employee was matched with a child, to qualify for Statutory Adoption Pay",
     "source": "https://www.gov.uk/employers-adoption-pay-leave/eligibility",
     "read": "2026-11-15"
+   },
+   {
+    "value": "109%",
+    "what": "Proportion of Statutory Adoption Pay an employer can reclaim from HMRC where it qualifies for Small Employers' Relief (92% otherwise). Promoted from how_to_claim prose into figures so it carries its own source and read date.",
+    "source": "https://www.gov.uk/recover-statutory-payments",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "£45,000",
+    "what": "Total Class 1 National Insurance for the previous tax year at or below which an employer qualifies for Small Employers' Relief; above it the reclaim is 92%",
+    "source": "https://www.gov.uk/recover-statutory-payments",
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -4750,15 +4774,15 @@
    "excluded": "Special guardians and kinship carers get neither adoption leave nor adoption pay. Anyone adopting a stepchild or another family member is excluded. Anyone adopting privately - for example without permission from a UK authority or adoption agency - is excluded. Anyone not classed as an employee is excluded from adoption leave. Employees with under 26 weeks' continuous service at the matching week are excluded from Statutory Adoption Pay (though leave is still available). Employees averaging under £129 a week are excluded from the pay. Employees who do not give correct notice or supply proof of adoption when asked are excluded. Agency workers, directors and educational workers are subject to different entitlement rules on gov.uk rather than a clean exclusion, so check those separately.",
    "from_when": "Current rates apply from 6 April 2026 for tax year 2026-27.",
    "automatic": false,
-   "how_to_claim": "Employee gives the employer notice within 7 days of being matched and supplies a matching certificate (or form SC6 for an overseas adoption with a partner). Employer pays SAP through payroll and reclaims 92% from HMRC, or 103% with Small Employers' Relief."
+   "how_to_claim": "Employee gives the employer notice within 7 days of being matched and supplies a matching certificate (or form SC6 for an overseas adoption with a partner). Employer pays SAP through payroll and reclaims 92% from HMRC, or 109% with Small Employers' Relief. Small Employers' Relief applies where the employer's total Class 1 National Insurance for the previous tax year was £45,000 or lower; above £45,000 the reclaim is 92%."
   },
-  "notes": "Statutory Adoption Leave runs up to 52 weeks (26 weeks Ordinary plus 26 weeks Additional) and Statutory Adoption Pay runs up to 39 weeks; those durations are stated in the gov.uk employer guide but are structural rather than annually uprated figures, so they sit here in notes rather than in the verified figures list. Only ONE member of an adopting couple can take adoption leave - the other may qualify for paternity leave and pay instead, which is why form SC6 exists. Commonly confused with foster care: fostering alone carries no adoption leave, although 'fostering for adoption' and concurrent planning placements can qualify. Also commonly confused with Statutory Maternity Pay - the first 6 weeks at 90% with no cap mirrors SMP, which is why payroll staff often mis-key the two. WARNING for the content bank: a stale HMRC mirror of this guide at hmrc.gov.uk/employers-adoption-pay-leave/print is still serving the 2024-25 rate of £184.03. Do not use that page; the current rate is £194.32.",
+  "notes": "Statutory Adoption Leave runs up to 52 weeks (26 weeks Ordinary plus 26 weeks Additional) and Statutory Adoption Pay runs up to 39 weeks; those durations are stated in the gov.uk employer guide but are structural rather than annually uprated figures, so they sit here in notes rather than in the verified figures list. Only ONE member of an adopting couple can take adoption leave - the other may qualify for paternity leave and pay instead, which is why form SC6 exists. Commonly confused with foster care: fostering alone carries no adoption leave, although 'fostering for adoption' and concurrent planning placements can qualify. Also commonly confused with Statutory Maternity Pay - the first 6 weeks at 90% with no cap mirrors SMP, which is why payroll staff often mis-key the two. WARNING for the content bank: a stale HMRC mirror of this guide at hmrc.gov.uk/employers-adoption-pay-leave/print is still serving the 2024-25 rate of £184.03. Do not use that page; the current rate is £194.32. CORRECTED 14 December 2026: this entry carried 103% as the Small Employers' Relief reclaim rate. The correct figure is 109%, read live at https://www.gov.uk/recover-statutory-payments on 14 December 2026 and corroborated on the employer rates page, which moved on 1 December 2026 - after this entry was banked on 15 November with a recheck date of 6 April 2027. The 92%/109% pair and the £45,000 Class 1 threshold are now in figures with their own source and read date. The same relief applies to ShPP, SPP and SPBP, so any sibling entry still quoting 103% is wrong.",
   "used": []
  },
  {
   "id": "parental-bereavement-leave-and-pay-jacks-law-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-01-15",
   "brands": [
    "bham",
    "en",
@@ -4771,47 +4795,47 @@
     "value": "£194.32",
     "what": "Statutory Parental Bereavement Pay weekly rate 2026-27, or 90% of average weekly earnings, whichever is lower",
     "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "2 weeks",
     "what": "Parental Bereavement Leave per child who died or was stillborn - can be taken as 2 consecutive weeks, 2 separate single weeks, or just one week",
     "source": "https://www.gov.uk/employers-parental-bereavement-pay-leave",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "56 weeks",
     "what": "Window from the date of death or stillbirth within which the leave must be finished",
     "source": "https://www.gov.uk/employers-parental-bereavement-pay-leave",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "26 weeks",
     "what": "Continuous employment required up to the end of the relevant week (the Saturday-ending week before the week of death or stillbirth) to qualify for Statutory Parental Bereavement Pay",
     "source": "https://gov.uk/employers-parental-bereavement-pay-leave/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£129",
     "what": "Minimum average gross weekly earnings to qualify for Statutory Parental Bereavement Pay (the 2026-27 lower earnings limit)",
     "source": "https://gov.uk/employers-parental-bereavement-pay-leave/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
    "nation": "Now effectively UK-wide, but by two different routes and on two different dates. Great Britain (England, Scotland, Wales): already in force. Northern Ireland: eligibility applies to bereavements on or after 6 April 2026, and the Northern Ireland rules are explicitly different - they also cover MISCARRIAGE, which the Great Britain scheme does not.",
-   "who": "An employee who had a child die under the age of 18, or a stillbirth after 24 weeks of pregnancy. Covers biological, adoptive and surrogacy parents and their partners. Also covers non-parents with day-to-day care responsibility where the child lived with them for 4 continuous weeks ending on the date of death. Adoptive parents qualify after the adoption order, or before it where the child was placed and the placement was not disrupted. Surrogacy parents qualify after a parental order, or before it where they applied or intended to apply within 6 months of birth. LEAVE is available from day one with no service requirement; PAY needs 26 weeks' continuous service, still being employed on the day the child died, and average earnings of at least £129 gross a week.",
+   "who": "An employee who had a child die under the age of 18, or a stillbirth after 24 weeks of pregnancy. Covers biological, adoptive and surrogacy parents and their partners. Also covers non-parents with day-to-day care responsibility where the child lived with them for 4 continuous weeks ending on the date of death. Adoptive parents qualify after the adoption order, or before it where the child was placed and the placement was not disrupted. Surrogacy parents qualify after a parental order, or before it where they applied or intended to apply within 6 months of birth. LEAVE is available from day one with no service requirement; PAY needs 26 weeks' continuous service, still being employed on the day the child died, and average earnings of at least £129 gross a week. SCOPE ADDITION: the Northern Ireland miscarriage limb also covers someone 'closely connected' to the woman who had the miscarriage, which widens the NI audience.",
    "excluded": "Biological parents are excluded after an adoption order or parental order has transferred parenthood, unless a contact order was in place after the adoption. Non-parents are excluded if the child did not live with them for 4 continuous weeks ending on the date of death, or if they lacked day-to-day care responsibility. Paid carers are excluded, unless they were a foster parent paid a fee or allowance by a local council, were reimbursed care-related expenses, or received payments under a will or trust for the child's care. Anyone is excluded where a parent or a person with parental responsibility was also living in the household. Anyone not classed as an employee is excluded from the leave. Employees with under 26 weeks' continuous employment are excluded from the pay (leave still applies). Employees who leave before the day of the death are excluded from the pay. Employees averaging under £129 gross a week are excluded from the pay. Anyone who does not give correct notice is excluded from both. Bereavements before 6 April 2026 in Northern Ireland are excluded.",
    "from_when": "Great Britain: already in force for current bereavements. Northern Ireland: bereavements on or after 6 April 2026. Current pay rate applies from 6 April 2026 for 2026-27.",
    "automatic": false,
    "how_to_claim": "Employee notifies the employer (notice can be informal and the window is generous given the 56-week period). Employer pays SPBP through payroll and reclaims it from HMRC like other statutory parental payments."
   },
-  "notes": "The Great Britain commencement date usually quoted for Jack's Law is 6 April 2020, but gov.uk did not state that date on the pages read, so it is NOT treated as verified here - the verified date is the Northern Ireland start of 6 April 2026. The biggest nation trap: Northern Ireland's version covers miscarriage as well as stillbirth after 24 weeks and death of a child under 18, so a post written for a Great Britain audience understates the Northern Ireland right. The leave is unusually flexible compared with other statutory leave - two non-consecutive single weeks are allowed, and a separate 2 weeks applies for EACH child in a multiple bereavement. Commonly confused with the ordinary right to time off for dependants (unpaid, emergency, no fixed length) and with compassionate leave, which is contractual and has no statutory floor. Note also the separate Statutory Bereaved Partner's Paternity Leave, which is a different entitlement.",
+  "notes": "The Great Britain commencement date usually quoted for Jack's Law is 6 April 2020, but gov.uk did not state that date on the pages read, so it is NOT treated as verified here - the verified date is the Northern Ireland start of 6 April 2026. The biggest nation trap: Northern Ireland's version covers miscarriage as well as stillbirth after 24 weeks and death of a child under 18, so a post written for a Great Britain audience understates the Northern Ireland right. The leave is unusually flexible compared with other statutory leave - two non-consecutive single weeks are allowed, and a separate 2 weeks applies for EACH child in a multiple bereavement. Commonly confused with the ordinary right to time off for dependants (unpaid, emergency, no fixed length) and with compassionate leave, which is contractual and has no statutory floor. Note also the separate Statutory Bereaved Partner's Paternity Leave, which is a different entitlement. RE-VERIFIED LIVE 14 December 2026: £194.32, 2 weeks per child, the 56-week window, 26 weeks' continuity and £129 all confirmed verbatim. GAP CLOSED - the previous caveat that the 6 April 2020 GB commencement was 'NOT treated as verified' is removed: the Parental Bereavement Leave Regulations 2020, SI 2020/249 reg 2, read live today, states 'These Regulations apply in respect of children who die on or after 6th April 2020'. MATERIAL 2027 ITEM, in force 2027 and not now: a day-one unpaid right to 2 weeks' bereavement leave including all types of pregnancy loss before 24 weeks is due to come into force in April 2027 (gov.uk factsheet updated 25 November 2026). From April 2027 this entry's central nation hook - that NI covers miscarriage and GB does not - stops being the differentiator.",
   "used": []
  },
  {
   "id": "neonatal-care-leave-and-pay-2026-27",
-  "verified": "2026-11-15",
+  "verified": "2026-12-14",
   "recheck_after": "2027-04-06",
   "brands": [
    "bham",
@@ -4825,31 +4849,31 @@
     "value": "£194.32",
     "what": "Statutory Neonatal Care Pay weekly rate 2026-27, or 90% of average weekly earnings, whichever is lower",
     "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "12 weeks",
     "what": "Maximum Neonatal Care Leave and Statutory Neonatal Care Pay (one week for each week the baby spends in neonatal care, after the first 7 days)",
     "source": "https://www.gov.uk/employers-neonatal-care-pay-leave/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "7 days or more in a row",
     "what": "Minimum unbroken period the baby must spend in neonatal care before the entitlement is triggered",
     "source": "https://www.gov.uk/employers-neonatal-care-pay-leave/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "26 weeks",
     "what": "Continuous employment required up to the end of the relevant qualifying week to get Statutory Neonatal Care Pay",
     "source": "https://www.gov.uk/employers-neonatal-care-pay-leave/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£129",
     "what": "Minimum average weekly earnings before tax over the 8-week relevant period to qualify for Statutory Neonatal Care Pay (the 2026-27 lower earnings limit)",
     "source": "https://www.gov.uk/employers-neonatal-care-pay-leave/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -4860,13 +4884,13 @@
    "automatic": false,
    "how_to_claim": "Employee gives the employer notice; notice requirements are relaxed for leave taken while the baby is still in neonatal care (Tier 1) and stricter for leave taken afterwards (Tier 2). Employer pays SNCP through payroll and reclaims it from HMRC."
   },
-  "notes": "This is the newest of the family leave entitlements and the one clients get wrong most often. It sits ON TOP of maternity, paternity, adoption and shared parental leave - it does not replace or reduce them, and it is the only family leave that can be taken at the very end of a 52-week maternity period. The 7-day trigger is 7 days IN A ROW, and the entitlement is one week of leave per week in care, capped at 12 weeks. Leave is a day-one right but pay is not, so a short-service employee can be entitled to 12 weeks off with no statutory pay - a cashflow point worth flagging to employers. Northern Ireland position is the gap to watch: do not assert a Northern Ireland entitlement from the Great Britain guidance. There is also a detailed employers' technical guide published on gov.uk for complex cases.",
+  "notes": "This is the newest of the family leave entitlements and the one clients get wrong most often. It sits ON TOP of maternity, paternity, adoption and shared parental leave - it does not replace or reduce them, and it is the only family leave that can be taken at the very end of a 52-week maternity period. The 7-day trigger is 7 days IN A ROW, and the entitlement is one week of leave per week in care, capped at 12 weeks. Leave is a day-one right but pay is not, so a short-service employee can be entitled to 12 weeks off with no statutory pay - a cashflow point worth flagging to employers. Northern Ireland position is the gap to watch: do not assert a Northern Ireland entitlement from the Great Britain guidance. There is also a detailed employers' technical guide published on gov.uk for complex cases. RE-VERIFIED LIVE 14 December 2026: 12 weeks, the 6 April 2025 birth date, the 7-consecutive-day care test, 26 weeks' continuity, £129 and £194.32 all confirmed verbatim. TWO figures change on 6 April 2027, not one: the pay rate (proposed £201.11) and the earnings floor (proposed £133.00), because the £129 is the lower earnings limit and moves with the employer thresholds. On Northern Ireland the entry's caution is sound and was checked rather than assumed: the NI Department for the Economy's consultation on introducing neonatal care leave and pay is dated 4 July 2024 and still sits under Consultations. Stated honestly - no evidence of an NI right in force, which is not the same as proof there is none.",
   "used": []
  },
  {
   "id": "carers-leave-unpaid-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-06-30",
   "brands": [
    "bham",
    "en",
@@ -4879,31 +4903,31 @@
     "value": "1 week per 12 months",
     "what": "Unpaid Carer's Leave entitlement - a 'week' means the number of hours the employee usually works over 7 days, so a 3-day-a-week employee gets 3 days",
     "source": "https://www.gov.uk/carers-leave",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£0 (unpaid)",
     "what": "Carer's Leave carries no statutory pay - it is wholly unpaid unless the employer chooses to pay contractually",
     "source": "https://www.gov.uk/carers-leave",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "More than 3 months",
     "what": "The dependant's expected care need - a physical or mental illness or injury expected to require care for more than 3 months, or a disability under the Equality Act 2010, or care needs due to old age",
     "source": "https://www.gov.uk/carers-leave",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "3 days' notice, or twice the leave length",
     "what": "Notice required - at least 3 days for a half day or one day, and at least twice the length of the leave where more than one day is taken",
     "source": "https://www.gov.uk/carers-leave",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "6 April 2024",
     "what": "Date the Carer's Leave Regulations 2024 came into force",
     "source": "https://www.legislation.gov.uk/uksi/2024/251/regulation/1/made/data.html",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -4914,7 +4938,7 @@
    "automatic": false,
    "how_to_claim": "Employee requests the leave from the employer with the required notice. The request does not have to be in writing and NO evidence of the care need may be required. The employer cannot refuse the request outright but may postpone it where the absence would cause serious disruption, in which case the employer must agree a new date within one month of the date requested and give the reason and the new date in writing within 7 days of the original request and before the leave was due to start."
   },
-  "notes": "The two things clients get wrong: it is UNPAID, and it is a day-one right with no service qualification. Employers cannot demand proof of the dependant's condition and cannot refuse outright - only postpone, and only on the serious-disruption test with a written reason inside 7 days. Commonly confused with the separate statutory right to reasonable unpaid time off for DEPENDANTS, which covers emergencies and unexpected disruption, needs no notice and has no annual cap - an employee can use both. Also commonly confused with Carer's Allowance, which is a DWP benefit paid to the carer and has nothing to do with the employer or payroll. Nation difference is the sharpest of all eight subjects: a Birmingham employer with staff in Northern Ireland must not assume the right travels, because it does not. For irregular-hours employees, calculate the 'week' by adding up hours worked in the previous 12 months and dividing by 52 (or by the weeks since they started, if under a year), and use expected weekly hours in the first week.",
+  "notes": "The two things clients get wrong: it is UNPAID, and it is a day-one right with no service qualification. Employers cannot demand proof of the dependant's condition and cannot refuse outright - only postpone, and only on the serious-disruption test with a written reason inside 7 days. Commonly confused with the separate statutory right to reasonable unpaid time off for DEPENDANTS, which covers emergencies and unexpected disruption, needs no notice and has no annual cap - an employee can use both. Also commonly confused with Carer's Allowance, which is a DWP benefit paid to the carer and has nothing to do with the employer or payroll. Nation difference is the sharpest of all eight subjects: a Birmingham employer with staff in Northern Ireland must not assume the right travels, because it does not. For irregular-hours employees, calculate the 'week' by adding up hours worked in the previous 12 months and dividing by 52 (or by the weeks since they started, if under a year), and use expected weekly hours in the first week. RE-VERIFIED LIVE 14 December 2026: every figure confirmed verbatim, and the Northern Ireland exclusion confirmed directly at legislation.gov.uk - the Carer's Leave Regulations 2024 state 'The Regulations extend to England and Wales and Scotland'. That is statutory confirmation of the sharpest exclusion in this entry. NOTHING CHANGES IN APRIL 2027: carer's leave appears nowhere on the Employment Rights Act timeline update of 2 December 2026. A review is open but has not reported - a public consultation on employment rights for unpaid carers launched June 2026 with options including paid leave, no outcome, no legislation, no date. Safe to say 'under review'; not safe to imply change. Recheck moved from 6 April to 30 June 2027 because nothing here is tax-year-linked - the figures come from 2024 regulations and the real trigger is the consultation response. Adjacent and worth one line in copy: employers with 250+ employees in Great Britain face a work-and-care action plan duty from spring 2027, subject to legislation.",
   "used": []
  },
  {
@@ -5447,7 +5471,7 @@
  },
  {
   "id": "register-of-overseas-entities-registration-and-annual-update",
-  "verified": "2026-11-15",
+  "verified": "2026-12-14",
   "recheck_after": "2027-06-01",
   "brands": [
    "en",
@@ -5461,79 +5485,79 @@
     "value": "£250",
     "what": "fee to register an overseas entity - digital (refunded if the application is rejected)",
     "source": "https://www.gov.uk/guidance/register-an-overseas-entity",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£528",
     "what": "fee to register an overseas entity - paper",
     "source": "https://changestoukcompanylaw.campaign.gov.uk/changes-to-companies-house-fees/",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£134",
     "what": "fee to file an overseas entity update statement - digital",
     "source": "https://www.gov.uk/guidance/file-an-overseas-entity-update-statement",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£268",
     "what": "fee to file an overseas entity update statement - paper",
     "source": "https://changestoukcompanylaw.campaign.gov.uk/changes-to-companies-house-fees/",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "14 days",
     "what": "time allowed from the statement date to file the update statement",
     "source": "https://www.gov.uk/guidance/file-an-overseas-entity-update-statement",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "every year",
     "what": "frequency of the update statement - due within a year of registration or of the last update statement",
     "source": "https://www.gov.uk/guidance/file-an-overseas-entity-update-statement",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "3 months",
     "what": "maximum period before the statement date within which a UK-regulated agent must have verified any changes",
     "source": "https://www.gov.uk/guidance/file-an-overseas-entity-update-statement",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "1 January 1999",
     "what": "England and Wales - property bought on or after this date brings the entity into scope",
     "source": "https://www.gov.uk/guidance/register-an-overseas-entity",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "8 December 2014",
     "what": "Scotland - property bought on or after this date brings the entity into scope",
     "source": "https://www.gov.uk/guidance/register-an-overseas-entity",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "5 September 2022",
     "what": "Northern Ireland - property bought on or after this date brings the entity into scope",
     "source": "https://www.gov.uk/guidance/register-an-overseas-entity",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "31 January 2023",
     "what": "deadline by which entities already owning qualifying UK property had to register",
     "source": "https://www.gov.uk/guidance/register-an-overseas-entity",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "more than 7 years",
     "what": "length of lease whose grant counts as a relevant disposition of land",
     "source": "https://assets.publishing.service.gov.uk/media/66a112bb0808eaf43b50d686/guidance-for-the-registration-of-overseas-entities-on-the-uk-register-of-overseas-entitiesa076e53de837abb0d8166a935a001dda6a1c19bb33a6cbf0ba329c399b840421.pdf",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "28 February 2022",
     "what": "entities that disposed of UK property or land after this date must also register and give disposal details",
     "source": "https://www.gov.uk/guidance/register-an-overseas-entity",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -5544,7 +5568,7 @@
    "automatic": false,
    "how_to_claim": "Register online with Companies House, paying £250, and give details of the entity and its registrable beneficial owners or managing officers; the information must be verified by a UK-regulated agent. You then receive an overseas entity ID, which the land registries require before the entity can be registered as owner or make a disposition. Every year the entity files an update statement - online, £134, within 14 days of its statement date - reviewing everything on the register and updating anything that has changed, with any changes verified by a UK-regulated agent no more than 3 months before the statement date. The online update service is not currently available where any beneficial owner or managing officer has protected personal information at Companies House, or is awaiting the result of such an application."
   },
-  "notes": "UK-wide but with three different start dates, which is the main national difference: England and Wales reach back to 1 January 1999, Scotland to 8 December 2014, and Northern Ireland only to 5 September 2022, so the same entity can be in scope for one nation's land and not another's. Scotland also has its own 'qualifying registrable deeds'. The update statement must be filed even if nothing has changed - it is a confirmation that the register is correct, not a change filing, and this is the single most commonly missed point. Missing it is a criminal offence that can be prosecuted or fined, the overseas entity ID becomes invalid so the entity cannot buy, sell, transfer, lease or charge UK property or land, and a note that the statement has not been filed is added to the public record. Not complying with the Act generally can mean a fine, a prison sentence, or both. Commonly confused: the Register of Overseas Entities is a separate register from the Companies House register of companies, and an overseas company with a UK establishment registered at Companies House is a different thing again; the overseas entity update statement is not the company confirmation statement and has its own date and its own fee; and the beneficial owner test borrows the PSC conditions but the two registers are not interchangeable - an overseas entity does not keep a PSC register.",
+  "notes": "UK-wide but with three different start dates, which is the main national difference: England and Wales reach back to 1 January 1999, Scotland to 8 December 2014, and Northern Ireland only to 5 September 2022, so the same entity can be in scope for one nation's land and not another's. Scotland also has its own 'qualifying registrable deeds'. The update statement must be filed even if nothing has changed - it is a confirmation that the register is correct, not a change filing, and this is the single most commonly missed point. Missing it is a criminal offence that can be prosecuted or fined, the overseas entity ID becomes invalid so the entity cannot buy, sell, transfer, lease or charge UK property or land, and a note that the statement has not been filed is added to the public record. Not complying with the Act generally can mean a fine, a prison sentence, or both. Commonly confused: the Register of Overseas Entities is a separate register from the Companies House register of companies, and an overseas company with a UK establishment registered at Companies House is a different thing again; the overseas entity update statement is not the company confirmation statement and has its own date and its own fee; and the beneficial owner test borrows the PSC conditions but the two registers are not interchangeable - an overseas entity does not keep a PSC register. RE-VERIFIED LIVE 14 December 2026: all four Companies House fees confirmed on the gov.uk fees page itself (registration £250 online / £528 paper, annual update £134 / £268), along with the 14-day filing window, the annual duty, the 3-month verification window and the nation dates. The paper fees were previously cited to the changestoukcompanylaw campaign site and are now confirmed on gov.uk, a better citation. WATCH-POINT ANSWERED - ECCTA has NOT changed the annual update or the verification duty since this was banked: verification is still by a UK-regulated agent under the Money Laundering Regulations 2017 within 3 months, and is NOT the ECCTA individual identity-verification regime; the ECCTA transition plan mentions ROE once and only for trust-information access from 31 August 2025; SI 2026/778 (in force 9 July 2026) touches only protection-of-information applications. GAP, not an error: the notes say only 'fine, a prison sentence, or both' with no amounts. Companies House publishes civil penalty bands of £10,000 low / £20,000 medium / £50,000 high, set by council tax band with rateable-value and house-price-index fallbacks (parking space alone £10,000, garage or unit £20,000, land £20,000 per parcel, airspace £10,000, £20,000 where no data). Adding those would strengthen the post; nothing banked is wrong. The 'more than 7 years' lease figure was not re-verified - it sits in a PDF whose asset URL appears to have moved.",
   "used": []
  },
  {
@@ -6076,8 +6100,8 @@
  },
  {
   "id": "vat-partial-exemption-de-minimis",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-06-01",
   "brands": [
    "en",
    "ola",
@@ -6090,43 +6114,43 @@
     "value": "£625 per month on average",
     "what": "VAT Notice 706 section 11.2 - the de minimis monetary limit for exempt input tax, applied as a monthly average over the tax period or longer period",
     "source": "https://www.gov.uk/guidance/partial-exemption-vat-notice-706",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "half (50%) of total input tax in the relevant period",
     "what": "VAT Notice 706 section 11.2 - the second limb of the de minimis test; section 11.6 confirms both conditions must be met to pass the de minimis test",
     "source": "https://www.gov.uk/guidance/partial-exemption-vat-notice-706",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "Simplified test one: total input tax no more than £625 per month on average AND exempt supplies no more than 50% of all supplies",
     "what": "VAT Notice 706 section 11.7 - the first simplified de minimis test",
     "source": "https://www.gov.uk/guidance/partial-exemption-vat-notice-706",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "Simplified test two: total input tax less input tax directly attributable to taxable supplies no more than £625 per month on average AND exempt supplies no more than 50% of all supplies",
     "what": "VAT Notice 706 section 11.7 - the second simplified de minimis test",
     "source": "https://www.gov.uk/guidance/partial-exemption-vat-notice-706",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "Regulations 105 and 106, VAT Regulations 1995",
     "what": "HMRC Partial Exemption Manual PE24500 - the legal basis for the de minimis limit, with regulation 106 providing for the de minimis limit itself",
     "source": "https://www.gov.uk/hmrc-internal-manuals/vat-partial-exemption-guidance/pe24500",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "Value of taxable supplies in the period excluding VAT / total value of supplies in the period excluding VAT x 100",
     "what": "VAT Notice 706 section 4.3 - the standard method formula giving the recoverable percentage of residual input tax",
     "source": "https://www.gov.uk/guidance/partial-exemption-vat-notice-706",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "12 calendar months",
     "what": "VAT Notice 706 section 12.2 - the length of the tax year, which is the normal longer period for the annual adjustment; section 12.1 confirms the input tax claimed in each tax period is provisional and is reviewed at the end of the longer period",
     "source": "https://www.gov.uk/guidance/partial-exemption-vat-notice-706",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -6137,7 +6161,7 @@
    "automatic": false,
    "how_to_claim": "Self-assessed on the VAT Return. Attribute input tax to taxable and to exempt supplies, apportion the residual input tax - under the standard method, taxable supplies excluding VAT divided by total supplies excluding VAT, times 100 (section 4.3) - then test the exempt input tax against the £625 monthly average and the 50% of total input tax limits, or use one of the simplified tests in section 11.7. If de minimis is passed, recover the exempt input tax as well. Recovery in each period is provisional: carry out the annual adjustment at the end of the longer period, normally the 12-month tax year (sections 12.1 to 12.3), and repay provisionally recovered exempt input tax if the annual test is failed (section 11.11)."
   },
-  "notes": "An annual figure is widely quoted for this limit, but GOV.UK Notice 706 section 11.2 and HMRC manual PE24500 both express the limit only as £625 per month on average, and neither page carries an annual or quarterly equivalent - I checked both and the figures £7,500 and £1,875 do not appear, so no annual figure is reported here. Naming differs between sources and is a common source of confusion: PE24500 sets out three tests, the first being the standard de minimis test in Notice 706 section 11.2 and the second and third corresponding to the two simplified tests in section 11.7. Notice 706 section 11.7 itself describes only test one and test two, with no test three. Separately, section 11.11 provides an annual de minimis test, which allows a business that was de minimis in its previous partial exemption year to treat itself as de minimis in the current year. Commonly confused with exemption itself (which is about the supply, not about input tax recovery) and with the registration threshold, and distinct from the Capital Goods Scheme in Notice 706/2, which runs alongside partial exemption for large capital items. See also PE63500 on the interaction with road fuel scale charges. No nation differences.",
+  "notes": "An annual figure is widely quoted for this limit, but GOV.UK Notice 706 section 11.2 and HMRC manual PE24500 both express the limit only as £625 per month on average, and neither page carries an annual or quarterly equivalent - I checked both and the figures £7,500 and £1,875 do not appear, so no annual figure is reported here. Naming differs between sources and is a common source of confusion: PE24500 sets out three tests, the first being the standard de minimis test in Notice 706 section 11.2 and the second and third corresponding to the two simplified tests in section 11.7. Notice 706 section 11.7 itself describes only test one and test two, with no test three. Separately, section 11.11 provides an annual de minimis test, which allows a business that was de minimis in its previous partial exemption year to treat itself as de minimis in the current year. Commonly confused with exemption itself (which is about the supply, not about input tax recovery) and with the registration threshold, and distinct from the Capital Goods Scheme in Notice 706/2, which runs alongside partial exemption for large capital items. See also PE63500 on the interaction with road fuel scale charges. No nation differences. RE-VERIFIED LIVE 14 December 2026: the £625-a-month-on-average and half-of-total-input-tax limits confirmed verbatim at VAT Notice 706 sections 11.2, 11.6 and 11.7, including the both-conditions-must-be-met point, and the manual was checked as well as the guidance - PE24500 confirms regulations 105 and 106 of the VAT Regulations 1995 as the legal basis and the three tests exactly as described. The 'no annual figure' finding holds: £7,500 and £1,875 appear in neither source. Notice 706 was last updated 16 December 2025, before this entry was banked, so nothing has moved. A live keyword scan of the Budget 2026 overview of tax legislation and rates for 'partial exemption', 'de minimis' and 'input tax' returned zero matches, so nothing is announced for April 2027. Recheck moved to 1 June 2027 - stable since 2011, nothing pending.",
   "used": []
  },
  {
@@ -6740,8 +6764,8 @@
  },
  {
   "id": "bereavement-support-payment-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-11-15",
   "brands": [
    "en",
    "ola"
@@ -6753,60 +6777,60 @@
     "value": "£3,500",
     "what": "Higher rate first (one-off) payment",
     "source": "https://www.gov.uk/bereavement-support-payment/what-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£350",
     "what": "Higher rate monthly payment, for up to 18 months",
     "source": "https://www.gov.uk/bereavement-support-payment/what-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£2,500",
     "what": "Standard (lower) rate first (one-off) payment",
     "source": "https://www.gov.uk/bereavement-support-payment/what-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£100",
     "what": "Standard (lower) rate monthly payment, for up to 18 months",
     "source": "https://www.gov.uk/bereavement-support-payment/what-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£3,500 + £350 / £2,500 + £100",
     "what": "Same 2026-27 rates confirmed in the DWP benefit and pension rates table (higher rate lump sum 3500.00, monthly 350.00; standard rate lump sum 2500.00, monthly 100.00)",
     "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "3 months",
     "what": "Claim within this of the death to get the one-off payment and all 18 monthly payments",
     "source": "https://www.gov.uk/bereavement-support-payment/what-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "12 months",
     "what": "Claim 3-12 months after death: one-off payment plus only some monthly payments; after 12 months the one-off payment is lost",
     "source": "https://www.gov.uk/bereavement-support-payment/what-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "21 months",
     "what": "Outer limit - claims more than 21 months after the death usually get nothing",
     "source": "https://www.gov.uk/bereavement-support-payment/what-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
    "nation": "United Kingdom",
    "who": "You were under State Pension age when your partner died, were living in the UK (or a country that pays UK bereavement benefits), and were married to them, in a civil partnership with them, or living with them as if married. Your partner must have paid Class 1 or Class 2 National Insurance in any one tax year since 6 April 1975, or have died because of a work accident or a work-caused disease. Higher rate if you were getting Child Benefit for a child living with you, had been told you were entitled to it, or were pregnant when they died; unmarried cohabiting partners qualify only on one of those three grounds, and at the higher rate.",
-   "excluded": "Anyone over State Pension age when their partner died; anyone in prison; unmarried cohabiting partners who were not getting (or entitled to) Child Benefit for a child living with them and were not pregnant; people living in a country that does not pay UK bereavement benefits; claims made more than 21 months after the death (unless the cause of death was only recently confirmed); deaths before 6 April 2017 (Widowed Parent's Allowance may apply instead).",
+   "excluded": "Anyone over State Pension age when their partner died; anyone in prison; unmarried cohabiting partners who were not getting (or entitled to) Child Benefit for a child living with them and were not pregnant; people living in a country that does not pay UK bereavement benefits; claims made more than 21 months after the death (unless the cause of death was only recently confirmed); deaths before 6 April 2017 (Widowed Parent's Allowance may apply instead). ONE CARVE-OUT the live page now carries: the bar on cohabiting partners who were not getting or entitled to Child Benefit and were not pregnant applies 'unless you're applying for a backdated payment'. Do not state that bar absolutely.",
    "from_when": "Rates shown are the 2026-27 rates. Payments start from the date of claim, with the amount cut by how late the claim is (see the 3 / 12 / 21 month figures).",
    "automatic": false,
    "how_to_claim": "You must claim it - contact the DWP Bereavement Service (in Northern Ireland, the Department for Communities Bereavement Service), or claim online or by post using form BSP1."
   },
-  "notes": "Not means-tested - earnings and savings do not affect it. The two rates have inconsistent names across official pages: gov.uk's 'What you'll get' page calls the £2,500 rate the 'lower rate', while the DWP rates table and nidirect both call it the 'standard rate'. Nations: this is a reserved benefit and the rates are identical across the UK - nidirect confirms the same £3,500/£350 and £2,500/£100 for Northern Ireland, administered by the Department for Communities rather than DWP. It has NOT been devolved to Social Security Scotland, so Scottish claimants use the DWP scheme. Commonly confused with: Widowed Parent's Allowance (for deaths before 6 April 2017), the old Bereavement Allowance and Bereavement Payment (both abolished), and Funeral Expenses Payment, which is a separate means-tested payment towards funeral costs. If you reach State Pension age within 18 months of the death you may get fewer monthly payments.",
+  "notes": "Not means-tested - earnings and savings do not affect it. The two rates have inconsistent names across official pages: gov.uk's 'What you'll get' page calls the £2,500 rate the 'lower rate', while the DWP rates table and nidirect both call it the 'standard rate'. Nations: this is a reserved benefit and the rates are identical across the UK - nidirect confirms the same £3,500/£350 and £2,500/£100 for Northern Ireland, administered by the Department for Communities rather than DWP. It has NOT been devolved to Social Security Scotland, so Scottish claimants use the DWP scheme. Commonly confused with: Widowed Parent's Allowance (for deaths before 6 April 2017), the old Bereavement Allowance and Bereavement Payment (both abolished), and Funeral Expenses Payment, which is a separate means-tested payment towards funeral costs. If you reach State Pension age within 18 months of the death you may get fewer monthly payments. RE-VERIFIED LIVE 14 December 2026: all eight figures and the 3/12/21-month claim clock confirmed verbatim. RECHECK DELIBERATELY PUSHED to 15 November 2027 BECAUSE THE RATES ARE CONFIRMED FROZEN: the published 2027/28 proposed table shows every BSP line unchanged (£2,500, £100, £3,500, £350) - BSP has no CPI link. THE REASON IS RECORDED ON PURPOSE so the next sweep re-tests the premise rather than inheriting it: a frozen figure invites a long recheck, and a later fiscal event can unfreeze it unnoticed. That is exactly the shape of the 18-month staleness incident of 13 December 2026. For contrast, Widowed Parent's Allowance in the same table does move, 156.65 to 162.15.",
   "used": []
  },
  {
@@ -6859,8 +6883,8 @@
  },
  {
   "id": "funeral-expenses-payment-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-12-01",
   "brands": [
    "bham"
   ],
@@ -6871,25 +6895,25 @@
     "value": "£1,000",
     "what": "Cap on 'other funeral expenses' - funeral director's fees, flowers, the coffin",
     "source": "https://www.gov.uk/funeral-payments",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£120",
     "what": "Cap where the deceased had a pre-paid funeral plan - maximum for items the plan does not cover",
     "source": "https://www.gov.uk/funeral-payments",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "6 months",
     "what": "Deadline - you must apply within 6 months of the funeral, even if still waiting for a decision on a qualifying benefit",
     "source": "https://www.gov.uk/funeral-payments/how-to-claim",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "50 miles",
     "what": "Moving the body within the UK is covered where the distance is over 50 miles",
     "source": "https://www.gov.uk/funeral-payments",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -6900,7 +6924,7 @@
    "automatic": false,
    "how_to_claim": "Not automatic - claim by phone to the DWP Bereavement Service (a Welsh-language line and Relay UK / BSL video relay are available), or by post on form SF200 (SF200 Child for a child's funeral) to the address printed on the form. Northern Ireland has a different claim process via nidirect."
   },
-  "notes": "The payment is clawed back from the estate: gov.uk says it 'will be deducted from any money you get from the deceased's estate', though the estate for this purpose excludes a house or personal possessions left to a surviving spouse or civil partner. Burial and cremation fees (including the doctor's certificate), travel to arrange or attend the funeral, moving the body over 50 miles within the UK, and death certificates are covered without the £1,000 cap - the cap bites only on 'other' expenses such as the funeral director's fees, flowers and the coffin, which is why most awards fall well short of the real bill. Nations: Scotland is out (Funeral Support Payment); Northern Ireland runs its own Funeral Expenses Payment through the Department for Communities with a separate claim route, so the gov.uk scheme as written is England and Wales. If the claimant is on Universal Credit, no decision is issued until after their next UC payment. Commonly confused with: the Bereavement Support Payment (not means-tested, nothing to do with funeral costs), the abolished Bereavement Payment, and local council public health (paupers') funerals.",
+  "notes": "The payment is clawed back from the estate: gov.uk says it 'will be deducted from any money you get from the deceased's estate', though the estate for this purpose excludes a house or personal possessions left to a surviving spouse or civil partner. Burial and cremation fees (including the doctor's certificate), travel to arrange or attend the funeral, moving the body over 50 miles within the UK, and death certificates are covered without the £1,000 cap - the cap bites only on 'other' expenses such as the funeral director's fees, flowers and the coffin, which is why most awards fall well short of the real bill. Nations: Scotland is out (Funeral Support Payment); Northern Ireland runs its own Funeral Expenses Payment through the Department for Communities with a separate claim route, so the gov.uk scheme as written is England and Wales. If the claimant is on Universal Credit, no decision is issued until after their next UC payment. Commonly confused with: the Bereavement Support Payment (not means-tested, nothing to do with funeral costs), the abolished Bereavement Payment, and local council public health (paupers') funerals. RE-VERIFIED LIVE 14 December 2026: £1,000, £120, the 6-month window and the 50-mile rule all confirmed verbatim, as were every exclusion and the Scotland replacement by Funeral Support Payment. The claim form refs are SF200-adult and SF200-child, so the adult form is SF200-adult, not bare SF200. RECHECK PUSHED to 1 December 2027 WITH THE REASON RECORDED, same discipline as the bereavement entry: Funeral Expenses Payment is NOT in the uprating machinery at all - a search of both the 2026/27 and 2027/28 DWP rate tables for 'funeral' returns zero matches in either, which is why £1,000 has stood still for years. The next sweep should re-test that premise rather than assume it.",
   "used": []
  },
  {
@@ -6942,8 +6966,8 @@
  },
  {
   "id": "lha-uc-housing-element-private-renters-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-01",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-02-05",
   "brands": [
    "bham"
   ],
@@ -6954,60 +6978,60 @@
     "value": "£341.58 a month",
     "what": "Birmingham broad rental market area (BRMA) shared accommodation rate, UC LHA monthly rate 2026 to 2027",
     "source": "https://www.gov.uk/csv-preview/69d654a2e1430e837a86f64a/england-rates-2026-to-2027.csv",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£695.00 a month",
     "what": "Birmingham BRMA 1 bedroom rate, UC LHA monthly rate 2026 to 2027",
     "source": "https://www.gov.uk/csv-preview/69d654a2e1430e837a86f64a/england-rates-2026-to-2027.csv",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£750.00 a month",
     "what": "Birmingham BRMA 2 bedroom rate, UC LHA monthly rate 2026 to 2027",
     "source": "https://www.gov.uk/csv-preview/69d654a2e1430e837a86f64a/england-rates-2026-to-2027.csv",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£825.00 a month",
     "what": "Birmingham BRMA 3 bedroom rate, UC LHA monthly rate 2026 to 2027",
     "source": "https://www.gov.uk/csv-preview/69d654a2e1430e837a86f64a/england-rates-2026-to-2027.csv",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£1,100.00 a month",
     "what": "Birmingham BRMA 4 bedroom rate, UC LHA monthly rate 2026 to 2027 (there is no 5-bedroom rate - 4 is the maximum)",
     "source": "https://www.gov.uk/csv-preview/69d654a2e1430e837a86f64a/england-rates-2026-to-2027.csv",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "Under 35",
     "what": "Age below which a single person living alone is normally restricted to the shared accommodation rate",
     "source": "https://www.gov.uk/housing-and-universal-credit/renting-from-private-landlord",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£96.55 a month",
     "what": "Deduction from the housing element for each non-dependant aged 21 or over (not your partner) living with you",
     "source": "https://www.gov.uk/housing-and-universal-credit/renting-from-private-landlord",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
    "nation": "England, Scotland and Wales",
    "who": "Universal Credit claimants who rent from a private landlord. The housing element covers rent and some service charges, is paid inside the UC payment, and is capped at the Local Housing Allowance rate for the broad rental market area and the number of bedrooms the household is treated as needing. Aged 35 or over and living alone: the 1 bedroom rate. Under 35 and living alone: the shared accommodation rate. Couples and families: the rate for the bedrooms the household needs, where an adult couple share, two children under 16 of the same sex share, and two children under 10 share. Extra bedrooms are allowed for a single adult aged 16 or over, a child who cannot share because shared rooms are full, a couple or child who cannot share for disability or medical reasons, and a non-resident overnight carer.",
-   "excluded": "Social housing tenants (council and housing association) are not on LHA - their help is worked out on eligible rent with the under-occupancy 'bedroom tax' reduction instead. Single under-35s living alone are excluded from the 1 bedroom rate and held to the shared accommodation rate, UNLESS they are a care leaver under 25, have spent 3 months or more in a homeless hostel, are an ex-offender managed under MAPPA, are a victim of domestic abuse or modern slavery, or receive certain disability or care benefits (PIP daily living, DLA care at the middle or highest rate, or Attendance Allowance). Also excluded: any rent above the LHA cap (the shortfall is never met by UC); a reduction of £96.55 a month for each non-dependant aged 21+, subject to exemptions; and rent on two homes, allowed only where you have fled violence or abuse and intend to return, or have moved in with a disabled family member before the new home is adapted.",
+   "excluded": "Social housing tenants (council and housing association) are not on LHA - their help is worked out on eligible rent with the under-occupancy 'bedroom tax' reduction instead. Single under-35s living alone are excluded from the 1 bedroom rate and held to the shared accommodation rate, UNLESS they are a care leaver under 25, have spent 3 months or more in a homeless hostel, are an ex-offender managed under MAPPA, are a victim of domestic abuse or modern slavery, or receive certain disability or care benefits (PIP daily living, DLA care at the middle or highest rate, Attendance Allowance or Constant Attendance Allowance, or Armed Forces Independence Payment). Also excluded: any rent above the LHA cap (the shortfall is never met by UC); a reduction of £96.55 a month for each non-dependant aged 21+, subject to exemptions; and rent on two homes, allowed only where you have fled violence or abuse and intend to return, or have moved in with a disabled family member before the new home is adapted. The gov.uk page lists nine routes out of the shared accommodation rate in total: care leaver under 25; previously in a hostel for homeless people for at least 3 months in total; ex-offender managed under an active MAPPA; PIP daily living component; DLA care component at the middle or highest rate; Attendance Allowance or Constant Attendance Allowance; Armed Forces Independence Payment; victim of domestic abuse; victim of modern slavery. The £96.55 a month non-dependant deduction also has its own exemptions, on either side: the claimant is exempt if they get DLA care at the middle or highest rate, PIP daily living, Attendance Allowance, Armed Forces Independence Payment, or is registered blind; and no deduction is made for a non-dependant who gets Pension Credit, DLA care at the middle or highest rate, PIP daily living, Attendance Allowance, Armed Forces Independence Payment, Carer's Allowance or Carer Support Payment.",
    "from_when": "LHA rates are set for the year 2026 to 2027; the England rates table was last updated 8 April 2026. LHA rates run on the April-to-March cycle, not the tax year.",
    "automatic": false,
    "how_to_claim": "Not claimed separately - the housing element is part of a Universal Credit claim, and you report your rent and tenancy in your UC account. Check your own cap on the Valuation Office Agency's LHA Direct tool, selecting 'shared accommodation' under bedrooms for the shared rate. Rent can be paid straight to the landlord through a managed payment to landlord (an alternative payment arrangement), applied for via your work coach or by the landlord - if the landlord applies you have 7 days to respond."
   },
-  "notes": "The single most misunderstood point: LHA is a CAP, not a payment. It is based on area rents, not your actual rent, so any excess is yours to find from the rest of your UC or other income. Nations: DWP publishes separate LHA tables for England, Wales and Scotland, and the help with a shortfall differs by nation - gov.uk names the Crisis and Resilience Fund in England and Discretionary Housing Payments in Scotland and Wales. Northern Ireland runs UC housing costs separately through nidirect, so this is a Great Britain row, not UK-wide. The figures quoted here are the Birmingham BRMA only; every BRMA has its own rates and 'Birmingham' as a BRMA is not the same footprint as the city council area, so always check LHA Direct by postcode. Commonly confused with: Housing Benefit for private tenants (same LHA caps, but weekly figures rather than the monthly UC figures above - do not mix the two), the social-sector 'bedroom tax', the benefit cap, and Discretionary Housing Payments.",
+  "notes": "The single most misunderstood point: LHA is a CAP, not a payment. It is based on area rents, not your actual rent, so any excess is yours to find from the rest of your UC or other income. Nations: DWP publishes separate LHA tables for England, Wales and Scotland, and the help with a shortfall differs by nation - gov.uk names the Crisis and Resilience Fund in England and Discretionary Housing Payments in Scotland and Wales. Northern Ireland runs UC housing costs separately through nidirect, so this is a Great Britain row, not UK-wide. The figures quoted here are the Birmingham BRMA only; every BRMA has its own rates and 'Birmingham' as a BRMA is not the same footprint as the city council area, so always check LHA Direct by postcode. Commonly confused with: Housing Benefit for private tenants (same LHA caps, but weekly figures rather than the monthly UC figures above - do not mix the two), the social-sector 'bedroom tax', the benefit cap, and Discretionary Housing Payments. CORRECTED 14 December 2026, two things. (1) The shared accommodation rate exemption list was incomplete: Constant Attendance Allowance and Armed Forces Independence Payment were missing, so the entry understated who escapes the SAR and would have told an armed-forces claimant they were capped at £341.58 when they are not. All nine routes are now listed, read live at gov.uk on 14 December 2026. (2) recheck_after moved from 1 April 2027 to 5 February 2027 because the old date sat on the wrong side of the LHA publication cycle. LHA tables are published around 30-31 January and take effect 1 April, so a 1 April recheck meant February and March 2027 would serve 2026/27 Birmingham figures as current with nothing scheduled to look at them. This entry runs on the April-to-March LHA cycle, NOT the 6 April tax year, and must not be swept along with the benefit entries. All five Birmingham figures re-confirmed unchanged against the live DWP CSV on 14 December 2026.",
   "used": []
  },
  {
   "id": "pip-daily-living-mobility-rates-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-01-15",
   "brands": [
    "bham"
   ],
@@ -7018,43 +7042,43 @@
     "value": "£76.70 a week",
     "what": "Daily living component, standard (lower) rate",
     "source": "https://www.gov.uk/pip/how-much-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£114.60 a week",
     "what": "Daily living component, enhanced (higher) rate",
     "source": "https://www.gov.uk/pip/how-much-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£30.30 a week",
     "what": "Mobility component, standard (lower) rate",
     "source": "https://www.gov.uk/pip/how-much-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£80.00 a week",
     "what": "Mobility component, enhanced (higher) rate",
     "source": "https://www.gov.uk/pip/how-much-youll-get",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "£76.70 / £114.60 / £30.30 / £80.00",
     "what": "Same four 2026-27 rates confirmed in the DWP benefit and pension rates table",
     "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "12 months",
     "what": "Your difficulties must be expected to last at least 12 months from when they started",
     "source": "https://www.gov.uk/pip/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "2 of the last 3 years",
     "what": "Residence test - you normally need to have lived in England, Scotland or Wales for at least 2 of the last 3 years",
     "source": "https://www.gov.uk/pip/eligibility",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -7065,13 +7089,13 @@
    "automatic": false,
    "how_to_claim": "Not automatic - you must claim. Start the PIP claim with DWP (phone or online), then complete the 'How your disability affects you' form and usually attend an assessment. In Scotland apply for Adult Disability Payment through Social Security Scotland - online via its portal, by phone or on paper."
   },
-  "notes": "This is the big nation trap on the list: PIP has been replaced in Scotland by Adult Disability Payment, and gov.uk's own eligibility page says so in terms - 'If you live in Scotland, you need to apply for Adult Disability Payment (ADP) instead' - and requires you to be living in England or Wales when you apply. Never write PIP as UK-wide. The ADP amounts currently match PIP exactly (mygov.scot lists daily living £76.70 standard / £114.60 enhanced and mobility £30.30 standard / £80.00 enhanced), and ADP also awards the enhanced daily living rate automatically to people who are terminally ill, and enhanced mobility unlocks a leased accessible vehicle. Note that the mygov.scot ADP rates page itself carries a caution that an annual increase has gone out and the listed amounts may not be the latest, so confirm with Social Security Scotland before quoting ADP figures as of today. gov.uk uses 'lower weekly rate' and 'higher weekly rate' on the amounts page while the legislation and the DWP rates table use 'standard' and 'enhanced' - same thing. Commonly confused with: Attendance Allowance (State Pension age and over), Disability Living Allowance (children, and Scottish Adult DLA), Employment and Support Allowance and the UC health element (these are about capability for work, PIP is not), and the Blue Badge / Motability schemes, which follow from an enhanced mobility award but are not the benefit itself.",
+  "notes": "This is the big nation trap on the list: PIP has been replaced in Scotland by Adult Disability Payment, and gov.uk's own eligibility page says so in terms - 'If you live in Scotland, you need to apply for Adult Disability Payment (ADP) instead' - and requires you to be living in England or Wales when you apply. Never write PIP as UK-wide. The ADP amounts currently match PIP exactly (mygov.scot lists daily living £76.70 standard / £114.60 enhanced and mobility £30.30 standard / £80.00 enhanced), and ADP also awards the enhanced daily living rate automatically to people who are terminally ill, and enhanced mobility unlocks a leased accessible vehicle. Note that the mygov.scot ADP rates page itself carries a caution that an annual increase has gone out and the listed amounts may not be the latest, so confirm with Social Security Scotland before quoting ADP figures as of today. gov.uk uses 'lower weekly rate' and 'higher weekly rate' on the amounts page while the legislation and the DWP rates table use 'standard' and 'enhanced' - same thing. Commonly confused with: Attendance Allowance (State Pension age and over), Disability Living Allowance (children, and Scottish Adult DLA), Employment and Support Allowance and the UC health element (these are about capability for work, PIP is not), and the Blue Badge / Motability schemes, which follow from an enhanced mobility award but are not the benefit itself. RE-VERIFIED LIVE 14 December 2026: all four rates confirmed (daily living £76.70/£114.60, mobility £30.30/£80.00), and the Scotland limb independently confirmed - Adult Disability Payment pays the same four amounts, read live at mygov.scot today, which also confirms terminal illness gives the enhanced daily living award automatically. NOT re-verified this run and carried forward rather than assumed: the 12-month and 2-of-the-last-3-years tests, as the eligibility page was not separately fetched. All four rates change on 6 April 2027 (proposed £79.40/£118.60 and £31.35/£82.80), which is why recheck is pulled to 15 January.",
   "used": []
  },
  {
   "id": "scottish-income-tax-rates-bands-2026-27",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-02-15",
   "brands": [
    "en"
   ],
@@ -7082,49 +7106,49 @@
     "value": "£12,570, 0%",
     "what": "Personal Allowance - set by the UK Government, not Holyrood; reduced by £1 for every £2 of income over £100,000",
     "source": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "19% on £12,571 to £16,537",
     "what": "Starter rate",
     "source": "https://www.mygov.scot/scottish-income-tax/current-income-tax-rates",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "20% on £16,538 to £29,526",
     "what": "Scottish basic rate",
     "source": "https://www.mygov.scot/scottish-income-tax/current-income-tax-rates",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "21% on £29,527 to £43,662",
     "what": "Intermediate rate",
     "source": "https://www.mygov.scot/scottish-income-tax/current-income-tax-rates",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "42% on £43,663 to £75,000",
     "what": "Higher rate",
     "source": "https://www.mygov.scot/scottish-income-tax/current-income-tax-rates",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "45% on £75,001 to £125,140",
     "what": "Advanced rate",
     "source": "https://www.mygov.scot/scottish-income-tax/current-income-tax-rates",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "48% over £125,140",
     "what": "Top rate",
     "source": "https://www.mygov.scot/scottish-income-tax/current-income-tax-rates",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "Six bands",
     "what": "Same six rates and bands confirmed on gov.scot, set out by the Cabinet Secretary for Finance at the Scottish Budget on 13 January 2026",
     "source": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -7135,13 +7159,13 @@
    "automatic": true,
    "how_to_claim": "Nothing to claim - HMRC collects and administers Scottish income tax and applies it through an 'S' prefix PAYE tax code once your address is recorded as Scottish. Keep your address up to date with HMRC, since the Scottish taxpayer status follows your main residence, and tick the Scottish taxpayer box on a Self Assessment return."
   },
-  "notes": "Scotland has six bands against the rest of the UK's three, and the thresholds diverge sharply: the Scottish higher rate bites at £43,663 while the UK higher rate starts at £50,270, so Scottish taxpayers in the £43,663-£50,270 band pay 42% where their English, Welsh and Northern Irish counterparts pay 20%. Responsibility is split - Holyrood sets the rates and bands on non-savings, non-dividend income, the UK Government sets the Personal Allowance, and HMRC does the collecting. gov.scot's rates-and-bands page is still worded as 'proposed' from the 13 January 2026 Budget; mygov.scot publishes the identical figures under 'Current rates - 6 April 2026 to 5 April 2027', which is why that page is cited as the official page here. Commonly confused with: the Welsh rates of income tax (devolved in name but currently set to match England and Northern Ireland, so no divergence); National Insurance, Capital Gains Tax and dividend tax, none of which are devolved; and the effective 'marginal rate' spike between £100,000 and £125,140 caused by Personal Allowance taper, which is a UK-wide effect and not a Scottish band.",
+  "notes": "Scotland has six bands against the rest of the UK's three, and the thresholds diverge sharply: the Scottish higher rate bites at £43,663 while the UK higher rate starts at £50,270, so Scottish taxpayers in the £43,663-£50,270 band pay 42% where their English, Welsh and Northern Irish counterparts pay 20%. Responsibility is split - Holyrood sets the rates and bands on non-savings, non-dividend income, the UK Government sets the Personal Allowance, and HMRC does the collecting. gov.scot's rates-and-bands page is still worded as 'proposed' from the 13 January 2026 Budget; mygov.scot publishes the identical figures under 'Current rates - 6 April 2026 to 5 April 2027', which is why that page is cited as the official page here. Commonly confused with: the Welsh rates of income tax (devolved in name but currently set to match England and Northern Ireland, so no divergence); National Insurance, Capital Gains Tax and dividend tax, none of which are devolved; and the effective 'marginal rate' spike between £100,000 and £125,140 caused by Personal Allowance taper, which is a UK-wide effect and not a Scottish band. RE-VERIFIED LIVE 14 December 2026: all seven 2026/27 bands match to the pound and the £12,570 Personal Allowance is confirmed. WATCH-POINT ANSWERED: the Scottish Budget was delivered 3 December 2026, after this entry was banked. The 2027/28 bands are PROPOSED AND NOT PASSED - the Budget states the rates are 'proposed', publishes only a DRAFT motion, and the Scottish Parliament must pass a Scottish Rate Resolution each year; as at today the SRR has not been voted and the vote date could not be confirmed at primary source. NEW STRUCTURAL CHANGE FROM APRIL 2027 to carry into the 2027/28 rewrite, not a correction to live copy: the Scottish Budget table carries a SEPARATE 'rate on property income' column for 2027/28 (25/26/27/48/51/54%), mirroring the UK change that separates property rates from the main rates from April 2027. This entry's existing exclusion - that savings and dividend income stay on UK-wide rates wherever you live - remains correct for both years. But the 'who' folds rental income into the ordinary Scottish bands, which is true now and in 2027/28 will still be Scottish but at its own separate property rates. Recheck set to 15 February 2027: after the SRR vote, before 6 April. Note gov.scot's own 2026-to-2027 page is still headed 'Proposed Bands', which is why mygov.scot remains the right official_page.",
   "used": []
  },
  {
   "id": "priority-services-register-energy-2026",
-  "verified": "2026-11-15",
-  "recheck_after": "2027-04-06",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-06-01",
   "brands": [
    "bham"
   ],
@@ -7152,13 +7176,13 @@
     "value": "Free",
     "what": "Cost of joining - Ofgem describes the Priority Services Register as 'free extra help and support'",
     "source": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    },
    {
     "value": "Two registers",
     "what": "Your energy supplier and your network operator (pipes and wires) each keep a separate Priority Services Register",
     "source": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register",
-    "read": "2026-11-15"
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -7169,7 +7193,7 @@
    "automatic": false,
    "how_to_claim": "Not automatic - contact your energy supplier and your network operator directly, online, in writing or by phone, giving as much detail as you can about your needs; contact details are on their websites and on your energy bills. Repeat the request with each new supplier after a switch, and with each company if gas and electricity come from different suppliers. For water, contact your water company separately."
   },
-  "notes": "Two traps worth leading with: it is per-company, so switching supplier silently drops you off and dual-fuel-from-two-suppliers means two phone calls; and the gas and electricity NETWORK operator register (the one that actually matters in a power cut) is separate from the supplier's. Water is a genuinely different scheme, not part of this one: Ofgem's PSR page does not mention water at all. Ofwat's own 'Priority Services' page confirms water companies in England and Wales offer special assistance to customers who need extra help because of age, health or disability, covering bills and literature in large print, disc or braille or read aloud over the phone, advance warning of planned supply interruptions for people with special medical needs such as home kidney dialysis, a doorstep password scheme, moving a hard-to-reach meter and help with meter readings - but that page sets out no formal eligibility criteria, does not state that the scheme is free and does not confirm a mandatory register, so do not quote water eligibility rules as settled. Nations: Ofgem regulates the Great Britain energy market, so England, Scotland and Wales. I could not confirm the Northern Ireland arrangement at primary source within the deadline - nidirect's 'Care registers' page would not load (302 redirect loop) - so do not state this as UK-wide, and check NI separately before any 'ola' or UK-wide use. Commonly confused with: the Warm Home Discount and Winter Fuel Payment (money off, means-tested or age-based, nothing to do with the PSR), WaterSure and water company social tariffs (bill caps, separate application), and the Medical Equipment Register some network operators run for life-supporting equipment.",
+  "notes": "Two traps worth leading with: it is per-company, so switching supplier silently drops you off and dual-fuel-from-two-suppliers means two phone calls; and the gas and electricity NETWORK operator register (the one that actually matters in a power cut) is separate from the supplier's. Water is a genuinely different scheme, not part of this one: Ofgem's PSR page does not mention water at all. Ofwat's own 'Priority Services' page confirms water companies in England and Wales offer special assistance to customers who need extra help because of age, health or disability, covering bills and literature in large print, disc or braille or read aloud over the phone, advance warning of planned supply interruptions for people with special medical needs such as home kidney dialysis, a doorstep password scheme, moving a hard-to-reach meter and help with meter readings - but that page sets out no formal eligibility criteria, does not state that the scheme is free and does not confirm a mandatory register, so do not quote water eligibility rules as settled. Nations: Ofgem regulates the Great Britain energy market, so England, Scotland and Wales. I could not confirm the Northern Ireland arrangement at primary source within the deadline - nidirect's 'Care registers' page would not load (302 redirect loop) - so do not state this as UK-wide, and check NI separately before any 'ola' or UK-wide use. Commonly confused with: the Warm Home Discount and Winter Fuel Payment (money off, means-tested or age-based, nothing to do with the PSR), WaterSure and water company social tariffs (bill caps, separate application), and the Medical Equipment Register some network operators run for life-supporting equipment. RE-VERIFIED LIVE 14 December 2026: free registration and the two-registers point confirmed at Ofgem, and every exclusion confirmed - membership does not carry over on a switch, separate suppliers must be contacted separately, and the page does not mention water at all, so the refusal to state water eligibility as settled stands. GAP CLOSED on Northern Ireland: nidirect's Care Registers page was unreadable before but returned HTTP 200 to a live read today. NI can now be described positively rather than as unverified, with THREE structural differences from GB that are content-relevant: NI's is a NETWORK OPERATOR scheme (NIE Networks), not an energy-supplier scheme; NI INCLUDES WATER (NI Water) where the GB PSR excludes it; and the NI page states no eligibility criteria beyond dependence on supply or equipment and does not say it is free. Still do not state the scheme as UK-wide. One false lead checked and discarded: Ofgem's 'More customers in vulnerable situations' press release is dated 25 October 2016, historical, not a current change. Recheck moved to 1 June 2027 - there is no annual cycle here; the only pending risk is an Ofgem licence-condition review.",
   "used": []
  },
  {
@@ -20229,90 +20253,132 @@
  },
  {
   "id": "water-guaranteed-standards-scheme",
-  "verified": "2026-12-03",
-  "recheck_after": "2026-12-12",
+  "verified": "2026-12-14",
+  "recheck_after": "2026-12-23",
   "brands": [
    "bham"
   ],
   "title": "Water industry Guaranteed Standards Scheme (GSS): minimum compensation for supply and service failures (England and Wales)",
-  "official_page": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
+  "official_page": "https://www.legislation.gov.uk/uksi/2008/594",
   "figures": [
    {
-    "value": "£20 household / £50 business",
-    "what": "Supply not restored within the initial period after an interruption",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "£50 household / £100 non-household",
+    "what": "Supply not restored after a supply incident - initial payment (English providers), reg 17F(4)(a)(i),(ii)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "£10 household / £25 business",
-    "what": "Each further 24 hours the supply remains unrestored",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "£50 household / £100 non-household",
+    "what": "Each subsequent full period of 12 HOURS the supply is not restored (English providers) - note the unit is 12 hours, not 24, reg 17F(4)(a)(iii)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "£20 household / £50 business",
-    "what": "Incorrect notice given of a planned interruption to supply",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "Twice the 12-month water supply charge",
+    "what": "Cap on total payments for any one supply incident, reg 17F(6A)-(6C)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "£25",
-    "what": "Low water pressure (household and business)",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "£50 household / £100 non-household",
+    "what": "Less than 48 hours' notice of a planned interruption of more than 4 hours, reg 17E(5)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "£20",
-    "what": "Appointment not made properly, or appointment not kept (household and business)",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "£50, capped at £250 a financial year",
+    "what": "Low pressure - £50 per qualifying event, no further payment once £250 has been paid in the same financial year (at £50 each that is five payments), reg 17G(2)(a) and 17G(5)(a). £250 is a CAP, not a payment",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "£20",
-    "what": "Written account query or payment-arrangement request not actioned on time; and written complaint not actioned on time (household and business)",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "Annual sewerage charges, minimum £300, maximum £2,000",
+    "what": "Internal sewer flooding (English providers); minimum rises £100 and maximum £500 for each repeat incident within 12 months, regs 17H(2)-(2C)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "Annual sewerage charges, minimum £150, maximum £1,000",
-    "what": "Property flooded internally by sewage",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "50% of annual sewerage charges, minimum £150, maximum £1,000",
+    "what": "External sewer flooding (English providers); minimum rises £50 and maximum £250 for each repeat incident within 12 months, regs 17I(2)-(2C)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "50% of annual sewerage charges, minimum £75, maximum £500",
-    "what": "Property materially affected by external sewer flooding",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "£40 notice not given / £50 appointment not kept",
+    "what": "Appointment standards (English providers), reg 17C(4)(a) and (aa)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "£10 per day household / £50 per day business",
-    "what": "Drought compensation under Condition Q (separate from the GSS) for interrupted essential supplies, per day or part day. Household cap is the company's average household bill for the previous year; business cap is the previous year's water charge, or £500 where the customer did not pay a full year's charges or a third party pays them.",
-    "source": "https://www.ofwat.gov.uk/households/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "£40",
+    "what": "Complaint, account query or payment-arrangement request not replied to in time - 10 working days for a complaint, reg 17D(5)(a),(2)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "£100",
+    "what": "Core Priority Services Register - failure to give an inclusion notice within 30 days, or failure to provide a relevant core priority service in response to an incident; domestic customers only, reg 17ID(8),(9)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "£150",
+    "what": "Domestic customer in arrears - credit-reference default registered or legal recovery started without a compliant outstanding-charges notice, second contact attempt and time to respond; domestic customers only, reg 17IA(8)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "£40 first failure / £80 subsequent",
+    "what": "Meter reading - failure to read the meter in a 13-month period without reasonable excuse, reg 17IC(2)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "£40 base plus £20 per further 24 hours (domestic)",
+    "what": "Water quality notice (boil, do-not-drink, do-not-use) where quality is not restored by the end of the initial 48-hour period; capped at the customer's water supply charges for that financial year, reg 17IE(2),(4),(5)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "£40 household / £100 in specified non-household cases",
+    "what": "Penalty on top of the original payment where the provider fails to make a required GSS payment within the deadline - 10 working days for regs 17C and 17D, 20 working days for the rest, reg 17J(4),(5)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "2 July 2025",
+    "what": "Date the uprated amounts took effect for English providers, including the change of the supply-not-restored unit from 24 hours to 12 hours, SI 2025/662 reg 1(3)",
+    "source": "https://www.legislation.gov.uk/uksi/2025/662/made",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "1 October 2025",
+    "what": "Date the five new standards began (core priority services, arrears, meter reading, measured charging, water quality notices), SI 2025/662 reg 1(2)",
+    "source": "https://www.legislation.gov.uk/uksi/2025/662/made",
+    "read": "2026-12-14"
    },
    {
     "value": "3 months",
-    "what": "If the company does not pay automatically you must claim within three months of the incident",
-    "source": "https://www.ofwat.gov.uk/nonhouseholds/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "what": "Where the provider could not practicably identify the affected customer, or for external sewer flooding, the customer must claim within 3 months of the incident, regs 17E(7)(b), 17F(6)(c), 17G(5)(b), 17H(5)(b), 17I(4)(d)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    },
    {
-    "value": "1 April 2017",
-    "what": "Date the GSS amendments for business (non-household) customers took effect",
-    "source": "https://www.ofwat.gov.uk/nonhouseholds/supply-and-standards/standards-of-service/",
-    "read": "2026-12-03"
+    "value": "£20 household / £10 per further 24 hours",
+    "what": "The amounts STILL in force for undertakers whose area is wholly or mainly in Wales - supply not restored, and each further 24 hours. Welsh amounts were not uprated and sit in Part 2, regs 9(4),(4)(c)",
+    "source": "https://www.legislation.gov.uk/uksi/2008/594",
+    "read": "2026-12-14"
    }
   ],
   "scope": {
-   "nation": "England and Wales only. Ofwat labels the payment table 'England & Wales'. Water and sewerage in Scotland and Northern Ireland are regulated separately and the GSS does not apply there.",
-   "who": "Household and business customers of water and sewerage companies in England and Wales, including potential customers, tenants and customers in debt. The amounts are legal minimums - companies may and often do pay more voluntarily.",
-   "excluded": "Customers in Scotland and Northern Ireland (different regulators and different schemes). Payments may not apply where severe or exceptional weather prevented the company from meeting the standard, and drought compensation is not payable where circumstances were so exceptional that avoiding the interruption would have been unreasonable. Business customers who cannot switch retailer fall under the 2008 GSS Regulations rather than the 2017 amendments, and customers of companies operating wholly or mainly in Wales (Welsh Water and Dee Valley Water) remain under the 2008 GSS Regulations. Claims made more than three months after the incident, where the company has not already paid automatically.",
-   "from_when": "GSS amendments for business customers took effect 1 April 2017. Ofwat's household page does not print an effective date for the household amounts. A current Ofwat GSS 'summary of standards and conditions' document dated June 2026 exists but could not be read (see notes).",
-   "automatic": false,
-   "how_to_claim": "Some payments are made automatically. Where the company does not pay automatically, claim from your water company within three months of the incident. If you have owed the company money for more than six weeks it will normally credit your account rather than send a cheque. For business customers under the 2017 arrangements, the retailer pays and the cost is shared with the wholesaler depending on who was at fault."
+   "nation": "England and Wales only. SI 2008/594 reg 3 and SI 2025/662 reg 1(4) both read 'extend to England and Wales only'. Never describe the GSS as a UK scheme. Scotland (Scottish Water) and Northern Ireland (NI Water) are outside it entirely and no Scottish or Northern Irish figures are verified here. Critically, TWO sets of amounts run in parallel inside England and Wales: Part 3 (the uprated amounts above) for providers whose area is wholly or mainly in England, and Part 2 (the 2008 amounts) for undertakers whose area is wholly or mainly in Wales.",
+   "who": "Household and non-household customers of water and sewerage undertakers and of water supply and sewerage licensees in England and Wales. The test that decides which set of amounts applies is GEOGRAPHIC, not a named list of companies: 'wholly or mainly in England' (Part 3) or 'wholly or mainly in Wales' (Part 2). The regulations name no companies at all - do not name companies in copy. Household and non-household are both covered under Part 3 at different rates. The arrears standard and the core priority services standard are DOMESTIC customers only. The amounts are legal minimums; companies may pay more voluntarily.",
+   "excluded": "Customers in Scotland and Northern Ireland get nothing under the GSS - different regulators, different schemes. SEVERE WEATHER IS NO LONGER A DEFENCE FOR ENGLISH PROVIDERS: SI 2025/662 reg 9(8) omitted the 'severe weather' let-out from reg 17F; Wales keeps it. Drought is excluded outright from the supply-not-restored standard (reg 17F(1)(a)), the low pressure standard (reg 17G(3)) and the water quality standard (reg 17IE(6)(b)). Planned or necessary works, and supply cut under Water Industry Act powers, are excluded; a properly given 48-hour notice of a planned interruption defeats the reg 17E payment. Sewer flooding has four bars (regs 17H(5)(a), 17I(4)(a)): an abnormal or unforeseeable event outside the wholesaler's control whose consequences could not have been avoided by all due care; industrial action by the wholesaler's employees; an action of the customer; and a defect, inadequacy or blockage in the customer's OWN drain or sewer. No external payment where the customer has already been paid under the internal standard for the same incident, or where the customer was not materially affected. Non-domestic outbuildings are outside the internal standard. Industrial action and the act or default of a third party are excluded across the supply, notice and pressure standards. Caps apply: £250 a financial year for low pressure, and twice the 12-month water supply charge for any one supply incident. Meter reading has a 'reasonable excuse' defence including the customer refusing admission. Nothing is payable where the customer polluted the water contrary to Water Industry Act s.72 or s.73. No notice to more than one person for the same premises and no payment to more than one person for any one claim (reg 17B). Claims made more than 3 months after the incident, where a claim was required. From 23 December 2026 the arrears standard will not apply where the customer is subject to insolvency proceedings (SI 2026/1237 reg 3(4)).",
+   "from_when": "Uprated amounts for English providers from 2 July 2025; the five new standards from 1 October 2025; the substituted indexation mechanism from 23 December 2026. Welsh (Part 2) amounts unchanged since 2008, last touched in wording only by SI 2017/246 on 1 April 2017.",
+   "automatic": "partly",
+   "how_to_claim": "Mostly automatic: reg 17J(1) requires the provider to pay 'whether or not the customer has made a claim', within 10 working days for the appointment and complaint standards and 20 working days for the rest, with a £40 or £100 penalty for paying late. TWO EXCEPTIONS. External sewer flooding (reg 17I) is NOT automatic - the customer must claim and must supply a written statement showing the effect of effluent on their land or property, within 3 months. And where the provider could not practicably have identified the customer as affected, no payment is due unless the customer claims within 3 months. Payment is made direct or credited to the account; where the customer's debt to the provider has been outstanding for more than 6 weeks the provider must credit the account up to the amount owed (reg 17L(3)). Disputes go to Ofwat under reg 17O."
   },
-  "notes": "QUARANTINED 13 December 2026 - DO NOT PUBLISH. The household compensation amounts in this entry are superseded. The Water Supply and Sewerage Services (Customer Service Standards) (Amendment) Regulations 2025 (SI 2025/662, made 9 June 2025, in force 2 July and 1 October 2025) raised them: supply not restored GBP20 to GBP50; further periods GBP10 per 24 hours to GBP50 per 12 hours (the unit changed, so this is not a simple uprating); internal sewer flooding minimum GBP150 to GBP300 and maximum GBP1,000 to GBP2,000. SI 2025/662 also adds standards this entry does not cover and a CPI indexation mechanism. The corrected figures are NOT banked, because Ofwat's own standards-of-service pages still display the OLD amounts while legislation.gov.uk carries the new ones, and that conflict was not resolved by a confirmed same-day live read. Re-verify at https://www.legislation.gov.uk/uksi/2025/662/made before any use. Nation scope below is confirmed correct and must be preserved: England and Wales only, and from 2 July 2025 two sets of household amounts are in force within England and Wales - uprated for English companies, the older figures for Welsh Water and Dee Valley Water. Never call the GSS a UK scheme. || PREVIOUS NOTES: NOT UK-wide - do not describe the GSS as a UK scheme. It is England and Wales only, and within Wales the companies operating wholly or mainly in Wales (Welsh Water and Dee Valley Water) sit under the earlier 2008 GSS Regulations rather than the 2017 amendments, so Welsh amounts can differ. Scotland (Scottish Water) and Northern Ireland (NI Water) have their own separate customer-service guarantee arrangements, not the GSS, and no Scottish or Northern Irish figures are verified here. Ofwat's current 'The guaranteed standards scheme (GSS) summary of standards and conditions, June 2026' PDF (https://www.ofwat.gov.uk/wp-content/uploads/2026/02/The-guaranteed-standards-scheme-GSS-summary-of-standards-and-conditions-June-2026.pdf) returned a client error on two fetch attempts and could not be read - the figures above come from Ofwat's own household and non-household standards-of-service pages instead. Because a June 2026 version of the GSS summary exists, the household amounts should be rechecked against that PDF before publication. Ofwat's own tables use merged cells for the two sewer-flooding standards, so Ofwat advises confirming those amounts with the water company.",
+  "notes": "UN-QUARANTINED 14 December 2026. The figures above were read LIVE on 14 December 2026 from the consolidated text of SI 2008/594, whose own status line confirms it is up to date with all changes known to be in force on or before 14 December 2026, cross-read against SI 2025/662 as made, and corroborated by Defra's gov.uk release of 2 July 2025. The old Ofwat-sourced amounts have been replaced in full. WHY THE SOURCE MOVED: every figure previously in this entry was sourced to Ofwat consumer pages that this container has never once been able to read live (403 to curl, and an undated stored copy via WebFetch). The amounts are set by statutory instrument, so the consolidated instrument governs and is now the official_page; Ofwat is a see-also only. The Ofwat conflict is still formally unresolved - its stored consumer page shows the Part 2 (Welsh) amounts under an 'England & Wales' label, which is diagnosably written for a world with one set of amounts that ended on 2 July 2025. RECHECK 23 DECEMBER 2026 IS DELIBERATE AND MUST NOT BE PUSHED OUT: SI 2026/1237, made 24 November 2026 and in force 23 December 2026, was made in consequence of a defect in SI 2025/662 and SUBSTITUTES the whole CPI indexation regulation because the original 'did not achieve the policy intention'; it also adds the insolvency exclusion to the arrears standard. The amounts themselves do not change on 23 December, but the indexation description and that exclusion do. DO NOT describe the indexation mechanism in copy - describe the amounts. No uprating has ever been applied: the trigger is a cumulative 10% CPI rise against a September 2025 baseline, so at single-digit CPI the next uprating is years away, and the right recurring recheck trigger is each 1 April. TWO FIGURES DELIBERATELY DROPPED as unverified: the £10-per-day Condition Q drought compensation and its caps (a licence condition, not in these regulations, sourced only to the unreadable Ofwat page - treat as unsourced), and the '1 April 2017 for business customers' framing, which was simply wrong: Part 3 is not a business-customer code, it covers domestic customers of English providers too. The real split is Welsh-undertaker versus English-provider. DO NOT name water companies - the regulations name none, the test is 'wholly or mainly in England/Wales', and 'Dee Valley Water' in the previous version of this entry is almost certainly a dead name. STANDING METHOD NOTE: legislation.gov.uk/changes/affected/<type>/<year>/<no>/data.htm lists every instrument that has ever amended a given one; that is how SI 2026/1237 was found after the previous run read SI 2025/662 and stopped there.",
   "used": []
  },
  {
@@ -22064,8 +22130,8 @@
  },
  {
   "id": "employment-rights-act-2025-commencement-dates",
-  "verified": "2026-12-12",
-  "recheck_after": "2026-12-12",
+  "verified": "2026-12-14",
+  "recheck_after": "2027-01-15",
   "brands": [
    "bham",
    "en",
@@ -22078,37 +22144,43 @@
     "value": "18 December 2025",
     "what": "Royal Assent, Employment Rights Act 2025 c. 36 - note c. 36, not c. 35",
     "source": "https://www.legislation.gov.uk/ukpga/2025/36/contents",
-    "read": "2026-12-12"
+    "read": "2026-12-14"
    },
    {
     "value": "1 January 2027",
     "what": "Next confirmed tranche: section 25 and Schedule 3 - unfair dismissal qualifying period to six months and the compensatory award cap removed (SI 2026/559 reg 3)",
     "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
-    "read": "2026-12-12"
+    "read": "2026-12-14"
    },
    {
     "value": "1 January 2027",
-    "what": "Section 14 (tips allocation policy) and section 58 (statement of trade union rights), commenced by SI 2026/1293 made 8 December 2026",
+    "what": "Section 14 (tips allocation policy) and section 58 (statement of trade union rights) 'so far as not already in force', commenced by reg 4 of SI 2026/1293 - the Employment Rights Act 2025 (Commencement No. 7) (Amendment) Regulations 2026, 2026 No. 1293 (C. 113), made 8 December 2026. Section 58(1),(2),(5) were already partly commenced on 6 January 2026 by SI 2026/3, so do not say section 58 'comes into force' on 1 January 2027 without that qualification.",
     "source": "https://www.legislation.gov.uk/uksi/2026/1293/made",
-    "read": "2026-12-12"
+    "read": "2026-12-14"
    },
    {
     "value": "4 January 2027",
-    "what": "Section 38 and Schedule 4, school support staff in England, SI 2026/1293",
+    "what": "Section 38 and Schedule 4 (pay and conditions of school support staff in England) come into force on 4 January 2027 FOR ALL OTHER PURPOSES only (SI 2026/1293 reg 3(1)(b)). They came into force on 9 December 2026 - the day after making - for the limited purpose of making regulations under Part 8A of the Education Act 2002 (reg 3(1)(a)). Part of section 38 is therefore already in force now.",
     "source": "https://www.legislation.gov.uk/uksi/2026/1293/made",
-    "read": "2026-12-12"
+    "read": "2026-12-14"
    },
    {
     "value": "30 October 2026",
     "what": "Tranche commenced by SI 2026/1065 reg 3: sections 20, 21 and 22 (harassment), section 56 and Schedule 5 (seafarers' wages), and sections 59, 60, 64 and 65 (trade union access, recognition and facilities), the last four so far as not already in force",
     "source": "https://www.legislation.gov.uk/uksi/2026/1065/made",
-    "read": "2026-12-12"
+    "read": "2026-12-14"
    },
    {
-    "value": "at least seven",
-    "what": "Number of commencement instruments now made, up to SI 2026/1293 - SIs 2026/3, 2026/323, 2026/373, 2026/559, 2026/954, 2026/1065 and 2026/1293",
-    "source": "https://www.legislation.gov.uk/ukpga/2025/36/contents",
-    "read": "2026-12-12"
+    "value": "seven",
+    "what": "Number of commencement instruments made under the Act, complete as at 14 December 2026: No. 1 SI 2026/3, No. 2 SI 2026/323, No. 3 SI 2026/373, No. 4 SI 2026/559, No. 5 SI 2026/954, No. 6 SI 2026/1065, No. 7 SI 2026/1293. No eighth instrument exists. Each instrument titled '(Commencement No. N) (Amendment)' IS the Nth commencement instrument and additionally amends an earlier one - it is not an amendment to a missing original.",
+    "source": "https://www.legislation.gov.uk/uksi/2026/1293/made",
+    "read": "2026-12-14"
+   },
+   {
+    "value": "9 December 2026",
+    "what": "Date section 38 and Schedule 4 came into force for the limited purpose of making regulations under Part 8A of the Education Act 2002 - the day after SI 2026/1293 was made, reg 3(1)(a)",
+    "source": "https://www.legislation.gov.uk/uksi/2026/1293/made",
+    "read": "2026-12-14"
    }
   ],
   "scope": {
@@ -22119,7 +22191,7 @@
    "automatic": true,
    "how_to_claim": "Commencement is automatic on each date; individual rights are enforced through an employment tribunal"
   },
-  "notes": "QUARANTINED 13 December 2026 - DO NOT PUBLISH until repaired. Three defects found on re-verification. (1) SI 2026/1293 is mis-described here: legislation.gov.uk's new-legislation listing for 11 December 2026 titles it the (Commencement No. 7) (Amendment) Regulations 2026 - an amendment to a No. 7 instrument, not the instrument that first commences sections 14, 58 and 38 or Schedule 4. The instrument could not be opened at primary source, so the 1 January 2027 dates for sections 14 and 58, the 4 January date for section 38 and Schedule 4, and the 8 December made date are UNVERIFIED and must not be published. The underlying No. 7 regulations still need finding. (2) The criticism of the gov.uk implementation roadmap below is now WRONG: the timeline page, updated 2 December 2026, does not say 'day 1', lists a six-month qualifying period under measures taking effect on 1 January 2027, and does separate what has taken effect from what has not. The advice to cite the Act rather than the roadmap still stands, but the stated reasons are false and must be rewritten. (3) The instrument count is muddled: primary source confirms commencement Nos. 1 to 6 only (SI 2026/3, 323, 373, 559, 954, 1065); three of the seven listed are amendment instruments and the originals of Nos. 2, 5 and 7 are absent from the listing. || PREVIOUS NOTES: Do NOT source commencement dates from the gov.uk implementation roadmap. It was last updated 2 December 2026, still describes April and October 2026 measures in the future tense, never states what has actually commenced, and says 'day 1' unfair dismissal protection when the Act as enacted says six months. Take every date from the commencement SIs. Instruments are currently appearing roughly monthly (September, October and December 2026), so this entry needs a standing monthly recheck, not an annual one. Measures still listed for 2027 with no commencement SI, which must be flagged as unconfirmed in any copy: gender pay gap and menopause action plans, pregnant workers' rights, blacklisting, the industrial relations framework, umbrella company regulation, the collective redundancy consultation threshold, flexible working, bereavement leave, and the zero-hours and agency worker measures. Correct citation is ukpga/2025/36. Anything citing c. 35 is wrong. A correction slip to the Act dated 21 October 2026 exists.",
+  "notes": "UN-QUARANTINED 14 December 2026. All three quarantine defects were settled at primary source today; every date and SI number below was read LIVE at legislation.gov.uk on 14 December 2026. (1) SI 2026/1293 WAS NOT MIS-DESCRIBED IN THE WAY THE QUARANTINE THOUGHT. It opened fine today and its regs 3 and 4 were read in full. Its Explanatory Note states 'They are the seventh commencement regulations made under the 2025 Act' - so it IS Commencement No. 7, and the '(Amendment)' in its title refers to the amendment IT makes at reg 5 to SI 2026/954 (the No. 5 regs), not to a missing original. There is no underlying No. 7 to find. This drafting convention is used on Nos. 2, 5 and 7 alike and is what produced the false diagnosis: never infer a missing original from an '(Amendment)' suffix - read the Explanatory Note, which states the ordinal. The 8 December 2026 made date is confirmed; the instrument was made in consequence of a defect in SI 2026/954. Note '11 December 2026' is the new-legislation LISTING date, not a date on the instrument - do not publish it as anything. (2) THE ROADMAP CRITICISM WAS FALSE AND IS REMOVED, but the correction must be narrow or it becomes false in the other direction. The gov.uk timeline page, updated 2 December 2026, read live today: it DOES separate what has taken effect from what has not (its headings read 'Measures that took effect on...' against 'Measures that will take effect on...', with April and October 2026 under took-effect headings), and it DOES state 'reduction of unfair dismissal qualifying period to 6 months, for dismissals from 1 January 2027, and uncapping compensatory awards'. The phrase 'Day 1' does appear on the page twice, but ONLY for paternity leave and unpaid parental leave, where it is correct, and nowhere in connection with unfair dismissal. Do not write that the page never uses the phrase - that is falsifiable in ten seconds. The advice to take every date from the commencement SIs still stands, on the better ground that the roadmap is a policy timetable with no legal force and groups measures by month rather than by provision. (3) THE INSTRUMENT COUNT IS RESOLVED: exactly seven, Nos. 1 to 7, nothing missing - see the figures. SECTION 25 IS CONFIRMED NOT IN FORCE as at today, three independent ways: the section's own annotation reads 'S. 25 not in force at Royal Assent, see s. 159(3)'; ERA 1996 s.108(1) still reads 'two years' with the substitution sitting in changes not yet applied; and SI 2026/559 reg 3 commences it on 1 January 2027. Reg 4(1) confirms the trigger - the amendments have effect where the effective date of termination falls on or after 1 January 2027, even if the dismissal was before. A claimant still needs two years' continuous service today. ONE FURTHER DEFECT FIXED: the old notes listed 'gender pay gap and menopause action plans' among 2027 measures with no commencement SI. VOLUNTARY action plans on gender equality and menopause took effect 6 April 2026; only the MANDATORY duties are future-dated (March 2027 public authorities, April 2027 private and voluntary sector). NOT REFLECTED IN THIS ENTRY AND WORTH ADDING: 25 August 2026 (electronic and workplace balloting for statutory trade union ballots) and 1 December 2026 (Seafarer Protection Regulations). Scotland carve-out from the page: the tribunal time limit increase from 3 to 6 months took effect for breach of employment contract claims in Scotland on 9 November 2026. Instruments are appearing roughly monthly, so this entry keeps a monthly recheck, not an annual one. Correct citation is ukpga/2025/36 - anything citing c. 35 is wrong. A correction slip to the Act dated 21 October 2026 exists. The scope block's per-provision extent was not re-verified today except section 25, confirmed E+W+S.",
   "used": []
  },
  {
