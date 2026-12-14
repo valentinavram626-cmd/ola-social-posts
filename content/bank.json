@@ -8607,7 +8607,9 @@
    "how_to_claim": "Upload a CSV report through the Submit an employment intermediary report service on GOV.UK using a Government Gateway account."
   },
   "notes": "The trap most often missed is the nil report. If you are a specified intermediary but supplied no workers in the quarter, you must still file a nil report by 5 February 2027 - silence is a late report and attracts the £250. Penalties escalate on a rolling 12-month count, so an intermediary already two quarters behind is at £1,000 per report. The replacement window runs to 5 May 2027, which means an error spotted in March can be corrected without a penalty for inaccuracy. Supplying workers to another intermediary rather than to the end client shifts the duty up the chain, which is why construction and care sector clients with layered contracts should check who actually holds the client contract.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "gift-aid-carry-back-claim-original-return-31-january",
@@ -9274,7 +9276,9 @@
    "how_to_claim": "Claim in writing to the card issuer or lender. If refused, complain to the firm and then to the Financial Ombudsman Service."
   },
   "notes": "The statutory wording trips people up both ways. The limits bite on the cash price of the SINGLE ITEM, not on what you actually put on the card — so a £3,000 sofa bought with a £50 deposit on a credit card and the rest in cash is still covered in full, because the item price is over £100 and under £30,000. Equally, buying ten £60 items in one £600 transaction is not covered, because each single item is under the limit. Debit cards get nothing under section 75 — the route there is chargeback, which is a card scheme rule rather than a legal right, is time-limited, and gives no claim against the lender. Section 75 has no fixed deadline of its own and runs for as long as the underlying contract claim does, which is why it still works against a retailer or airline that has gone bust. Section 75A, a separate provision, covers linked loans above £30,000 on different conditions.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "directors-loan-account-s455-charge-nine-month-rule",
@@ -12215,7 +12219,9 @@
    "how_to_claim": "You must apply to HMRC and reach a written agreement - a PSA is never automatic. Once it is in place you must tell HMRC the value of the benefits or expenses included in it every tax year, then pay the tax and Class 1B NIC by the October deadline. Payments of tax and NIC can be made at any time after the agreement is signed. Late or missing payment may attract a penalty or interest."
   },
   "notes": "No nation differences - a PSA is an HMRC agreement operating identically in England, Scotland, Wales and Northern Ireland. The gov.uk guide is also available in Welsh. Two confusions worth heading off. First, the two October dates are not alternatives you pick: 22 October applies only if you pay by an approved electronic method, and 19 October is the hard date for anything sent by post, so a cheque posted on 20 October is late. Second, Class 1B National Insurance is specific to PSAs and replaces the Class 1A you would otherwise pay on those benefits - it is not an extra charge on top. Note also that the application deadline (5 July) and the payment deadline (October) are more than three months apart and are frequently conflated; missing 5 July means no PSA for that year at all.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "employer-ni-relief-veterans-and-investment-zones",
@@ -13752,7 +13758,9 @@
    "how_to_claim": "Claim in writing to the airline direct and free of charge. The airline must explain the cause of the disruption, and if it says extraordinary circumstances applied it must justify that. If you get no reply within 8 weeks, or you are dissatisfied with the reply, escalate to the airline's alternative dispute resolution scheme or to the CAA's Passenger Advice and Complaints Team. Otherwise you can go to court within 6 years (5 in Scotland)."
   },
   "notes": "This is UK261 - the EU regulation as retained in UK law - not EU261, though the structure is the same. The compensation amounts are fixed sums in sterling per passenger and are entirely separate from, and on top of, your right to a refund or re-routing and the airline's duty of care (meals, refreshments, accommodation and transport while you wait). An ordinary technical fault is NOT an extraordinary circumstance: the CAA cites Jet2 v Huzar (England, 2014), while KLM v van der Lans (2015) left room for a hidden manufacturing defect or damage from sabotage or terrorism to qualify. Distance is measured for the flight, and the delay that counts is arrival at the destination, not departure. Claim direct - claims companies take a cut of money the airline must pay you anyway. One practical trap: the CAA's PACT service will not take a complaint where there is less than a year left to take legal action, so do not sit on a claim until year five.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "breathing-space-debt-respite-scheme",
@@ -14149,7 +14157,9 @@
    "how_to_claim": "The employer reports it on P11D or payrolls the benefit; the employee claims nothing."
   },
   "notes": "The zero-emission nil rate is stated at source for the van benefit charge only. Do NOT state that the van FUEL charge is nil for electric vans - that was not verified. Do not confuse the van fuel charge (£798) with the car fuel benefit multiplier (£29,200). Nation scope is inferred from the Act, not stated on the page read.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "ssp-reform-waiting-days-and-lower-earnings-limit",
@@ -14561,7 +14571,9 @@
    "how_to_claim": "Complete the re-declaration of compliance online through The Pensions Regulator's service. Legal responsibility stays with the employer even where a payroll bureau or adviser files it."
   },
   "notes": "The re-declaration is a filing obligation in its own right and the one most often missed, because the employer has already done the pension work and assumes the paperwork follows automatically - it does not. The Pensions Regulator states that a late or inaccurate re-declaration may lead to fines; it does not publish the penalty amounts on this page, so no figure is given here. The two dates are different and both matter: the re-enrolment DATE can be chosen anywhere in a six-month window around the third anniversary, but the re-declaration DEADLINE always runs five months from the third anniversary itself and does not move with the chosen date. UK-wide: automatic enrolment duties are mirrored in Northern Ireland legislation and The Pensions Regulator covers all four nations, so there is no national variation. This is NOT the same as the original declaration of compliance made when duties first started.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "charity-annual-return-deadline",
@@ -14879,7 +14891,9 @@
    "how_to_claim": "Quote the ARN or application reference on every contact with HMRC about a client. For paper 64-8, have the client date their signature and get the form to HMRC within six months of that date, or use digital authorisation via the agent services account instead."
   },
   "notes": "Source is HMRC Agent Update issue 149, published 19 November 2026 - the current issue as at 24 November 2026. The six-month rule is a NEW hard stop: a 64-8 signed in, say, March and posted in October will be rejected outright, not just queried. The ARN change is already live. This is an administrative change only - it does not alter what an authorised agent can do once authorisation is in place. Recheck when Agent Update 150 is published, and after the 2 December 2026 start date in case HMRC amends the guidance.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "mtd-income-tax-payments-split-two-accounts-31-january-2027",
@@ -15070,7 +15084,9 @@
    "how_to_claim": "The individual must act. Verify once - free with Companies House through GOV.UK One Login, or through an Authorised Corporate Service Provider, which may charge a fee Companies House does not set or publish - then connect the 11-character personal code to each role: a director gives it in the company's confirmation statement, a PSC gives it through the 'Provide identity verification details for a PSC' service. Nobody does it for you and Companies House cannot verify an identity on someone's behalf."
   },
   "notes": "CORRECTED 2 December 2026. The previous version of this entry framed 'end of March 2027' as a compliance DEADLINE. It is not. The only primary source for March 2027 is the Companies House news story of 18 November 2026, which says: 'By the end of March 2027, all companies will have met identity verification requirements linked to their confirmation statement or be on an appropriate pathway to compliance or enforcement action.' That is Companies House describing its own enforcement workload, not a date by which anyone must verify. The separate 225,000 figure is tied to '31 March 2027' only because that is the end of the financial year, and it counts registrar's-powers actions across the whole register, not identity verification enforcement. The real legal deadlines are in the past: the statutory transitional period ended at the end of 17 November 2026, the last existing non-director PSC window closed on 14 November 2026, and Companies House's own guidance has carried a change note since 19 November 2026 reading 'The 12 month transition period for identity verification has now passed.' The honest client message is therefore the opposite of a countdown: if a director or PSC is still unverified they are already in default and already exposed to a financial penalty, prosecution or referral to the Insolvency Service - there is nothing left to wait for. NOTE ON THE ID: this entry keeps the id 'companies-house-identity-verification-enforcement-march-2027' so downstream references do not break, but the id is now a misnomer and must never be read as a fact. Do not write copy saying 'you have until March 2027' or 'the deadline is March 2027'. The one genuine forward-looking 2027 date is 'no earlier than November 2027' for making identity verification compulsory for presenters and requiring third-party filing agents to be registered ACSPs, with at least 6 months' notice promised. One wording in the previous version - that the headline is 'the voluntary phase is over' - is also loose: the voluntary phase ended on 18 November 2025, not in 2026.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "vat-e-invoicing-mandate-1-april-2029",
