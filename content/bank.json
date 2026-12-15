@@ -27285,7 +27285,9 @@
    "how_to_claim": "nothing to claim: Class 4 is calculated from the profits on the Self Assessment return and collected with income tax, so 2026-27 Class 4 falls due with the 31 January 2028 balancing payment and is included in payments on account. A refund or deferment where the annual Class 4 maximum is exceeded because of concurrent employment does have to be applied for"
   },
   "notes": "Class 2 is no longer a liability for the self-employed: at or above the £7,105 Small Profits Threshold it is treated as paid and nothing is due, and below it nothing is due either but voluntary Class 2 at £3.65 a week is usually the cheapest way for a low-profit sole trader to buy a qualifying year. So someone with profits between £7,105 and £12,570 pays no Class 2 and no Class 4 and still gets a qualifying year. Class 4 gives no benefit entitlement of its own, it is a pure tax on profits. Class 2 is excluded from payments on account but Class 4 is included. The State Pension age exemption is tested at the start of the tax year. The 6 per cent main rate is still widely misquoted as the pre-April-2024 9 per cent. Landlords pay no Class 4 on rental profits.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "companies-house-id-verification-brp-no-longer-accepted",
@@ -27723,7 +27725,9 @@
    "how_to_claim": "Entitlement is automatic - the employer must pay it. Underpayment is reported to HMRC online via https://checkyourpay.campaign.gov.uk/, confidentially, at any time including after the job has ended, and HMRC says it takes around five minutes. Free confidential advice is available from the Acas Pay and Work Rights Helpline (contact details on acas.org.uk) and, in Northern Ireland, from the Labour Relations Agency (lra.org.uk)."
   },
   "notes": "HMRC press release published 14 December 2026. The genuinely NEW facts here are (a) the confirmation that National Minimum Wage enforcement transfers to the Fair Work Agency from April 2027 as part of wider workers' rights enforcement reform, and (b) the 2025 to 2026 enforcement figures. The April 2027 rates themselves are already a separate subject in the bank, as are the accommodation offset and the six-year record-keeping duty - do not repeat those. UNRESOLVED, DO NOT ASSERT EITHER WAY: section 158(1)(a) of the Employment Rights Act 2025 provides that Part 2 of that Act, which creates the Fair Work Agency, extends to England and Wales and Scotland, while section 158(4) provides that an amendment made by the Act has the same extent as the provision amended - and the National Minimum Wage Act 1998 is UK-wide. It could not be established from primary source whether the Fair Work Agency will enforce the minimum wage in Northern Ireland. Say only what HMRC says: enforcement transfers to the FWA from April 2027. Do not claim or deny Northern Ireland coverage. (Verified at https://www.legislation.gov.uk/ukpga/2025/36/section/158, read 2026-12-15.) Other points worth using: tips received at work cannot legally count towards minimum wage pay; the two most common causes of underpayment are deductions (tools, equipment, uniform) and unpaid working time (opening up, closing, cleaning, mandatory training, travel between work locations). Policy sits with the Department for Business, Innovation, Science and Trade, not HMRC.",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "overpayment-relief-four-year-limit-earlier-years",
@@ -27873,7 +27877,9 @@
    "how_to_claim": "Nothing to claim - it is a liability, not a relief. You must complete the student and postgraduate loan boxes on the return and give your plan type (if you do not know it, check your online repayment account). HMRC calculates the repayment from the return and it falls due with the 31 January balancing payment."
   },
   "notes": "This is the trap for a borrower whose PAYE salary sits near or under the plan threshold but who has dividends, savings interest or rental profit: cross £2,000 of unearned income and the WHOLE amount is thrown into the calculation, not just the excess. The annual threshold still applies even where the only income is unearned (CSLM16035). Where a borrower has more than one of plan 1, 2, 4 or 5, the lowest repayment threshold applies (reg 29(5A)). Nation: plan 4 is for Scottish borrowers and Northern Ireland borrowers are on plan 1 - the £2,000 rule is identical for all plan types, so this states cleanly as one UK row. Confusion to avoid: the worked examples in CSLM16035 use an obsolete threshold of £17,495; use the current plan thresholds on the gov.uk page (already banked as student-loan-repayment-thresholds).",
-  "used": []
+  "used": [
+   "2026-12-15"
+  ]
  },
  {
   "id": "provisional-figures-tax-return-box-20",
