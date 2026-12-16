@@ -1,0 +1,123 @@
+[
+ {
+  "id": "ola-ro-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gândul zilei",
+  "hero": "Opt zile până la Crăciun. Ce închei acum nu te mai caută în ianuarie.",
+  "sub": "Nu tot. Doar două-trei lucruri pe care le amâni de o lună: o factură de trimis, un extras de descărcat, un mesaj fără răspuns. Le faci azi și intri altfel în sărbători.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Vino o jumătate de oră, gratuit, și întreabă tot ce nu ai înțeles.",
+  "sub": "Ne uităm împreună peste firma ta și îți spunem ce ai de făcut mai departe. Dacă rămâi cu noi, ne bucurăm. Dacă nu, tot pleci cu răspunsuri. Luni până vineri, 10–16.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Mutarea de la contabilul de dinainte o facem noi, de la un capăt la altul.",
+  "sub": "Scriem professional clearance letter, cerem actele și le verificăm înainte să pornim. Tu ne dai doar acordul scris. Discuția incomodă cu vechiul contabil nu cade pe tine.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Termenele le urmărim noi, ca să nu le ții tu minte.",
+  "sub": "Conturile de depus la Companies House, corporation tax de plătit, salariile de raportat — stau în calendarul nostru și te anunțăm din timp. Un cost pe lună, știut dinainte.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-05-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Firma a închis anul pe 31 martie? Conturile se depun până pe <em>31 decembrie</em>.",
+  "sub": "Nouă luni de la încheierea anului, la Companies House — nu e un termen de taxe. Primele conturi ale unei firme noi, dacă acoperă peste 12 luni, au alt termen.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Firma plătește Statutory Maternity Pay și poate primi înapoi <em>109%</em>.",
+  "sub": "Small Employers' Relief: 100% plus 9%. Peste £45,000 Class 1 National Insurance în anul fiscal complet dinainte de qualifying week, 92%. Statutory Sick Pay nu se recuperează.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Ajutorul de urgență se dă doar local: prag de venit <em>£38,000</em> pe an.",
+  "sub": "Crisis Payment, de la Luton Borough Council, pentru cine locuiește în Luton, de la 16 ani. O cerere la șase luni și doar pentru o criză, nu pentru un venit mic constant.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma zilei",
+  "setup": "I-am urat Crăciun fericit. A răspuns în două minute.",
+  "punch": "La factură tace de trei luni.",
+  "hook": "Deci telefonul funcționează. Factura emisă intră în cifra de afaceri, dar banii nu sunt încă în cont.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma serii",
+  "setup": "Am găsit bonul. L-am ținut un an în portofel.",
+  "punch": "Acum e o hârtie albă.",
+  "hook": "Bonurile termice se șterg în câteva luni. Fă-le poză în ziua în care le primești — copia digitală ține loc de original.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Citatul serii",
+  "line": "Omul care nu se gândește la ce e departe va avea necazuri aproape.",
+  "attrib": "Confucius"
+ }
+]

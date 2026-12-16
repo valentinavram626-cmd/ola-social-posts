@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ola-en-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Thought of the day",
+    "hero": "Eight days to Christmas, and the thing you built is <em>still here</em>.",
+    "sub": "The year was not all good. The shutters still went up most mornings and somebody got paid. That is a year of trading. Pick the day you close, and pay yourself before you do.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "Your paperwork is <em>yours</em>. Ask for your own copy and keep it.",
+    "sub": "Ask for last year's accounts, the returns filed in your name and the figures behind them. If you move to us, we request them once you authorise us in writing.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "One fixed fee a month, agreed before we start, and <em>that is the bill</em>.",
+    "sub": "Your year-end accounts prepared and filed, your tax return done and sent in, your VAT returns when they fall due. Anything else we quote before we start, never after.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-04-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Joke of the day",
+    "setup": "The card machine has never once failed on a quiet Tuesday.",
+    "punch": "It waits for the Christmas rush.",
+    "hook": "Keep a second way to take money this week. The only sale that definitely costs you is the one you cannot take.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-05-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Evening quote",
+    "line": "It was not by gold or by silver, but by labour, that all the wealth of the world was originally purchased.",
+    "attrib": "Adam Smith"
+  }
+]
