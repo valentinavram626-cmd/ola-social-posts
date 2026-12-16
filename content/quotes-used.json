@@ -22,5 +22,17 @@
   "brand": "ola",
   "author": "Julius Caesar",
   "quote": "Oamenii cred bucuros ceea ce își doresc. (fere libenter homines id quod volunt credunt — De Bello Gallico, III, 18)"
+ },
+ {
+  "date": "2026-12-17",
+  "brand": "ola",
+  "author": "Confucius",
+  "quote": "Omul care nu se gândește la ce e departe va avea necazuri aproape."
+ },
+ {
+  "date": "2026-12-17",
+  "brand": "ola",
+  "author": "Adam Smith",
+  "quote": "It was not by gold or by silver, but by labour, that all the wealth of the world was originally purchased."
  }
 ]
