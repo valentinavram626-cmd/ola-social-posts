@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ola-ro-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Gândul zilei",
+    "hero": "Ce faci în săptămâna asta liniștită se vede în ianuarie.",
+    "sub": "Două ore acum, cu actele puse la punct, îți cumpără un ianuarie fără panică. Disciplina nu se vede în ziua în care o ai, ci în anul care vine după.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Vino la Ola Accountancy",
+    "hero": "Noi vorbim cu vechiul contabil. Tu nu dai niciun telefon.",
+    "sub": "Preluăm tot dosarul și trimitem noi scrisoarea profesională de clearance. Tu semnezi o autorizare, atât. Noi ținem minte datele, inclusiv 31 ianuarie.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Vino la Ola Accountancy",
+    "hero": "Un tarif lunar fix și un om care chiar răspunde la telefon.",
+    "sub": "Știi de la început cât plătești în fiecare lună, fără surprize la final. Iar când suni, îți răspunde cineva care vorbește românește și îți explică pe înțeles.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-04-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Vino la Ola Accountancy",
+    "hero": "<em>Primele 30 de minute</em> sunt gratuite, chiar și în decembrie.",
+    "sub": "O jumătate de oră în care te ascultăm și îți spunem limpede ce ai de făcut și până când. Fără plată și fără obligații, chiar dacă nu lucrăm împreună după.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-05-edu",
+    "kind": "edu",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Educație financiară cu Ola Accountancy",
+    "hero": "Venitul tău se dovedește cu <em>două acte</em>, nu cu unul.",
+    "sub": "SA302 acoperă ultimii 4 ani, iar tax year overview orice an, din contul tău HMRC. Întreabă întâi cine îți dă creditul dacă acceptă varianta tipărită de tine.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-06-edu",
+    "kind": "edu",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Educație financiară cu Ola Accountancy",
+    "hero": "<em>Un singur telefon</em> pentru angajat, fără impozit și National Insurance.",
+    "sub": "Condiția e ca abonamentul să fie pe firmă. Dacă e pe numele angajatului și îi deconți factura, devine salariu cu Class 1 National Insurance. Al doilea telefon se impozitează.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-07-edu",
+    "kind": "edu",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Educație financiară cu Ola Accountancy",
+    "hero": "Copilul face febră la șapte dimineața. Ai dreptul să pleci.",
+    "sub": "Time off for dependants: timp rezonabil, neplătit, din prima zi. Valabil în Anglia, Țara Galilor și Scoția, numai pentru angajați. O programare știută dinainte nu intră.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-08-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Gluma zilei",
+    "setup": "Fiecare contabil are un client care trimite „toate actele”.",
+    "punch": "Patru poze. Trei cu degetul lui.",
+    "hook": "Trimite-ne factura în PDF, din aplicația băncii sau din email. Intră direct în contabilitate, fără întrebări suplimentare.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-09-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Gluma serii",
+    "setup": "„O fac săptămâna viitoare.” A zis-o în octombrie.",
+    "punch": "Azi e 30 ianuarie. Tot săptămâna viitoare.",
+    "hook": "Self Assessment se depune până pe 31 ianuarie. Noi începem acum, ca săptămâna viitoare să fie liberă.",
+    "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+  },
+  {
+    "id": "ola-ro-10-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed",
+      "story"
+    ],
+    "slot": "Citatul serii",
+    "line": "Călătoria de o mie de mile începe cu un singur pas.",
+    "attrib": "Lao Tzu"
+  }
+]

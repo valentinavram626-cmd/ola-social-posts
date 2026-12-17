@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ola-en-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Thought of the day",
+    "hero": "The quiet week is where <em>next year</em> gets decided.",
+    "sub": "Nobody notices a tidy December. Twelve months on, you do: the figures are already in one place, nothing is missing, and January is a week like any other.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "We handle the whole move from your old accountant.",
+    "sub": "You give us their name. We write the professional clearance letter, collect your records and take it from there. We watch the dates so you don't have to.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "One fixed monthly fee, and a person who answers the phone.",
+    "sub": "The first half hour is free: you tell us where you are, we tell you what the monthly fee would be. After that, one fee a month and the same person answering.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-04-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Joke of the day",
+    "setup": "The paperwork can wait. It is nearly Christmas.",
+    "punch": "That was four Christmases ago.",
+    "hook": "31 January is the tax return deadline. Bring us the carrier bag of receipts, in whatever state it is in.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-05-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Evening quote",
+    "line": "Nothing ever comes to me, that is worth having, except as the result of hard work.",
+    "attrib": "Booker T. Washington"
+  }
+]
