@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ola-en-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Thought of the day",
+    "hero": "A week away is not lost time. It is the week the business runs itself.",
+    "sub": "Decide the day you stop and the day you start, tell your customers both, and then let the week be a week. Whatever still works while you are away was built properly.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "Message us and a person answers, one who already knows your file.",
+    "sub": "Not a form, not a reference number, not a new name every time you write. We read what you send and we answer it ourselves, Monday to Friday, 10:00 to 16:00.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "<em>One fixed monthly fee</em>, agreed in writing before any work starts.",
+    "sub": "You see the figure first and you agree to it before we touch anything. It does not go up in March because the year turned out busier, and no extra bill arrives at the end.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-04-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Joke of the day",
+    "setup": "Every January, this is the year the books get done monthly.",
+    "punch": "By March, monthly means once.",
+    "hook": "A month of paperwork is a short job. A year of it is a weekend. Pick a date each month and keep it like a client meeting.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-05-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Evening quote",
+    "line": "Until we can manage time, we can manage nothing else.",
+    "attrib": "Peter Drucker"
+  }
+]

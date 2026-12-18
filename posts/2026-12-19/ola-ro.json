@@ -1,0 +1,123 @@
+[
+ {
+  "id": "ola-ro-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gândul zilei",
+  "hero": "Nu trebuie să termini tot până la Crăciun. Ajunge să știi unde ai rămas.",
+  "sub": "Scrie pe o foaie trei lucruri neterminate și pune o dată lângă fiecare. Atât. Un an nu se închide într-o zi, dar se închide mult mai ușor când știi ce ai de făcut.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Plătești un tarif pe lună și întrebările intră în el.",
+  "sub": "Îl știi de la început și rămâne același în fiecare lună. Mesajele și telefoanele nu se taxează separat, așa că întrebi când ai nevoie, nu când îți permiți.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Schimbi contabilul când vrei tu, nu într-o anumită lună.",
+  "sub": "Cerem noi actele și corespondența de la contabilul de dinainte și vorbim tot noi cu el. Tu semnezi o autorizare, atât.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Prima discuție e gratuită și ține <em>30 de minute</em>.",
+  "sub": "Ne spui ce ai pe cap — self-employed, o firmă mică, o declarație pe care o tot amâni, o scrisoare de la HMRC — și afli ce ai de făcut și până când. Luni–vineri, 10–16.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-05-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Taxa de membru plătită de tine aduce impozitul înapoi, pe <em>cinci ani fiscali</em>.",
+  "sub": "Doar angajații obligați să fie membri, și numai la organizațiile de pe List 3, lista HMRC. Scutirea nu se aplică taxei plătite de angajator, nici unui life membership.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Ai vândut în pierdere? Ai <em>4 ani</em> ca să anunți pierderea și să o folosești.",
+  "sub": "Nu se cere pe un bun vândut sau dat soției, soțului ori unui civil partner, nici pe mașina personală. Către rude sau parteneri de afaceri, doar contra unui câștig de la ei.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Cu cel mult <em>£10,000</em> pe an din economii și investiții, ceri impozitul înapoi.",
+  "sub": "Formularul se cheamă R40 și acoperă și dobânda dintr-o despăgubire PPI. În Self Assessment sau peste limite, cererea merge prin declarație; în afara UK, alt formular.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma zilei",
+  "setup": "Sâmbătă seara. „Am o întrebare scurtă pentru contabil.”",
+  "punch": "Patruzeci de minute mai târziu, tot scurtă.",
+  "hook": "Întrebarea scurtă e de obicei cea importantă. O lămurire ia un minut, o corectură ia mult mai mult.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma serii",
+  "setup": "„Am păstrat toate bonurile, exact cum mi-ai zis.”",
+  "punch": "Sunt în pungă. Toate. Din 2024.",
+  "hook": "Bonurile pe hârtie termică se șterg în câteva luni, iar un bon șters nu mai dovedește nimic. Fă-le poză când le primești.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Citatul serii",
+  "line": "Nimic mare nu se face dintr-odată. Nici strugurele, nici smochina. Întâi înflorește, apoi rodește, apoi se coace.",
+  "attrib": "Epictet"
+ }
+]
