@@ -7477,7 +7477,7 @@
  {
   "id": "mandatory-payrolling-benefits-in-kind-rti-april-2027",
   "verified": "2026-12-02",
-  "recheck_after": "2027-02-28",
+  "recheck_after": "2027-01-08",
   "brands": [
    "bham",
    "en",
@@ -7555,7 +7555,7 @@
    "automatic": false,
    "how_to_claim": "The payrolling duty is automatic and not a claim. The EXCEPTION must be claimed: apply online at https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits, signing in with Government Gateway (create credentials if needed). You need the business name and address, the PAYE reference in the format 123/AB456, and for each employee their full name, National Insurance number (or date of birth if they have none), payroll or works number if available, and the exception start date, which must be on or after the date you submit. Unlimited employees can go on one form, added individually or uploaded on the spreadsheet template provided in the form. Progress can be saved but the form must be submitted within 28 days. You get an email with an application reference; HMRC only contacts you if it cannot process the application. You cannot change a submitted form - send a new one. Keep records of who was included, what was submitted, the submission date and the reference."
   },
-  "notes": "CORRECTION 1 December 2026: gov.uk corrected the exception eligibility rule. HMRC's change note reads 'Guidance has been corrected to say that to be eligible for an exception, globally mobile employees need to be likely to receive benefits or expenses in at least 2 tax periods in a tax year.' Both conditions must be met: at least 2 tax periods, AND the employer believes it will not have enough information to payroll the benefits when the employee receives them. Five things get misread. First, the start date moved - it was 6 April 2026, Budget 2026 pushed phase one to 6 April 2027. Second, it is phased, not a single switch: company cars and fuel, vans and fuel, and medical insurance in 2027, most of the rest in 2028, and employer-provided loans and living accommodation at neither date. Third, globally mobile employees are not automatically outside the rules - the employer has to apply for an exception, and HMRC can refuse to process an application whose details do not match its records. Fourth, an exception is all-or-nothing for that employee: it covers every benefit in kind, you cannot payroll some and P11D others. Fifth, an exception changes only how and when benefits are reported - it does not change the amount of Income Tax or National Insurance due or how it is calculated, and existing PAYE obligations for globally mobile employees, including EP Appendix arrangements, are unaffected. An exception continues into following tax years unless an end date was given or the employer tells HMRC it has ended, and it can only end on 5 April. Employees should expect a bigger in-year PAYE deduction from April 2027; HMRC says it will remove the mandated current-year benefit from tax codes to prevent double taxation. Penalties can be waived for non-deliberate inaccuracies for 2027-28 only. Secondary legislation on exactly how benefits and Class 1A NICs are reported and paid is still to come. Exceptions cannot be backdated, and you must keep payrolling until the exception start date you gave HMRC.",
+  "notes": "CORRECTION 1 December 2026: gov.uk corrected the exception eligibility rule. HMRC's change note reads 'Guidance has been corrected to say that to be eligible for an exception, globally mobile employees need to be likely to receive benefits or expenses in at least 2 tax periods in a tax year.' Both conditions must be met: at least 2 tax periods, AND the employer believes it will not have enough information to payroll the benefits when the employee receives them. Five things get misread. First, the start date moved - it was 6 April 2026, Budget 2026 pushed phase one to 6 April 2027. Second, it is phased, not a single switch: company cars and fuel, vans and fuel, and medical insurance in 2027, most of the rest in 2028, and employer-provided loans and living accommodation at neither date. Third, globally mobile employees are not automatically outside the rules - the employer has to apply for an exception, and HMRC can refuse to process an application whose details do not match its records. Fourth, an exception is all-or-nothing for that employee: it covers every benefit in kind, you cannot payroll some and P11D others. Fifth, an exception changes only how and when benefits are reported - it does not change the amount of Income Tax or National Insurance due or how it is calculated, and existing PAYE obligations for globally mobile employees, including EP Appendix arrangements, are unaffected. An exception continues into following tax years unless an end date was given or the employer tells HMRC it has ended, and it can only end on 5 April. Employees should expect a bigger in-year PAYE deduction from April 2027; HMRC says it will remove the mandated current-year benefit from tax codes to prevent double taxation. Penalties can be waived for non-deliberate inaccuracies for 2027-28 only. Secondary legislation on exactly how benefits and Class 1A NICs are reported and paid is still to come. Exceptions cannot be backdated, and you must keep payrolling until the exception start date you gave HMRC. RECHECK PULLED FORWARD 18 December 2026 from 2027-02-28: HMRC said in Agent Update 150 (16 December 2026) that it expected to publish the draft regulations for mandatory payrolling 'before the new year'. Checked 18 December 2026 - https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind still shows Published 9 November 2026 with NO 'Last updated' line and no reference to draft regulations, so the regulations have not appeared with 13 days of the year left. Re-check in early January: if this entry asserts anywhere that draft regulations exist or are imminent, that must be corrected.",
   "used": []
  },
  {
@@ -7880,14 +7880,14 @@
  },
  {
   "id": "iht-unused-pension-funds-and-death-benefits-april-2027",
-  "verified": "2026-11-16",
+  "verified": "2026-12-18",
   "recheck_after": "2027-02-28",
   "brands": [
    "bham",
    "en",
    "ola"
   ],
-  "title": "Inheritance Tax on unused pension funds and death benefits from 6 April 2027",
+  "title": "Inheritance Tax on unused pension funds and death benefits from 6 April 2027 - including Scottish Confirmation, trusts and the Income Tax interaction",
   "official_page": "https://www.gov.uk/government/publications/inheritance-tax-unused-pension-funds-and-death-benefits/inheritance-tax-unused-pension-funds-and-death-benefits",
   "figures": [
    {
@@ -7907,17 +7907,47 @@
     "what": "the period after the date of death for which that withholding of death benefits can apply",
     "source": "https://www.gov.uk/government/publications/inheritance-tax-unused-pension-funds-and-death-benefits/inheritance-tax-unused-pension-funds-and-death-benefits",
     "read": "2026-11-16"
+   },
+   {
+    "value": "6 April 2027",
+    "what": "the measure takes effect for deaths on or after this date, bringing most unused pension funds and pension death benefits into the value of the estate for Inheritance Tax; legislated for in Finance Act 2026",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-on-pensions-technical-note-3/technical-note-3-further-information-on-inheritance-tax-and-pensions",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "form C1",
+    "what": "the Scottish application for Confirmation (the Scottish equivalent of probate), which must include an inventory of the estate, the death certificate, a bond of caution where required and proof of payment of Inheritance Tax - including tax attributable to the notional pension property - before the sheriff court grants Confirmation",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-on-pensions-technical-note-3/technical-note-3-further-information-on-inheritance-tax-and-pensions",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "14 days",
+    "what": "period within which a pension scheme administrator must reject an invalid or incomplete withholding notice and tell the person who submitted it why; a valid notice has effect from its date of receipt",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-on-pensions-technical-note-3/technical-note-3-further-information-on-inheritance-tax-and-pensions",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "£325,000",
+    "what": "cap on the spouse or civil partner exemption where the member was a long-term UK resident but the surviving spouse or civil partner is not, under section 18(2) IHTA 1984, unless an election is made under section 267ZA",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-on-pensions-technical-note-3/technical-note-3-further-information-on-inheritance-tax-and-pensions",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "2 years",
+    "what": "Finance Bill 2026-27 includes a provision to remove the income tax charge where death benefits were not paid within 2 years of the member's death - DRAFT, in a Bill still at Public Bill Committee on 17 December 2026",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-on-pensions-technical-note-3/technical-note-3-further-information-on-inheritance-tax-and-pensions",
+    "read": "2026-12-18"
    }
   ],
   "scope": {
-   "nation": "UK-wide. Inheritance Tax is reserved, so this applies in England, Scotland, Wales and Northern Ireland.",
-   "who": "Estates within the scope of Inheritance Tax where the person who died held unused pension funds or where pension death benefits are paid, and the people who deal with them — beneficiaries, personal representatives and their advisers, plus pension scheme administrators who must share information.",
-   "excluded": "Death in service benefits payable from a registered pension scheme are excluded. So are dependants' scheme pensions from a defined benefit arrangement or a collective money purchase arrangement. Death benefits passing to a surviving spouse or civil partner, or to a registered charity, keep their existing exemption. And most estates are unaffected: HMRC states that most estates will continue to have no Inheritance Tax liability after 6 April 2027 and will have no extra interaction with HMRC.",
-   "from_when": "Deaths on or after 6 April 2027. Deaths before that date are not affected.",
+   "nation": "UK-wide - Inheritance Tax is reserved, so the charge itself applies identically in England, Wales, Scotland and Northern Ireland. BUT THE PROCESS DIFFERS IN SCOTLAND: Confirmation is the Scottish equivalent of probate, and on intestacy the estate is administered by an executor dative appointed by decree dative of the sheriff court, often after a bond of caution is obtained under the Confirmation of Executors (Scotland) Act 1823 as updated by the Succession (Scotland) Act 2016. An executor dative is treated as a personal representative for Inheritance Tax. Confirmation cannot be granted until the Inheritance Tax due - including tax attributable to the notional pension property - has been dealt with, and the form C1 application must carry proof of payment. Corrective inventories are required for Scotland. A prospective personal representative in Scotland can give withholding and payment notices while still going through the intestacy process; the pensions change does not alter the existing Confirmation procedure itself.",
+   "who": "Estates within the scope of Inheritance Tax where the person who died held unused pension funds or where pension death benefits are paid, and the people who deal with them - beneficiaries, personal representatives, prospective personal representatives (defined in section 226A(12) IHTA 1984 as someone with reason to believe they will become a personal representative), executors dative in Scotland, their advisers, and pension scheme administrators and trustees who must share information and may become jointly liable.",
+   "excluded": "Death in service benefits payable from a registered pension scheme are excluded. So are dependants' scheme pensions from a defined benefit arrangement or a collective money purchase arrangement. Death benefits passing to a surviving spouse or civil partner, or to a registered charity, keep their existing exemption - but note the limit: where the member was a long-term UK resident and the surviving spouse or civil partner is not, the spouse exemption is generally capped at £325,000 under section 18(2) IHTA 1984 unless a section 267ZA election is made. In Scotland, ownerless estates falling to the Crown as ultimus haeres property are exempt from Inheritance Tax, unless a relative later proves a claim and takes over the estate. And most estates are unaffected: HMRC states that most estates will continue to have no Inheritance Tax liability after 6 April 2027 and will have no extra interaction with HMRC. A pension scheme administrator does NOT become jointly liable unless a valid withholding notice is in place and it paid a benefit in breach of that notice.",
+   "from_when": "Deaths on or after 6 April 2027. Deaths before that date are not affected. The charge is legislated for in Finance Act 2026, so the primary law is in force; secondary legislation and guidance are still to come.",
    "automatic": true,
-   "how_to_claim": "Nothing to claim. Personal representatives are liable for reporting and paying any Inheritance Tax due on unused pension funds and death benefits; pension scheme administrators must provide information and support payment."
+   "how_to_claim": "Nothing to claim for the charge itself. Personal representatives - and prospective personal representatives, who from 6 April 2027 can also give a payment notice where there is no Will or no named executor willing or able to act - are responsible for reporting and paying. Pension scheme administrators must provide information and support payment. For qualifying non-UK pension schemes structured as trusts, the trustees must ALSO deliver an account under section 216(1)(b) IHTA 1984 and are liable under section 200(1)(b) or (c) alongside the personal representatives. A beneficiary who bears the Inheritance Tax after paying income tax on the full benefit can claim income tax relief in their Self Assessment return; a beneficiary taking drawdown and paying income tax only on withdrawals does not need to claim separate relief."
   },
-  "notes": "The thing clients get wrong is thinking pensions are still outside the estate — from deaths on or after 6 April 2027 most unused pension funds count. But the headline must not be overstated: the spouse and civil partner exemption and the charity exemption survive, death in service benefits from a registered scheme are out, and HMRC itself says most estates will still pay no Inheritance Tax. The reporting and payment burden sits with personal representatives, not the pension scheme, so executors face a new information-gathering job. This is legislated policy with the detail still settling, so recheck before using any figure beyond the start date.",
+  "notes": "Re-verified 18 December 2026 against Inheritance Tax on Pensions: Technical note 3, published 16 December 2026 - the third and FINAL note. HMRC states it is 'not draft guidance' and that the charge is legislated for in Finance Act 2026, with secondary legislation and guidance still to come before April 2027. FOUR THINGS THIS ENTRY WAS MISSING. (1) SCOTLAND: Confirmation is the Scottish equivalent of probate and the whole intestacy route differs - executor dative, decree dative from the sheriff court, bond of caution, form C1 with proof of IHT payment before Confirmation is granted, corrective inventories. Saying only 'IHT is reserved so it applies UK-wide' is true of the charge and useless about the process; Scottish clients need the Confirmation wording. The genuinely helpful point: a prospective PR can give withholding and payment notices WHILE still going through the Scottish process, so the pension does not have to wait for Confirmation. (2) TRUSTS AND THE SPOUSE EXEMPTION: new s18(3A) IHTA 1984 saves the spouse/civil partner exemption where the scheme administrator exercises discretion in their favour after death, and s18(3A)(c) disapplies the 12-month limit in s18(3), so a slow trustee decision no longer costs the exemption. But the exemption is NOT unlimited: a non-long-term-UK-resident surviving spouse is capped at £325,000 unless a s267ZA election is made. The old blanket 'keeps its existing exemption' line overstated it. Also, for QNUPS held in trust, trustees must deliver an account and are liable alongside the PRs, so 'liability sits with the PRs, not the scheme' needs qualifying. (3) INCOME TAX INTERACTION: PAYE still applies on death benefits; a beneficiary who bore the IHT after paying income tax on the full amount claims relief through Self Assessment, while a drawdown beneficiary does not need to. Finance Bill 2026-27 would remove the income tax charge where benefits were not paid within 2 years of death (DRAFT). Budget 2026 announced a new LUMP SUM DEATH BENEFIT EXCESS CHARGE replacing the current treatment of excess over the lump sum and death benefit allowance as the beneficiary's taxable pension income, for lump sums paid to individuals only (ANNOUNCED, not law - do not write it as settled). (4) NOTICE MECHANICS: a withholding notice is valid from date of receipt; an administrator must reject an incomplete one within 14 days with reasons; a rejected notice must be re-given and runs from the new date; joint liability only bites where a valid notice was in place and breached. CAVEAT: the 50% and 15-month figures in this entry were NOT re-read on 18 December 2026 - technical note 3 neither restates nor contradicts them, so re-read the main policy paper before publishing either. The thing clients get wrong remains thinking pensions are still outside the estate, but the headline must not be overstated: the spouse and charity exemptions survive, death in service from a registered scheme is out, and HMRC itself says most estates will still pay no Inheritance Tax.",
   "used": []
  },
  {
@@ -8362,20 +8392,20 @@
  },
  {
   "id": "csop-emi-option-limits-april-2027",
-  "verified": "2026-11-17",
-  "recheck_after": "2027-04-10",
+  "verified": "2026-12-18",
+  "recheck_after": "2027-02-28",
   "brands": [
    "en",
    "ola"
   ],
-  "title": "CSOP and EMI Share Option Limits Rise from April 2027",
+  "title": "CSOP (rebranded 'EMI2') and EMI Option Changes from April 2027 - £120,000 Limit, 15-Year Exercise Period",
   "official_page": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives",
   "figures": [
    {
     "value": "£120,000",
-    "what": "new CSOP individual share option limit from 6 April 2027",
-    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
-    "read": "2026-11-17"
+    "what": "new CSOP individual share option limit from 6 April 2027, up from £60,000",
+    "source": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives/changes-to-employee-share-schemes",
+    "read": "2026-12-18"
    },
    {
     "value": "£60,000",
@@ -8384,33 +8414,39 @@
     "read": "2026-11-17"
    },
    {
-    "value": "15 years",
-    "what": "new maximum CSOP exercise period from 6 April 2027 (current tax-free window is between 3 and 10 years after grant)",
-    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
-    "read": "2026-11-17"
+    "value": "10 years to 15 years",
+    "what": "extension of the maximum CSOP exercise period from 6 April 2027; CSOP option agreements already in existence before 6 April 2027 can be amended to take the longer period without losing the scheme's tax advantages",
+    "source": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives/changes-to-employee-share-schemes",
+    "read": "2026-12-18"
    },
    {
-    "value": "180 days",
-    "what": "new window to exercise EMI options after a disqualifying event, from 6 April 2027",
-    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
-    "read": "2026-11-17"
+    "value": "90 days to 180 days",
+    "what": "extension of the window to exercise EMI options after a disqualifying event, from 6 April 2027; also applies to EMI agreements in existence before 6 April 2027 where the disqualifying event occurs on or after 6 April 2027",
+    "source": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives/changes-to-employee-share-schemes",
+    "read": "2026-12-18"
    },
    {
-    "value": "15 years",
-    "what": "extended period for which certain shares and options reserved by third parties are excepted from the disguised remuneration rules",
-    "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
-    "read": "2026-11-17"
+    "value": "10 years to 15 years",
+    "what": "extension of the period for which certain share options reserved by third parties are excepted from the disguised remuneration 'earmarking' rules; applies to unexercised agreements in existence before 6 April 2027",
+    "source": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives/changes-to-employee-share-schemes",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "EMI2",
+    "what": "the name by which CSOP 'will now be referred to', per the policy paper's Policy objective section - a government naming convention announced at Budget 2026, not a statutory rename; the legislation still amends the Schedule 4 ITEPA 2003 CSOP code",
+    "source": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives/changes-to-employee-share-schemes",
+    "read": "2026-12-18"
    }
   ],
   "scope": {
    "nation": "United Kingdom",
-   "who": "Companies that operate a Schedule 4 Company Share Option Plan or an Enterprise Management Incentives scheme, and the employees and directors holding options under them. Also companies arranging to become controlled by an Employee Ownership Trust, where the existing EMI exception is being extended.",
-   "excluded": "A company that does not operate a tax-advantaged CSOP or EMI scheme gets nothing from this — it is not a relief you claim, it is a change to scheme limits. Options granted before 6 April 2027 stay under the current £60,000 CSOP limit until the change takes effect; there is no retrospective uplift. The £120,000 is not per plan: the CSOP limit is tested on the aggregate market value at grant across the individual's subsisting options under that scheme AND under any other Schedule 4 CSOP run by the same company or an associated company, so running a second plan does not double it. The limit is fixed at grant and is not recalculated if the share price later falls. The measure does not change the EMI individual option limit or the EMI company size and trade qualifying tests, so a company too large for EMI is still too large for EMI.",
+   "who": "UK companies that operate, may choose to operate, or offer share option plans such as a Schedule 4 Company Share Option Plan (CSOP, which the government will now refer to as 'EMI2') or an Enterprise Management Incentives (EMI) scheme, and the employees of those companies. Also companies with arrangements in place to become controlled by an Employee Ownership Trust, where the existing EMI exception is being extended.",
+   "excluded": "A company that does not operate a tax-advantaged CSOP or EMI scheme gets nothing from this - it is not a relief you claim, it is a change to scheme limits. The £120,000 limit applies only to options GRANTED on or after 6 April 2027; there is no retrospective uplift of the limit for earlier grants, which stay at £60,000. The other three changes DO reach back: pre-6 April 2027 CSOP agreements can be amended for the 15-year exercise period, the 15-year disguised remuneration periods apply to unexercised pre-existing agreements, and the 180-day EMI window applies to pre-existing EMI agreements where the disqualifying event falls on or after 6 April 2027. The £120,000 is not per plan: the CSOP limit is tested on the aggregate market value at grant across the individual's subsisting options under that scheme AND under any other Schedule 4 CSOP run by the same company or an associated company, so running a second plan does not double it. The limit is fixed at grant and is not recalculated if the share price later falls. The measure does not change the EMI individual option limit or the EMI company size and trade qualifying tests, so a company too large for EMI is still too large for EMI. The 'EMI2' rebrand gives no new scheme and no new reliefs - it is a name.",
    "from_when": "6 April 2027",
    "automatic": false,
-   "how_to_claim": "Nothing to claim, but scheme rules, option agreements and the plan's exercise-period drafting will need amending to use the higher limit and longer window. The change is to be legislated in Finance Bill 2026-27 and is not yet law."
+   "how_to_claim": "Nothing to claim, but scheme rules, option agreements and the plan's exercise-period drafting will need amending to use the higher limit and longer window. The change is to be legislated in Finance Bill 2026-27, which was at Public Bill Committee on 17 December 2026 and is NOT yet law."
   },
-  "notes": "The policy paper was first published at Budget on 28 October 2026 and UPDATED on 12 November 2026 (impacts table added) — the 12 November update is what is new this week. The figures are not on the policy paper itself; they are in the Budget 2026 Overview of Tax Legislation and Rates, measure 1.6. Doubling the CSOP individual limit to £120,000 and stretching the exercise window to 15 years makes CSOP a realistic option for owner-managed companies that outgrew EMI, which is the practical point for clients. Two traps: the limit is aggregated across associated companies, and the removal of the CSOP/EMI limit interaction only takes effect from 6 April 2027, so an option granted in, say, February 2027 is still caught by the old interaction. Nothing should be granted on the new basis before the Finance Bill is enacted.",
+  "notes": "Published at Budget on 28 October 2026; updated 12 November 2026 (impacts table) and 17 DECEMBER 2026, which is what is new. The 17 December update amends the 'Operative date' section to clarify the commencement of the removal of the CSOP/EMI interaction FOLLOWING A GOVERNMENT AMENDMENT: CSOP options granted on or after 6 April 2027 will not disqualify EMI options, INCLUDING EMI options granted before 6 April 2027. The old note in this entry said a February 2027 grant was 'still caught by the old interaction' - that framing is now WRONG and must not be reused; pre-April-2027 EMI options are protected from post-April-2027 CSOP grants. REBRAND: the policy paper's Policy objective section states 'CSOP will now be referred to as EMI2', and Agent Update 150 (16 December 2026) confirms the Budget 2026 announcement 'including rebranding CSOP as EMI2', pointing to ERS Bulletin 69 of 29 October 2026 (not opened - worth reading before 'EMI2' goes in a headline). Treat EMI2 as a government naming convention for CSOP only: the paper's own title, its measure list and its Proposed revisions all still say CSOP, and the legislation amends Schedule 4 ITEPA 2003 unchanged in name. Do not write that clients have a new scheme to adopt. The figures are now ON the policy paper itself, so OOTLAR is no longer needed as the source. No limit moved this week. Doubling the CSOP individual limit to £120,000 and stretching the exercise window to 15 years makes CSOP/EMI2 a realistic option for owner-managed companies that outgrew EMI, which is the practical point for clients. Remaining trap: the limit is aggregated across associated companies. Nothing should be granted on the new basis before the Finance Bill is enacted - it was still at Public Bill Committee on 17 December 2026.",
   "used": []
  },
  {
@@ -13913,7 +13949,7 @@
  },
  {
   "id": "tax-adviser-registration-payroll-only-agents-mmtar",
-  "verified": "2026-12-04",
+  "verified": "2026-12-18",
   "recheck_after": "2027-02-10",
   "brands": [
    "bham",
@@ -13930,10 +13966,10 @@
     "read": "2026-11-22"
    },
    {
-    "value": "midnight on 17 February 2027",
-    "what": "Deadline for payroll-only advisers to apply (3 months from the window opening)",
-    "source": "https://www.gov.uk/government/news/tax-adviser-registration-opens-for-payroll-professionals",
-    "read": "2026-11-22"
+    "value": "11:59pm on 17 February 2027",
+    "what": "deadline for payroll-only advisers to apply - three months from the window opening on 18 November 2026",
+    "source": "https://www.gov.uk/government/publications/agent-update-issue-150/issue-150-of-agent-update",
+    "read": "2026-12-18"
    },
    {
     "value": "3 months",
@@ -13964,11 +14000,11 @@
    "nation": "UK",
    "who": "Businesses paid to interact with HMRC on someone else's behalf about their tax affairs. The window that opened on 18 November 2026 is for businesses providing only third-party payroll services for clients, with no other HMRC interaction, that do not already hold an agent services account. HMRC states you must register even if you act for only one client, are a registered sole trader, or do not think of yourself as a tax adviser. Businesses based outside the UK must use a separate registration route.",
    "excluded": "HMRC lists these as not needing to register: acting as an employer or as part of an in-house tax team, for example running payroll for your own staff; dealing with your own company group's tax affairs; giving tax advice for free, for example through a charity or helping friends or family; acting where the law requires it even if paid, for example insolvency practitioners or some pension or investment firms; responding to an HMRC request for information; developing or providing accounting or tax software, including payroll software; interacting with HMRC only on customs or import VAT; acting as a VAT representative; acting as a Northern Ireland tax representative; acting as a UK representative for Vaping Duty; acting as an intermediary for the Import One Stop Shop scheme; representing a client in appeals to a court or tribunal; dealing with business rates, council tax or property valuation. Advisers who already hold an agent services account do not register again, though HMRC may contact them between April 2027 and March 2028 to check conditions.",
-   "from_when": "Window opened 18 November 2026; applications must be made by midnight on 17 February 2027. In force now, not merely announced.",
+   "from_when": "Window opened 18 November 2026 and closes at 11:59pm on 17 February 2027. Open now - in force, not merely announced.",
    "automatic": false,
    "how_to_claim": "Use HMRC's online checker to confirm whether and when you must register, check you meet HMRC's registration conditions, then apply online for an agent services account. Once you have a registration number you can continue dealing with HMRC while the application is considered."
   },
-  "notes": "This is the payroll phase of HMRC's Modernising and Mandating Tax Adviser Registration (MMTAR). It is a phased rollout: 18 May 2026 for unregistered advisers without an ASA, 18 August 2026 for those with a Self Assessment or Corporation Tax account but no ASA, 18 November 2026 for payroll-only advisers, and 31 December 2026 for financial services organisations. Common confusion: this is NOT the same as professional body membership, and it is NOT a replacement for client authorisation (64-8 or digital). It also does NOT re-register existing ASA holders. If you do not register, HMRC says it may limit your ability to act for clients and may take enforcement action including financial penalties. Anyone who has missed a window, or is new to the market, should register now. Reported on the HMRC organisation page on 18 November 2026 and covered in Agent Update issue 149 (19 November 2026). Applies UK-wide because it is an HMRC requirement, with no separate England, Scotland, Wales or Northern Ireland variants, though some Northern Ireland representative roles are among the listed exemptions. Re-verified 4 December 2026: unchanged. Drafting trap - the payroll-only tranche applies ONLY where the business solely provides payroll services. A payroll bureau that also does any tax or accountancy work involving HMRC contact fell into an earlier tranche and is already late.",
+  "notes": "This is the payroll phase of HMRC's Modernising and Mandating Tax Adviser Registration (MMTAR). It is a phased rollout: 18 May 2026 for unregistered advisers without an ASA, 18 August 2026 for those with a Self Assessment or Corporation Tax account but no ASA, 18 November 2026 for payroll-only advisers, and 31 December 2026 for financial services organisations. Common confusion: this is NOT the same as professional body membership, and it is NOT a replacement for client authorisation (64-8 or digital). It also does NOT re-register existing ASA holders. If you do not register, HMRC says it may limit your ability to act for clients and may take enforcement action including financial penalties. Anyone who has missed a window, or is new to the market, should register now. Reported on the HMRC organisation page on 18 November 2026 and covered in Agent Update issue 149 (19 November 2026). Applies UK-wide because it is an HMRC requirement, with no separate England, Scotland, Wales or Northern Ireland variants, though some Northern Ireland representative roles are among the listed exemptions. Re-verified 4 December 2026: unchanged. Drafting trap - the payroll-only tranche applies ONLY where the business solely provides payroll services. A payroll bureau that also does any tax or accountancy work involving HMRC contact fell into an earlier tranche and is already late. Re-verified 18 December 2026 against Agent Update 150 (16 December 2026), which carries the heading 'Payroll agents - your window to register as a tax adviser with HMRC is now open'. Substantively unchanged, and the entry was already correctly in the present tense. ONE WORDING FIX APPLIED: HMRC says the window closes at 11:59pm on 17 February 2027, not 'midnight on 17 February' - use HMRC's form, because 'midnight on' a date is ambiguous as to which night. AU150 also repeats that existing agent services account holders do not re-register and that HMRC will contact them if it needs more information.",
   "used": []
  },
  {
@@ -14045,8 +14081,8 @@
  },
  {
   "id": "cbam-registration-threshold-and-first-deadline",
-  "verified": "2026-12-04",
-  "recheck_after": "2027-02-01",
+  "verified": "2026-12-18",
+  "recheck_after": "2027-01-15",
   "brands": [
    "bham",
    "en",
@@ -14101,7 +14137,25 @@
     "value": "31 May 2028",
     "what": "first CBAM return and payment deadline, five months after the end of the first 12-month accounting period which runs 1 January to 31 December 2027",
     "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
-    "read": "2026-12-04"
+    "read": "2026-12-18"
+   },
+   {
+    "value": "6 years",
+    "what": "period after the end of the relevant accounting period for which importers must retain CBAM records (commodity code, origin, date of import, value, weight) - required of ALL importers of CBAM goods, even those not liable to register or submit returns",
+    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "17 December 2026",
+    "what": "date the first CBAM rates, for 1 January to 31 March 2027, were published; later quarters are published at the beginning of the quarter to which they apply",
+    "source": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "1 January 2028",
+    "what": "date CBAM registration OPENS; the usual 30-day deadline is displaced for the first year, so anyone who triggers registration during 2027 has until 31 January 2028",
+    "source": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read": "2026-12-18"
    }
   ],
   "scope": {
@@ -14112,7 +14166,7 @@
    "automatic": false,
    "how_to_claim": "register with HMRC once a test is met, by 31 January 2028 for 2027. Keep records and origin evidence from 1 January 2027 whether or not you are liable."
   },
-  "notes": "The old id said 'january-2027', which the legislation contradicts: SI 2026/830 substitutes 31 January 2028 for the usual 30-day registration deadline for anyone triggering in 2027. Saying 'register in January 2027' is wrong. Do not source the threshold or the exemptions from the 'work out the date' guidance page — it gives no deadline and lists no exemptions; the deadline is in the SI and the exemptions in the policy summary. Failure to notify when required attracts penalties. Re-verified 4 December 2026: unchanged. Add the point readers get wrong - the first return and payment are not due until 31 May 2028, not in 2027. UK-origin goods are out of scope, as are private individuals importing for non-commercial purposes, excluded commodity codes such as imported scrap, goods under temporary admission with full duty relief, and goods qualifying for returned goods relief.",
+  "notes": "The old id said 'january-2027', which the legislation contradicts: SI 2026/830 substitutes 31 January 2028 for the usual 30-day registration deadline for anyone triggering in 2027. Saying 'register in January 2027' is wrong. Do not source the threshold or the exemptions from the 'work out the date' guidance page — it gives no deadline and lists no exemptions; the deadline is in the SI and the exemptions in the policy summary. Failure to notify when required attracts penalties. Re-verified 4 December 2026: unchanged. Add the point readers get wrong - the first return and payment are not due until 31 May 2028, not in 2027. UK-origin goods are out of scope, as are private individuals importing for non-commercial purposes, excluded commodity codes such as imported scrap, goods under temporary admission with full duty relief, and goods qualifying for returned goods relief. Re-verified 18 December 2026: all four load-bearing facts unchanged (£50,000 threshold, 1 January 2027 commencement and record-keeping start, registration opening 1 January 2028 with a 31 January 2028 deadline for 2027 triggers, first return and payment 31 May 2028). The policy summary itself was updated 17 December 2026. NEW THIS WEEK: the first CBAM rates, covering 1 January to 31 March 2027, were published on 17 December 2026, with later quarters to be published at the start of each quarter - so there is now an actual rate to point at, plus an illustrative worked example. Also now pinned down: registration OPENS 1 January 2028 rather than merely being 'due by' then; the record-keeping duty binds every importer of CBAM goods even when not liable to register; retention is 6 years after the end of the accounting period; and the full quarterly deadline table for 2028 is published (1 Jan-31 Mar 2028 due 31 July 2028; 1 Apr-30 Jun due 29 September 2028; 1 Jul-30 Sep due 30 November 2028; 1 Oct-31 Dec due 28 February 2029). The EU/EEA/Switzerland exemption remains DRAFT and HMRC now says it will apply retrospectively once enacted, which is why origin evidence must be kept from 1 January 2027 regardless of the expected exemption.",
   "used": []
  },
  {
@@ -18064,7 +18118,7 @@
  },
  {
   "id": "tax-code-notices-digital-by-default-feb-2027",
-  "verified": "2026-12-05",
+  "verified": "2026-12-18",
   "recheck_after": "2027-02-01",
   "brands": [
    "bham",
@@ -18103,17 +18157,23 @@
     "what": "print and post saving HMRC has committed to, from the 2028 to 2029 tax year",
     "source": "https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions",
     "read": "2026-12-05"
+   },
+   {
+    "value": "form P2",
+    "what": "HMRC's name for the annual tax code notice that stops being posted from February 2027 to customers already using the HMRC app or online services",
+    "source": "https://www.gov.uk/government/publications/agent-update-issue-150/issue-150-of-agent-update",
+    "read": "2026-12-18"
    }
   ],
   "scope": {
    "nation": "UK. Scottish and Welsh taxpayers have S- and C-prefixed codes because those nations set their own income tax rates, but the change to how the notice is delivered is UK-wide and does not touch rates.",
-   "who": "people who already use HMRC's Personal Tax Account or the HMRC app and have not yet gone paperless.",
-   "excluded": "people who do not use HMRC's online services keep receiving the notice by post; anyone needing an alternative format such as braille, large print or audio continues to get it that way; and anyone whose tax code has changed can still request a paper notice. The self-employed with no PAYE source have no tax code notice at all.",
-   "from_when": "February 2027",
+   "who": "people who already use the HMRC app or HMRC online services and have not yet gone paperless, and who are NOT represented by an authorised agent.",
+   "excluded": "AGENT-REPRESENTED CLIENTS ARE OUT: HMRC states that customers currently using an authorised agent will continue to receive communications in their chosen format, so a client with an agent is not in this cohort. Anyone who needs correspondence in an alternative format such as braille, large print or audio also continues to receive it that way. People who do not use HMRC's online services or the app keep receiving the notice by post. Anyone whose tax code has changed can still request a paper notice. The self-employed with no PAYE source have no tax code notice at all. This is a first tranche only - HMRC says it will use what it learns to decide how to extend it to other customers.",
+   "from_when": "February 2027, for 2027-28 tax code notices",
    "automatic": true,
    "how_to_claim": "nothing to apply for. The action is defensive: sign in to the Personal Tax Account or the HMRC app and make sure a current email address is on file, so a notification arrives when the communication is available."
   },
-  "notes": "The failure mode is a stale email address — the notice goes online, no email arrives, and the first the client knows of a wrong tax code is a short pay packet. Telling clients to check the email address HMRC holds is the actionable point. This is a first step rather than the full rollout: HMRC says it will watch how the 3.5 million respond before going wider. It pairs naturally with a scam warning, since 'your tax code has changed, click here' is exactly what phishing looks like, and HMRC's own page carries that warning. DRAFTING WARNING: HMRC's own release gives two different start points for the 50 million pound saving - \"from the 2028 to 2029 tax year\" in one place and \"from 2029\" in another. Publish only the first form. The source word for the cohort is \"around\" 3.5 million, not \"about\".",
+  "notes": "The failure mode is a stale email address — the notice goes online, no email arrives, and the first the client knows of a wrong tax code is a short pay packet. Telling clients to check the email address HMRC holds is the actionable point. This is a first step rather than the full rollout: HMRC says it will watch how the 3.5 million respond before going wider. It pairs naturally with a scam warning, since 'your tax code has changed, click here' is exactly what phishing looks like, and HMRC's own page carries that warning. DRAFTING WARNING: HMRC's own release gives two different start points for the 50 million pound saving - \"from the 2028 to 2029 tax year\" in one place and \"from 2029\" in another. Publish only the first form. The source word for the cohort is \"around\" 3.5 million, not \"about\". Re-verified 18 December 2026 against Agent Update 150 (16 December 2026), which confirms the February 2027 start, names the document as form P2, and sets out TWO carve-outs. The earlier version of this entry carried only one of them. HMRC: 'Customers who are currently using an authorised agent or who need correspondence in an alternative format, such as braille, large print or audio, will continue to receive communications in their chosen format.' THE AGENT CARVE-OUT IS THE ONE PEOPLE GET WRONG AND IT IS THE ONE THAT MATTERS MOST TO THIS FIRM - a represented client is not in the affected cohort, so any post aimed at our own client base must NOT tell them their notice is going online. Pitch the 'check your email address' action at unrepresented taxpayers who use the app.",
   "used": []
  },
  {
@@ -23681,7 +23741,7 @@
  {
   "id": "mandatory-payrolling-benefits-exception-globally-mobile",
   "verified": "2026-12-04",
-  "recheck_after": "2027-03-01",
+  "recheck_after": "2027-01-08",
   "brands": [
    "bham",
    "en",
@@ -23729,7 +23789,7 @@
    "automatic": false,
    "how_to_claim": "apply online using HMRC's form, linked from the guidance page, as soon as the employer becomes aware an employee is or is likely to be globally mobile. You need the business name and address, the PAYE reference, and for each employee their full name, National Insurance number or date of birth, payroll number if available, and the exception start date. Where an exception applies the benefits go on P11D and P11D(b) at year end instead"
   },
-  "notes": "The eligibility test CHANGED on 1 December 2026. Any employer who read the 5 November version and concluded a one-tax-period employee qualified now has the wrong answer, and applications cannot be backdated - that is the urgency. An exception changes only how and when benefits are reported, not the amount of tax or National Insurance due or how it is calculated, and existing PAYE arrangements for globally mobile employees are unaffected. Not the same as the voluntary payrolling regime that already exists, and only three benefit categories are mandated from April 2027. No nation differences.",
+  "notes": "The eligibility test CHANGED on 1 December 2026. Any employer who read the 5 November version and concluded a one-tax-period employee qualified now has the wrong answer, and applications cannot be backdated - that is the urgency. An exception changes only how and when benefits are reported, not the amount of tax or National Insurance due or how it is calculated, and existing PAYE arrangements for globally mobile employees are unaffected. Not the same as the voluntary payrolling regime that already exists, and only three benefit categories are mandated from April 2027. No nation differences. RECHECK PULLED FORWARD 18 December 2026 from 2027-03-01: HMRC said in Agent Update 150 (16 December 2026) that it expected to publish the draft regulations for mandatory payrolling 'before the new year'. Checked 18 December 2026 - https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind still shows Published 9 November 2026 with NO 'Last updated' line and no reference to draft regulations, so the regulations have not appeared with 13 days of the year left. Re-check in early January: if this entry asserts anywhere that draft regulations exist or are imminent, that must be corrected.",
   "used": []
  },
  {
@@ -26994,7 +27054,7 @@
  {
   "id": "voluntary-payrolling-benefits-register-by-5-april-2027",
   "verified": "2026-12-10",
-  "recheck_after": "2027-03-15",
+  "recheck_after": "2027-01-08",
   "brands": [
    "bham",
    "en",
@@ -27036,7 +27096,7 @@
    "automatic": false,
    "how_to_claim": "an employer registers on the payrolling benefits and expenses online service, signing in to its HMRC business tax account; an agent reaches the same service through PAYE for agents. Registration must be done before the start of the tax year it applies to"
   },
-  "notes": "Sits next to the existing bank entries mandatory-payrolling-benefits-in-kind-rti-april-2027 and mandatory-payrolling-benefits-exception-globally-mobile. The new facts here are the 5 April 2027 registration cut-off for 2027-28, the automatic carry-over of existing registrations, and the April 2028 extension to most other benefits. Traps worth keeping: from 6 April 2027 Class 1A National Insurance on voluntarily payrolled benefits must go through payroll and can no longer be reported separately at year end; any benefit NOT payrolled still needs an electronic P11D; and once an employee has been excluded from a payrolled benefit they cannot be added back to it in the same tax year. UK-wide - PAYE is administered by HMRC in all four nations.",
+  "notes": "Sits next to the existing bank entries mandatory-payrolling-benefits-in-kind-rti-april-2027 and mandatory-payrolling-benefits-exception-globally-mobile. The new facts here are the 5 April 2027 registration cut-off for 2027-28, the automatic carry-over of existing registrations, and the April 2028 extension to most other benefits. Traps worth keeping: from 6 April 2027 Class 1A National Insurance on voluntarily payrolled benefits must go through payroll and can no longer be reported separately at year end; any benefit NOT payrolled still needs an electronic P11D; and once an employee has been excluded from a payrolled benefit they cannot be added back to it in the same tax year. UK-wide - PAYE is administered by HMRC in all four nations. RECHECK PULLED FORWARD 18 December 2026 from 2027-03-15: HMRC said in Agent Update 150 (16 December 2026) that it expected to publish the draft regulations for mandatory payrolling 'before the new year'. Checked 18 December 2026 - https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind still shows Published 9 November 2026 with NO 'Last updated' line and no reference to draft regulations, so the regulations have not appeared with 13 days of the year left. Re-check in early January: if this entry asserts anywhere that draft regulations exist or are imminent, that must be corrected.",
   "used": []
  },
  {
@@ -27544,7 +27604,7 @@
  {
   "id": "payrolling-benefits-in-kind-mandatory-april-2027",
   "verified": "2026-12-12",
-  "recheck_after": "2027-03-01",
+  "recheck_after": "2027-01-08",
   "brands": [
    "bham",
    "en",
@@ -27592,7 +27652,7 @@
    "automatic": false,
    "how_to_claim": "Mandatory, not claimed - but the opt-out for globally mobile employees and any voluntary early registration both have to be actioned"
   },
-  "notes": "The practical consequence is that the tax on these benefits moves from a tax code adjustment to real-time payroll, which changes employees' take-home pay in April 2027 and generates questions employers should pre-empt. Employers already payrolling voluntarily do not need to re-register. The globally mobile employee opt-out is easy to miss and the G-form has been available since 5 November 2026. Source is the December 2026 Employer Bulletin, published 9 December 2026, which is HMRC's consolidated statement of the January and April 2027 package.",
+  "notes": "The practical consequence is that the tax on these benefits moves from a tax code adjustment to real-time payroll, which changes employees' take-home pay in April 2027 and generates questions employers should pre-empt. Employers already payrolling voluntarily do not need to re-register. The globally mobile employee opt-out is easy to miss and the G-form has been available since 5 November 2026. Source is the December 2026 Employer Bulletin, published 9 December 2026, which is HMRC's consolidated statement of the January and April 2027 package. RECHECK PULLED FORWARD 18 December 2026 from 2027-03-01: HMRC said in Agent Update 150 (16 December 2026) that it expected to publish the draft regulations for mandatory payrolling 'before the new year'. Checked 18 December 2026 - https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind still shows Published 9 November 2026 with NO 'Last updated' line and no reference to draft regulations, so the regulations have not appeared with 13 days of the year left. Re-check in early January: if this entry asserts anywhere that draft regulations exist or are imminent, that must be corrected.",
   "used": []
  },
  {
@@ -28226,6 +28286,120 @@
    "how_to_claim": "No claim. The quarterly GBD return will be revised to identify remote bets; HMRC will communicate the return changes in January 2027 and will update Excise Notice 451a ahead of the change."
   },
   "notes": "Narrow audience - betting operators, not individuals - so lower priority than the other three, but cleanly verified and the straddling-accounting-period rule is a real trap. Announced at Budget 2025; the Remote Gaming Duty freeplay rewrite and the Machine Games Duty threshold change also take effect 1 April 2027, and a consultation on MGD liability closes 11:59pm on 20 January 2027. Not tagged bham: this is an operator-facing excise matter with no local-scheme character.",
+  "used": []
+ },
+ {
+  "id": "vat-reverse-charge-overseas-services-vat-registered-customers-only-april-2027",
+  "verified": "2026-12-18",
+  "recheck_after": "2027-01-15",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "VAT Reverse Charge On Services From Overseas: Only VAT-Registered Customers From 1 April 2027",
+  "official_page": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad",
+  "figures": [
+   {
+    "value": "1 April 2027",
+    "what": "Date the reformed business-to-business reverse charge takes effect, subject to the legislation completing its passage through Parliament",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad/vat-reverse-charge-on-services-received-from-abroad",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "28 October 2026",
+    "what": "Date the measure was announced (Budget 2026) and the tax information and impact note was published",
+    "source": "https://www.gov.uk/government/publications/reverse-charge-on-supplies-received-from-abroad/reform-of-the-business-to-business-reverse-charge-for-supplies-of-services-from-overseas",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "15 December 2026",
+    "what": "Publication date of Revenue and Customs Brief 17 (2026)",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "£90,000",
+    "what": "UK VAT registration threshold (total taxable turnover, last 12 months) - the threshold that reverse-charge service values currently count towards",
+    "source": "https://www.gov.uk/register-for-vat",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "Section 8(2) VATA 1994",
+    "what": "The provision being amended: the 'recipient is registered' condition currently bites only where a paragraph of Part 1 or 2 of Schedule 4A applies; it is to be extended to all services",
+    "source": "https://www.legislation.gov.uk/ukpga/1994/23/section/8",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "Paragraph 5.7, VAT Notice 741A",
+    "what": "Current rule: an unregistered UK business must add the value of business-to-business general rule services received from overseas to its own taxable supplies when testing registration liability, and may have to register on those alone even if it makes no taxable supplies",
+    "source": "https://www.gov.uk/guidance/vat-place-of-supply-of-services-notice-741a",
+    "read": "2026-12-18"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide. VATA 1994 s.8 is extent 'U.K.' on legislation.gov.uk, and VAT Notice 741A frames the charge by reference to supply in the UK. The Windsor Framework goods rules do not bear on place of supply of services, so there is no GB/NI split here.",
+   "who": "Three groups, per the Brief's own 'Who should read this brief': overseas businesses supplying services to UK business customers that are not UK VAT registered, who become responsible for charging and accounting for UK VAT; UK businesses that are NOT VAT registered and buy services from overseas suppliers, who should expect suppliers to charge UK VAT from 1 April 2027; and UK VAT-registered businesses buying services from overseas, for whom the treatment does not change but who must make sure suppliers hold their UK VAT registration number. Plus the agents and advisers acting for them.",
+   "excluded": "UK VAT-REGISTERED CUSTOMERS ARE NOT MOVED onto supplier-charged VAT - they continue to account under the reverse charge, and HMRC tells them to 'continue to follow the existing rules'. Services whose place of supply is not the UK are unaffected: HMRC states the reform 'does not mean that every service supplied from overseas to a UK customer attracts UK VAT'. Exempt services are outside the reverse charge entirely (VAT Notice 741A 5.5; VATA 1994 s.8(4A)) and so are not within the reform. Supplies of land on which the option to tax has been exercised are already the non-UK supplier's responsibility. The 'specified' services in 741A 5.9 - land, restaurant and catering, admission to events, work on goods, passenger transport, use-and-enjoyment cases - already fall on the supplier where the customer is unregistered and already do NOT count towards the customer's registration threshold, so for these nothing changes. Individuals, households and families are not affected: the impact note states the measure 'only affects businesses'. One group is expressly UNDECIDED rather than excluded: wholly exempt UK business customers whose liability to register arises solely from the reverse charge - HMRC says it has had questions on this since Budget 2026, is 'considering this issue' and will update the Brief in due course.",
+   "from_when": "Announced 28 October 2026 at Budget 2026. Effect date 1 April 2027, stated twice by HMRC as 'subject to the legislation completing its passage through Parliament'. ANNOUNCED AND IN A BILL - NOT YET LAW. The amendment to VATA 1994 s.8(2) has not been made: legislation.gov.uk still shows the unamended condition as at 18 December 2026.",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim - it is a change in who accounts for the VAT and it applies automatically. HMRC's stated preparation steps: unregistered UK customers should consider the effect on their costs and discuss the change with their suppliers; VAT-registered UK customers should make sure their overseas suppliers hold their UK VAT registration details and otherwise carry on as now; overseas suppliers should review UK customer records, assess whether they need to register, and plan invoicing, accounting-system and record-keeping changes before the start date - noting that a business with no UK establishment gets no registration threshold and must register from its first UK taxable supply."
+  },
+  "notes": "What actually changes, in one line: today the 'customer must be VAT registered' condition in VATA 1994 s.8(2) bites only on the special place-of-supply services; from 1 April 2027 it is to apply to all services, so an overseas supplier selling to an unregistered UK customer charges UK VAT instead of the customer self-accounting. THE POINT THE BRIEF IS SILENT ON, which VAT Notice 741A states outright at paragraph 5.7: an unregistered UK business must CURRENTLY add the value of business-to-business general rule services received from overseas to its own taxable supplies when testing the £90,000 registration threshold, and can be forced to register on those purchases alone even with no taxable supplies of its own. gov.uk/register-for-vat says the same in its 'Calculate your turnover' list. That is the whole mechanism the reform removes - and neither the Brief nor the impact note spells out what happens to that threshold test after 1 April 2027. DO NOT state in copy that reverse-charge purchases will stop counting towards the £90,000 threshold. It is the obvious consequence of the s.8(2) change but HMRC has not said it, and the unresolved wholly-exempt question shows HMRC has not finished working the registration consequences through; HMRC says only that 'further guidance will be published ahead of the change'. DRAFTING SLIP NOT TO REPEAT: the impact note says the condition is in 'Schedule 4 of the VAT Act (the special place of supply rules)'. The enacted s.8(2) refers to 'Part 1 or 2 of Schedule 4A'. Schedule 4A is the special place-of-supply schedule; Schedule 4 is a different schedule. Cite Schedule 4A or avoid the schedule reference. ALSO: VAT Notice 741A was last updated 29 September 2022 and describes the current rules only - do not read it as reflecting the 2027 position. recheck_after is early because HMRC has an open commitment to update this very Brief on the wholly-exempt point and to publish further guidance before 1 April 2027.",
+  "used": []
+ },
+ {
+  "id": "iht-trustee-liabilities-settled-property-finance-bill-2026-27",
+  "verified": "2026-12-18",
+  "recheck_after": "2027-03-31",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Inheritance Tax: Deductions For Trustee Liabilities On Settled Property, In Finance Bill 2026-27",
+  "official_page": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
+  "figures": [
+   {
+    "value": "28 October 2026",
+    "what": "Operative date - the amendments have effect for transfers of value made, and occasions on which tax is chargeable, on or after this date (draft clause 1, subsection (8)); also the date the policy paper was first published",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements/draft-legislation-accessible-version",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "18 December 2026",
+    "what": "Date the page was last updated - HMRC updated the tax information and impact note to reflect changes made at Public Bill Committee stage. NOTHING was enacted on this date",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "Finance Bill 2026-27",
+    "what": "The vehicle: HMRC states 'Legislation will be introduced in Finance Bill 2026-27 to clarify the Inheritance Tax treatment of liabilities relating to settled property'",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "New section 162ZA IHTA 1984",
+    "what": "The core new provision - trustees' properly incurred, undischarged liabilities are taken into account in valuing settled property, and no account is taken of the trustees' right of indemnity (the trustee's lien). The draft clause also amends s.162(4) and s.162B and inserts ss.103A and 103B into FA 1986",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements/draft-legislation-accessible-version",
+    "read": "2026-12-18"
+   },
+   {
+    "value": "Negligible in every year from 2026-27 to 2031-32",
+    "what": "Exchequer impact, all six years",
+    "source": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
+    "read": "2026-12-18"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide. Inheritance Tax is a UK tax and is not devolved; the measure amends the Inheritance Tax Act 1984 and the Finance Act 1986, which apply across the United Kingdom. Nothing in the policy paper or the draft clause carves out any nation.",
+   "who": "HMRC's own statement: 'Individuals, personal representatives and trustees where liabilities relating to settled property are taken into account for Inheritance Tax purposes.' In practice, estates and settlements where a person is treated under s.49 IHTA 1984 as beneficially entitled to settled property (qualifying interests in possession), and where trustees have incurred borrowing or other liabilities against the trust fund. HMRC expects it to affect 'a small number of individuals'. Trusts and estates practitioners may have one-off familiarisation costs.",
+   "excluded": "THIS IS NOT A GENERAL DENIAL OF TRUSTEE DEBT DEDUCTIONS. The draft clause provides the opposite as its starting point: a liability properly incurred by trustees acting on behalf of the settlement IS taken into account to the extent it is undischarged, subject to the existing restrictions elsewhere in the Inheritance Tax liabilities regime. So ordinary, genuine trustee borrowing is not hit. Settled property where no s.49 deemed beneficial entitlement arises is outside the new FA 1986 s.103A and s.103B abatement rules, which apply only where a person is treated under s.49 as beneficially entitled immediately before death. Estates with no settled-property liabilities are unaffected. The new pre-owned assets Income Tax credit is tightly bounded and most estates do NOT get it: it is capped at the Inheritance Tax liability, applies only where qualifying pre-owned assets tax was paid before death and only where the new restrictions actually bite, and HMRC states it 'will not create a separate entitlement to repayment of Income Tax' - HMRC expects only 'a small number of estates' to qualify. There is no general consumer or business impact: HMRC records no significant economic impact, no continuing business costs and no operational impact.",
+   "from_when": "DRAFT, IN A BILL - NOT LAW. Announced and first published 28 October 2026 at Budget 2026. The draft legislation is before Parliament in Finance Bill 2026-27 and has reached Public Bill Committee stage, where it was amended; HMRC updated the impact note on 18 December 2026 to reflect those Committee-stage changes. The draft clause's own commencement provision gives it effect for transfers of value made, and occasions on which tax is chargeable, on or after 28 October 2026 - so the effect date is already in the past, but it bites only once the Bill receives Royal Assent.",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim or apply for. The valuation rules apply automatically once enacted. The pre-owned assets Income Tax credit operates as a credit against the Inheritance Tax payable on death in the circumstances the legislation sets out, not as a claim for repayment of Income Tax. Trustees and personal representatives dealing with settlements that carry liabilities, and anyone who has paid pre-owned assets tax on an arrangement involving settled property, should take advice now rather than wait for Royal Assent, because the operative date is already 28 October 2026."
+  },
+  "notes": "BIGGEST TRAP, and the reason this needs care: the gov.uk page carries 'Last updated: 18 December 2026' prominently, but it was FIRST PUBLISHED 28 October 2026. The 18 December update was only to the tax information and impact note, to reflect Public Bill Committee amendments allowing certain pre-owned assets Income Tax payments, plus an amount representing interest, to be credited against Inheritance Tax payable on death, and to restate the impacts. NOTHING WAS ENACTED THAT DAY. Copy must not present 18 December 2026 as a start date, a new announcement or a change in the law. SECOND TRAP: the operative date, 28 October 2026, is EARLIER than today, which makes the measure read as though it is already in force. It is not - it is a draft clause in Finance Bill 2026-27 at Committee stage, and HMRC's own framing is 'Legislation will be introduced'. Say 'draft, with effect backdated to 28 October 2026 once enacted'. THIRD POINT: the mechanism is a swap, not a clampdown on its face - the draft replaces reliance on the trustee's lien as the route by which trustee liabilities reduce the value of settled property with a direct statutory rule in new s.162ZA, then applies the existing s.162B and FA 1986 s.103-style restrictions where s.49 IHTA 1984 deems a beneficiary entitled to the underlying property. Do NOT write it up as 'trust debts no longer deductible'. The Committee stage and the amendment's content were confirmed only from HMRC's own update note on the gov.uk page, which is primary for HMRC's position; the Bill's progress was not separately read on the Parliament website, so if copy wants to name the Bill's current stage, re-check that before publishing. This is a separate measure from the pensions IHT change - do not merge the two.",
   "used": []
  }
 ]
