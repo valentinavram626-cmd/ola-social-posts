@@ -15339,7 +15339,9 @@
    "how_to_claim": "Check the body is on List 3, then use the 'Check if you can claim tax relief for job expenses' service on GOV.UK (tax.service.gov.uk). Evidence of payment (receipts or equivalent) must be sent. If you file a Self Assessment return you must claim through the return instead."
   },
   "notes": "The body must be on List 3 - membership of a trade union or a body that is merely useful is not enough. The List 3 page is updated through the year, so a body can be added or have relief withdrawn mid-year (the page's update log shows one body's relief available only up to 5 April 2026). Not the same as the flat rate expenses for uniforms and tools. Income tax rates differ for Scottish and Welsh taxpayers, so the cash value of the same subscription differs by nation even though the relief itself is UK-wide.",
-  "used": []
+  "used": [
+   "2026-12-19"
+  ]
  },
  {
   "id": "r40-reclaim-tax-on-savings-interest-and-ppi-payouts",
@@ -15387,7 +15389,9 @@
    "how_to_claim": "Start the claim online from the R40 page on GOV.UK. For interest claims you must show the tax paid with evidence from the paying company, posted to Pay As You Earn, HM Revenue and Customs, BX9 1AS. For other repayment types do not send evidence; HMRC will ask if needed."
   },
   "notes": "It is the interest element of a PPI payout that is taxed, not the refunded premiums - the lender's statement shows the tax deducted. The R40 is not a route for anyone in Self Assessment: those claims go on the return, or (for closed years) as a standalone overpayment relief claim within 4 years of the end of the tax year. UK-wide, but a Scottish or Welsh taxpayer's repayment is worked out on their own nation's income tax rates. Deadline to flag: claims for 2022-23 must be made by 5 April 2027.",
-  "used": []
+  "used": [
+   "2026-12-19"
+  ]
  },
  {
   "id": "seafarers-earnings-deduction-100-percent",
@@ -25125,7 +25129,9 @@
    "how_to_claim": "Include the loss on the Capital Gains Tax summary pages (SA108) of the tax return, with details in box 54. If you do not file a Self Assessment return you must write to HMRC instead, with a signed declaration that the information is correct to the best of your knowledge."
   },
   "notes": "Two traps. First, the asymmetry: current-year losses are forced against current-year gains and can waste the £3,000 exemption, while brought-forward losses are only used down to the exemption - so notifying a loss early and carrying it forward is usually better than realising it in a gain year. Second, notifying a loss is NOT the same as using it: HMRC needs the claim within 4 years of the end of the tax year of disposal even if there is no gain to set it against. The loss claim sits in Self Assessment; it is not made through the 60-day UK residential property return. Nation differences: none - CGT is reserved. Scottish and Welsh income tax rates do not touch this.",
-  "used": []
+  "used": [
+   "2026-12-19"
+  ]
  },
  {
   "id": "cgt-personal-possessions-chattels-6000",
