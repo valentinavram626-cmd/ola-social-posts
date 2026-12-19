@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ola-en-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Thought of the day",
+    "hero": "Next year's plan is usually a longer list. The useful one is shorter.",
+    "sub": "Find the work that paid the least and took the most out of you this year, and take it off before you add anything. Room to work is the one thing nobody can sell you.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "You send one message. We write to your current accountant ourselves.",
+    "sub": "You sign one authority so we can act for you. Then we write the professional clearance letter, collect your records and accounts, and tell you the day it is all in.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "One fixed monthly fee. Ask us something and no invoice follows.",
+    "sub": "No hourly clock, so a phone call in March about a letter you were sent costs nothing extra. You know what the year costs before it starts, and before anything changes.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-04-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Joke of the day",
+    "setup": "I check the business account first thing every morning.",
+    "punch": "I have not read the number since August.",
+    "hook": "A balance tells you what is in the account, not what is yours. Some of it is tax you are holding for later.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-05-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Evening quote",
+    "line": "At dawn, when you have trouble getting out of bed, tell yourself: I have to go to work — as a human being.",
+    "attrib": "Marcus Aurelius"
+  }
+]

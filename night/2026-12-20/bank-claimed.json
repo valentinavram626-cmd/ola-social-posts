@@ -1,0 +1,150 @@
+[
+ {
+  "id": "ordinary-commuting-and-temporary-workplace-24-month-rule",
+  "verified": "2026-11-17",
+  "recheck_after": "2027-04-10",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "Business Travel or Commuting: the 24-Month Rule",
+  "official_page": "https://www.gov.uk/guidance/ordinary-commuting-and-private-travel-490-chapter-3",
+  "figures": [
+   {
+    "value": "24 months",
+    "what": "length of continuous work at one place beyond which it stops being a temporary workplace and becomes a permanent one, so travel there is ordinary commuting with no relief",
+    "source": "https://www.gov.uk/guidance/ordinary-commuting-and-private-travel-490-chapter-3",
+    "read": "2026-11-17"
+   },
+   {
+    "value": "40%",
+    "what": "proportion of working time at a place that makes the work there 'to a significant extent' - both this and the 24-month test must be met before the place becomes permanent",
+    "source": "https://www.gov.uk/guidance/ordinary-commuting-and-private-travel-490-chapter-3",
+    "read": "2026-11-17"
+   },
+   {
+    "value": "80%",
+    "what": "fixed-term appointment test: attending a place for more than this share of the likely employment period, at 40% or more of working time, also makes it a permanent workplace",
+    "source": "https://www.gov.uk/guidance/ordinary-commuting-and-private-travel-490-chapter-3",
+    "read": "2026-11-17"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide (ITEPA 2003 ss337-339; HMRC booklet 490 chapter 3)",
+   "who": "Employees and directors travelling to a temporary workplace - a place attended for a limited duration or temporary purpose. Relief covers the full cost of that travel, and the employer can reimburse it tax-free or the employee can claim relief.",
+   "excluded": "No relief for: ordinary commuting between home and a permanent workplace; travel between home and a place that is not a workplace at all; travel to another job's workplace; a site where the employee works, or expects to work, 40% or more of their time for a continuous period of more than 24 months - and crucially it becomes permanent from the moment the expectation changes, not after the 24 months have run; a fixed-term appointment caught by the 80% test; and a depot or base where the employee regularly starts work or is routinely allocated tasks, which is a permanent workplace however many sites they then drive to. HMRC is explicit that an employee's home being a workplace does not by itself make the journey from home relievable.",
+   "from_when": "ITEPA 2003, from 6 April 1998 in substance; booklet 490 is the current HMRC guidance",
+   "automatic": false,
+   "how_to_claim": "If the employer reimburses at or below the approved mileage rates or actual cost, nothing is reported. If not reimbursed, the employee claims relief - through the Self Assessment return if they file one, otherwise by a P87 claim to HMRC, which can go back the current tax year plus the 4 previous years."
+  },
+  "notes": "Two tests, not one, and people apply only the 24 months. Both the 40% of working time and the more-than-24-months conditions must be met before a site turns permanent - fail either and the workplace can still be temporary, so a two-day-a-week site visited for three years may well still qualify. The sharper trap runs the other way: relief stops as soon as it is EXPECTED that the period will exceed 24 months, so a contractor on a 'rolling' 18-month site that is clearly going to run for three years loses relief from the point the expectation changed, and a retrospective claim for the first 24 months is wrong. Driving to a depot to pick up a van is commuting, not business travel. Mileage reimbursement rates are a separate matter from whether the journey qualifies at all - this rule decides the latter. No Scottish or Welsh variation in the rules; the value of unreimbursed relief follows the taxpayer's own rates, so a Scottish intermediate or higher rate taxpayer gets relief at Scottish rates.",
+  "used": []
+ },
+ {
+  "id": "ask-employer-to-join-workplace-pension",
+  "verified": "2026-11-19",
+  "recheck_after": "2027-04-15",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "Below the auto-enrolment threshold? You can ask to join and your employer cannot refuse",
+  "official_page": "https://www.gov.uk/workplace-pensions/joining-a-workplace-pension",
+  "figures": [
+   {
+    "value": "£10,000 a year, £833 a month, £192 a week",
+    "what": "earnings trigger for automatic enrolment, 2026-27",
+    "source": "https://www.thepensionsregulator.gov.uk/en/employers/new-employers/im-an-employer-who-has-to-provide-a-pension/declare-your-compliance/ongoing-duties-for-employers/earnings-thresholds",
+    "read": "2026-11-19"
+   },
+   {
+    "value": "£6,240 a year, £520 a month, £120 a week",
+    "what": "lower level of qualifying earnings, 2026-27 — at or below this the employer does not have to contribute",
+    "source": "https://www.thepensionsregulator.gov.uk/en/employers/new-employers/im-an-employer-who-has-to-provide-a-pension/declare-your-compliance/ongoing-duties-for-employers/earnings-thresholds",
+    "read": "2026-11-19"
+   },
+   {
+    "value": "£50,270 a year, £4,189 a month, £967 a week",
+    "what": "upper level of qualifying earnings, 2026-27",
+    "source": "https://www.thepensionsregulator.gov.uk/en/employers/new-employers/im-an-employer-who-has-to-provide-a-pension/declare-your-compliance/ongoing-duties-for-employers/earnings-thresholds",
+    "read": "2026-11-19"
+   },
+   {
+    "value": "22 to State Pension age",
+    "what": "age range for automatic enrolment",
+    "source": "https://www.gov.uk/workplace-pensions/joining-a-workplace-pension",
+    "read": "2026-11-19"
+   }
+  ],
+  "scope": {
+   "nation": "UK",
+   "who": "Workers who do not meet the automatic enrolment criteria — because they are under 22, over State Pension age, or earn less than £10,000 a year — can usually still ask to join their employer's pension, and GOV.UK states the employer cannot refuse. Workers aged 22 to State Pension age earning at least £10,000 and usually working in the UK must be enrolled automatically.",
+   "excluded": "The employer does not have to contribute for anyone earning £520 a month, £120 a week or £480 over four weeks or less. GOV.UK also lists workers the employer need not enrol: anyone not classed as a worker; anyone who has given or received notice to leave the job; anyone with evidence of lifetime allowance protection; anyone who has already taken a qualifying employer-arranged pension; anyone who opted out of an employer-arranged pension more than 12 months before the staging date; members of an EU cross-border scheme; members of a limited liability partnership; and a director without an employment contract where the company employs at least one other person.",
+   "from_when": "Threshold figures are the 2026-27 tax year values published by The Pensions Regulator.",
+   "automatic": false,
+   "how_to_claim": "Ask the employer in writing to be put into the pension scheme. Automatic enrolment itself requires no action, but joining when you fall below the criteria does."
+  },
+  "notes": "The money not being claimed here is the employer contribution, which is only compelled above the £6,240 lower level of qualifying earnings — a worker earning between £6,240 and £10,000 who asks to join gets employer money they would otherwise never receive, whereas one below £6,240 can join but the employer need not pay in. The GOV.UK joining page does not state the 8% total or 3% employer minimum contribution percentages, so they are not recorded here and would need separate verification.",
+  "used": []
+ },
+ {
+  "id": "itemised-pay-statement-right",
+  "verified": "2026-11-27",
+  "recheck_after": "2027-06-30",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Right To An Itemised Payslip",
+  "official_page": "https://www.legislation.gov.uk/ukpga/1996/18/section/8",
+  "figures": [
+   {
+    "value": "at or before payday",
+    "what": "when the itemised pay statement must be given, under section 8(1)",
+    "source": "https://www.legislation.gov.uk/ukpga/1996/18/section/8",
+    "read": "2026-11-27"
+   },
+   {
+    "value": "5 required particulars",
+    "what": "gross pay; variable and fixed deductions with their purposes; net amount; the amount and method of any part paid differently; and hours where pay varies by time worked",
+    "source": "https://www.legislation.gov.uk/ukpga/1996/18/section/8",
+    "read": "2026-11-27"
+   },
+   {
+    "value": "6 April 2019",
+    "what": "date the hours requirement was added and the right was widened from employee to worker",
+    "source": "https://www.gov.uk/government/publications/payslip-policy-a-guide-to-the-2019-legislation/payslips-guidance-on-legislation-in-force-from-april-2019-requiring-employers-to-include-additional-information-on-payslips-web-version",
+    "read": "2026-11-27"
+   },
+   {
+    "value": "12 months",
+    "what": "the life of a standing statement of fixed deductions: it must be re-issued in consolidated form within 12 months and at intervals of no more than 12 months, and ceases to be effective 12 months after it was given or last re-issued, under section 9(4)-(5)",
+    "source": "https://www.legislation.gov.uk/ukpga/1996/18/part/I/crossheading/right-to-itemised-pay-statement/data.html",
+    "read": "2026-11-27"
+   },
+   {
+    "value": "6 months",
+    "what": "time limit to take a case to tribunal where employment has ceased, from the date employment ended, under section 11(4)",
+    "source": "https://www.legislation.gov.uk/ukpga/1996/18/part/I",
+    "read": "2026-11-27"
+   },
+   {
+    "value": "13 weeks",
+    "what": "the period before a tribunal application for which unnotified deductions may be ordered repaid, under section 12(4)-(5)",
+    "source": "https://www.legislation.gov.uk/ukpga/1996/18/part/I",
+    "read": "2026-11-27"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain (England, Scotland, Wales). Northern Ireland has its own equivalent in the Employment Rights (Northern Ireland) Order 1996, articles 40 to 41, whose figures are not verified here.",
+   "who": "every worker, not just employees, for pay periods beginning on or after 6 April 2019. It applies to Crown employment and to the armed forces.",
+   "excluded": "the genuinely self-employed and anyone working under a contract for services, who have no worker status; the police service, expressly excluded by section 200(1); merchant seamen, excluded by section 199(4); and masters and crew of fishing vessels paid only by a share of profits or gross earnings, excluded by section 199(2). For the hours figure specifically, salaried workers whose pay does not vary by time worked need not have hours shown.",
+   "from_when": "the right since 1996; the worker extension and the hours requirement from 6 April 2019",
+   "automatic": true,
+   "how_to_claim": "nothing to claim; the right applies from day one with no qualifying service. A tribunal reference gives a declaration and possible repayment of unnotified deductions, not compensation for the missing payslip itself."
+  },
+  "notes": "The 12 months figure was previously attributed to Acas and read as a tribunal time limit. It is neither: it is the re-issue and expiry cycle of a standing statement of fixed deductions under section 9, and it is now cited to the statute. The tribunal limit after employment ends is six months, the Employment Rights Act 2025 having raised it from three months with effect from 1 October 2026. gov.uk's payslips guidance names only the armed forces and merchant seamen as exclusions and is silent on police and share fishermen, so cite the statute for the exclusion list.",
+  "used": []
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "id": "ola-ro-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gândul zilei",
+  "hero": "Oprește-te câteva zile. Firma nu se dărâmă dacă respiri.",
+  "sub": "Decembrie e singura lună în care aproape toată lumea încetinește. Folosește-o ca să te odihnești, nu ca să te simți vinovat. Munca o faci mai bine odihnit.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Scrii pe WhatsApp și îți răspunde un om, nu un formular.",
+  "sub": "Nu apeși nicio tastă și nu aștepți la coadă. Trimiți mesajul când îți vine, îl citim când deschidem, luni–vineri, 10–16, și îți răspundem pe înțelesul tău.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Ne lași <em>jumătate de oră</em> și pleci știind ce ai de făcut.",
+  "sub": "Prima discuție e gratuită și ține 30 de minute. Ne spui unde ești acum, îți spunem limpede ce urmează și până când — chiar dacă după aceea alegi pe altcineva.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Noi ținem minte termenele, ca tu să nu le mai ții minte.",
+  "sub": "Primești din timp un mesaj cu ce urmează și cu ce ne trebuie de la tine. Tariful e unul pe lună, îl știi de la început, iar urmărirea termenelor intră în el.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-05-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Angajat sau director? Drumul la un loc temporar nu e navetă: ceri scutirea.",
+  "sub": "Se cer amândouă: 40% sau mai mult din timpul tău de lucru acolo și o perioadă neîntreruptă de peste 24 de luni — din clipa în care se așteaptă asta, locul e permanent.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Nu ești înscris automat? Poți cere tu intrarea în workplace pension.",
+  "sub": "În anul fiscal 2026-27, angajatorul nu e obligat să contribuie pentru cine câștigă cel mult £520 pe lună sau £120 pe săptămână, nici să înscrie pe cine a primit preaviz.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Fluturașul de salariu nu e o favoare. Vine cel târziu <em>în ziua de plată</em>.",
+  "sub": "Dreptul e în Anglia, Scoția și Țara Galilor; Irlanda de Nord are regula ei. Nu îl au cei cu adevărat self-employed, poliția și marinarii din marina comercială.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma zilei",
+  "setup": "23 decembrie. „Cumpăr ceva acum, ca să scad din impozit.”",
+  "punch": "A cumpărat un televizor. Pentru birou.",
+  "hook": "O cheltuială scade impozitul doar dacă e pentru firmă. Un televizor în sufragerie rămâne un televizor în sufragerie.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma serii",
+  "setup": "„Le trimit între sărbători, că oricum nu fac nimic.”",
+  "punch": "Zis în fiecare decembrie. Din 2021.",
+  "hook": "Lucrul amânat nu devine mai ușor în ianuarie. Ia o singură hârtie, azi, și du-o până la capăt.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Citatul serii",
+  "line": "Lucrurile pe care trebuie să le învățăm înainte de a le face, le învățăm făcându-le.",
+  "attrib": "Aristotel"
+ }
+]
