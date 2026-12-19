@@ -58,5 +58,17 @@
   "brand": "ola",
   "author": "Peter Drucker",
   "quote": "Until we can manage time, we can manage nothing else."
+ },
+ {
+  "date": "2026-12-20",
+  "brand": "ola",
+  "author": "Aristotel",
+  "quote": "Lucrurile pe care trebuie să le învățăm înainte de a le face, le învățăm făcându-le."
+ },
+ {
+  "date": "2026-12-20",
+  "brand": "ola",
+  "author": "Marcus Aurelius",
+  "quote": "At dawn, when you have trouble getting out of bed, tell yourself: I have to go to work — as a human being."
  }
 ]
