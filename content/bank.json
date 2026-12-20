@@ -5413,50 +5413,98 @@
  },
  {
   "id": "small-micro-company-accounts-filing-changes-april-2028",
-  "verified": "2026-11-15",
-  "recheck_after": "2026-12-19",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-03-31",
   "brands": [
+   "bham",
    "en",
-   "ola",
-   "bham"
+   "ola"
   ],
-  "title": "Changes to small and micro company accounts filing",
+  "title": "Companies House accounts filing changes from 1 April 2028 (profit and loss requirement paused)",
   "official_page": "https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028",
   "figures": [
    {
-    "value": "April 2028",
-    "what": "date from which all UK registered companies must file accounts in iXBRL format using commercial software",
+    "value": "Paused - no new date set",
+    "what": "The requirement for small companies and micro-entities to file profit and loss accounts with Companies House from April 2028 has been paused. Government wording: 'Following the recommendations of the Small Business Regulatory Taskforce, the government has decided to pause implementing the requirement for small companies and micro-entities to file profit and loss accounts with Companies House from April 2028.' It is a pause, not a cancellation and not a deferral to a stated later date; during the pause government will 'explore options for streamlining Companies House and HMRC filing processes, under the \"tell Government once\" ambition'.",
     "source": "https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028",
-    "read": "2026-11-15"
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Still allowed after 1 April 2028",
+    "what": "Abridged accounts and filleted accounts both continue. Government wording: 'the government will continue to allow companies to file abridged accounts and retain the option for smaller companies to remove, or \"fillet\", their profit and loss information from the accounts filed at Companies House after 1 April 2028.'",
+    "source": "https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028",
+    "read": "2026-12-20"
    },
    {
     "value": "1 April 2028",
-    "what": "date after which smaller companies keep the option to remove profit and loss information from the accounts they file (filleting)",
+    "what": "All UK registered companies must file their accounts in Inline eXtensible Business Reporting Language (iXBRL) format using commercial software. This is going ahead as planned. It applies to companies filing their own accounts and to those using an agent or accountant. From that date Companies House web and paper filing routes close for accounts filings; there is no transition period, and any accounts due after that date (including revised accounts) must be filed by software. Web filing stays open for non-accounts filings such as confirmation statements and director detail updates.",
     "source": "https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028",
-    "read": "2026-11-15"
+    "read": "2026-12-20"
    },
    {
-    "value": "21 months",
-    "what": "extra preparation time given by moving software-only accounts filing from April 2027 to April 2028",
-    "source": "https://www.gov.uk/government/news/companies-house-to-bring-in-changes-to-accounts-filing-from-april-2028",
-    "read": "2026-11-15"
+    "value": "1 April 2028",
+    "what": "Second source for software-only accounts filing, with the 'no transition period' point: 'From 1 April 2028, all companies must file their accounts using commercial software... From this date, our web and paper-based services will be closed for accounts filings. This means there will be no transition period. Any accounts due after this date must be filed using software. This includes revised accounts.' Package accounts can still be filed through the existing service, saved as a ZIP file.",
+    "source": "https://www.gov.uk/guidance/using-software-to-file-your-companys-information",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1 April 2028",
+    "what": "Any company claiming audit exemption must give an enhanced (strengthened) statement from its directors on the balance sheet, specifying which exemption is being claimed and confirming that the company qualifies for it.",
+    "source": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1 April 2028",
+    "what": "All component parts of the accounts and reports must be delivered together. Guidance wording: 'Currently, you can send the component parts to us separately, but it's quicker and easier for us to process if you send them together. From 1 April 2028, you will need to deliver all component parts together.'",
+    "source": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "More than once in 5 years",
+    "what": "From 1 April 2028 a company must give a business reason if it wants to shorten its accounting reference period more than once in 5 years. Companies House flags this one as 'subject to forthcoming regulations'. Currently a company can shorten an accounting reference period as often as it likes and by as many months as it likes.",
+    "source": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Balance sheet + auditor's report (unless exempt) + notes",
+    "what": "Minimum a small company or micro-entity must file at Companies House from 1 April 2028, now that the profit and loss requirement is paused: 'As we have paused introducing the profit and loss requirement, existing filing requirements will continue from 1 April 2028. This means that, as a minimum: Micro-entities will be required to file a copy of their balance sheet, auditor's report (unless exempt) and any accompanying notes. Small companies will be required to file a copy of their balance sheet, either auditor's report (unless exempt) and any accompanying notes. Small companies and micro-entities will still be able to remove ('fillet') the profit and loss information from their accounts filed at Companies House.'",
+    "source": "https://changestoukcompanylaw.campaign.gov.uk/changes-to-accounts/",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Directors' report requirement expected to fall away",
+    "what": "ECCTA 2023 amended the existing requirement for small companies to file a directors' report, but Companies House states that under the government's Modernising Corporate Reporting programme the government intends to remove the requirement for any company to produce a directors' report, so 'we therefore expect this change will no longer apply as a result of the relevant regulations taking effect.' This is an expectation stated by Companies House, not a change in force - no commencement date is given.",
+    "source": "https://changestoukcompanylaw.campaign.gov.uk/changes-to-accounts/",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£15m / £7.5m / 50 employees",
+    "what": "Small company thresholds for accounting periods beginning on or after 6 April 2025 - must meet at least 2 of: annual turnover no more than £15 million; balance sheet total no more than £7.5 million; no more than 50 employees on average. For periods beginning 1 January 2016 to 5 April 2025 the figures were £10.2m / £5.1m / 50.",
+    "source": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£1m / £500,000 / 10 employees",
+    "what": "Micro-entity thresholds for accounting periods beginning on or after 6 April 2025 - must meet at least 2 of: annual turnover no more than £1 million; balance sheet total no more than £500,000; no more than 10 employees on average. For periods beginning 30 September 2013 to 5 April 2025 the figures were £632,000 / £316,000 / 10.",
+    "source": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+    "read": "2026-12-20"
    },
    {
     "value": "23 October 2026",
-    "what": "date the earlier announcement was withdrawn and replaced, confirming the profit and loss requirement is paused",
+    "what": "Date the earlier Companies House news story 'Companies House to bring in changes to accounts filing from April 2028' (which announced the profit and loss filing requirement with an opt-out from publication) was withdrawn and replaced by the current update. Both copies of the old story carry the withdrawal notice. Do not quote the withdrawn story.",
     "source": "https://www.gov.uk/government/news/companies-house-to-bring-in-changes-to-accounts-filing-from-april-2028",
-    "read": "2026-11-15"
+    "read": "2026-12-20"
    }
   ],
   "scope": {
-   "nation": "UK-wide",
-   "who": "All UK registered companies, for the move to software-only accounts filing from April 2028 - this applies equally to companies that file their own accounts and to those whose accountant or agent files for them. The audit exemption eligibility statement applies to directors of any company claiming an audit exemption, including the dormant company exemption. The limit on shortening the accounting reference period applies to any company changing its period.",
-   "excluded": "Small companies and micro-entities are NOT, as matters stand, required to file a profit and loss account: that requirement has been paused and has no start date. Companies filing abridged accounts are not losing that option - the government will continue to allow abridged accounts. Smaller companies are not losing the ability to fillet. Non-accounts filings are also out of scope: web filing stays open for the confirmation statement and other non-accounts forms, so only accounts filing moves to software. Entities that are not UK registered companies are outside this.",
-   "from_when": "April 2028 for software-only iXBRL accounts filing, the stronger audit exemption eligibility statement, filing the component parts of accounts and reports together, and the limit on shortening the accounting reference period. The profit and loss filing requirement for small companies and micro-entities is paused with no date; the filleting option continues after 1 April 2028.",
-   "automatic": false,
-   "how_to_claim": "Nothing to claim - this is a compliance change. Before April 2028 a company (or its accountant) must have commercial accounts filing software capable of iXBRL, because the Companies House web and paper accounts filing routes close for accounts. Companies claiming audit exemption will need to file a directors' eligibility statement identifying the exemption and confirming the company qualifies."
+   "nation": "UK-wide. Companies House is the registrar for the whole United Kingdom and the news story applies the software-only requirement to 'all UK registered companies', so England, Wales, Scotland and Northern Ireland are all covered on the same date and the same terms. Source: https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028, read 2026-12-20. The only nation-level difference found at source is a language one: a company registered in Wales may send its accounts to Companies House in Welsh without an English translation, whereas accounts prepared in any other non-English language must be accompanied by a certified English translation. Source: https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts, read 2026-12-20.",
+   "who": "Software-only iXBRL accounts filing from 1 April 2028: every UK registered company that files accounts at Companies House, whether it files itself or through an accountant or other agent. The enhanced directors' audit exemption statement: any company claiming an audit exemption. Filing component parts together, and the limit on shortening the accounting reference period: all companies. The retained right to fillet the profit and loss account, and to prepare and file abridged accounts: small companies and micro-entities only (micro-entities get the filleting exemption as part of the small companies regime; abridgement additionally needs the members' agreement, stated on the balance sheet under section 444(2A)).",
+   "excluded": "The paused profit and loss requirement would only ever have touched small companies and micro-entities, so it is medium and large companies that are not affected by the pause - they already file a full profit and loss account and always will. On the reliefs that have been retained: a company cannot use the small companies regime (and so cannot fillet or abridge) if at any time in the financial year it was a public company; a member of an ineligible group; an authorised insurance company, a banking company, an e-money issuer, a MiFID investment firm or a UCITS management company, or carried on insurance market activity; or a parent company of a group that is not a small group. A group is ineligible if any member has transferable securities admitted to trading on a UK regulated market, is a body corporate (other than a company) whose shares are so admitted, is a person (other than a small company) with Part 4A FSMA 2000 permission to carry on a regulated activity, is a small company that is an authorised insurance company, banking company, e-money issuer, MiFID investment firm or UCITS management company, or carries on insurance market activity. A company additionally cannot use the micro-entity regime if it is or was during the financial year a public limited company, an overseas company, an unregistered company, a company authorised to register under section 1040 Companies Act 2006, a charitable company, a company excluded under section 384 or 384B Companies Act 2006, a parent of a group that is not a small group, a parent of a small group that prepares consolidated accounts, or a subsidiary whose accounts are included in consolidated group accounts. Small companies preparing UK-adopted International Accounting Standards accounts are excluded from abridging the balance sheet - they must deliver a full balance sheet to Companies House. Nobody is excluded from software-only accounts filing: there is no transition period and no carve-out, and charitable companies, which today must file on paper or by software because they cannot file full audited accounts online, will have software as their only route. Limited liability partnerships are outside this entry: they are covered by separate Companies House LLP accounts guidance and already cannot use the web filing service. All of the above read at source on 2026-12-20 from https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts and https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028.",
+   "from_when": "1 April 2028 for the four changes that are going ahead: software-only iXBRL accounts filing with web and paper accounts routes closing, the enhanced directors' audit exemption statement, delivering all component parts of the accounts together, and the limit on shortening the accounting reference period more than once in 5 years (that last one is stated by Companies House to be subject to forthcoming regulations). The profit and loss filing requirement has no start date at all: it was paused on 23 October 2026 and no replacement date has been set. Until and unless that pause is lifted, the current filing position continues unchanged, including after 1 April 2028.",
+   "automatic": "Automatic. These are filing obligations imposed by statute and by Companies House, not reliefs to apply for, and they take effect on 1 April 2028 without any claim or election. The pause is likewise automatic - no company needs to do anything to keep its right to fillet or abridge. Two things do need a positive act by the company, but they are the existing rules and not new ones: filleting requires the company to state on the balance sheet that it has not delivered a copy of the profit and loss account, and abridgement requires the members to have agreed to it, with a statement to that effect on the balance sheet under section 444(2A). A company claiming audit exemption will, from 1 April 2028, have to make the enhanced directors' statement on the balance sheet in order to claim it.",
+   "how_to_claim": "Nothing to claim. The practical action is preparation, not application: find and put in place a commercial software package that can file accounts with Companies House in iXBRL before 1 April 2028, using the Companies House list of software providers at https://www.gov.uk/software-company-accounts (HTTP 200, read 2026-12-20). Companies filing through software also need a presenter account - apply at https://www.gov.uk/guidance/using-software-to-file-your-companys-information (HTTP 200, read 2026-12-20) and Companies House issues a presenter ID and code. Companies filing package accounts must use software that can save the accounts as a ZIP file. To keep filleting, continue to state on the balance sheet that the profit and loss account has not been delivered; to abridge, obtain members' agreement and include the section 444(2A) statement."
   },
-  "notes": "UK-wide, identical in England, Wales, Scotland and Northern Ireland. This is the subject with the biggest gap between what was legislated and what is actually happening, so it is worth being precise. The Economic Crime and Corporate Transparency Act 2023 as enacted splits the small and micro filing rules into new sections 443A and 444 of the Companies Act 2006, requires small companies to file a profit and loss account and directors' report, requires micro-entities to file a profit and loss account, and removes the option to file abridged accounts. But those provisions need secondary legislation to commence, and following the Small Business Regulatory Taskforce the government paused the profit and loss requirement and confirmed it will continue to allow abridged accounts. So as at 15 November 2026: abridged accounts are NOT abolished, filleting is NOT abolished, and profit and loss filing is NOT mandatory. What is firmly scheduled is software-only iXBRL accounts filing from April 2028. Commonly confused: the ECCTA company accounts factsheet on gov.uk still describes the removal of abridged accounts and mandatory profit and loss as if they were going ahead, and still quotes the pre-April-2025 small and micro size thresholds, so it should not be used as the current position. Also commonly confused: filleting (leaving the profit and loss out of the public filing) and abridging (preparing a reduced set of accounts with shareholder consent) are two different things, and neither is the same as the small company accounts exemption or audit exemption. | QUARANTINED 19 December 2026 - THIS ENTRY ASSERTS AN OBLIGATION THE GOVERNMENT HAS PAUSED. DO NOT PUBLISH ANYTHING FROM IT UNTIL REWRITTEN. Verified at primary source on 2026-12-19: the original announcement at https://www.gov.uk/government/news/companies-house-to-bring-in-changes-to-accounts-filing-from-april-2028 now renders as '[Withdrawn]' and carries the notice 'This news article was withdrawn on 23 October 2026.' Its replacement, https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028 published 23 October 2026, states the government 'has decided to pause implementing the requirement for small companies and micro-entities' to file profit and loss accounts, ties the decision to the Small Business Regulatory Taskforce, and says the government 'will continue to allow companies to file abridged accounts' and will 'retain the option for smaller companies to remove, or fillet, their profit and loss information'. The live Companies House guidance at https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts (Updated 10 December 2026, read live 2026-12-19) carries NO mention of any future small or micro P&L filing requirement and no pause wording - the references were stripped out. It states at s4.1 that 'small companies and micro-entities can file those accounts omitting the profit and loss account', and at s10.5 that small companies 'do not have to deliver a copy of the directors' report or the profit and loss account to Companies House'. DO NOT OVERCORRECT: the 1 April 2028 date has NOT gone away. Still proceeding are the mandate to file all accounts via commercial software in iXBRL format with paper filing by post ending, the enhanced director's statement on the balance sheet for audit exemption, and a change to shortening accounting reference periods subject to forthcoming regulations. Use the word 'paused', not 'scrapped', 'abandoned' or 'delayed to a new date' - no new date has been set. REWRITE REQUIRED before release: the entry's figures and scope still describe the paused obligation as live.",
+  "notes": "As at 20 December 2026 the position is this. On 23 October 2026 the government announced that it has PAUSED the requirement for small companies and micro-entities to file profit and loss accounts with Companies House from April 2028. It followed the recommendations of the Small Business Regulatory Taskforce, and it responds to the complaint that companies were being made to file the same financial information separately with Companies House and with HMRC. During the pause the government will look at streamlining Companies House and HMRC filing under its 'tell Government once' ambition.\n\nSay 'paused'. Do not write that the requirement has been scrapped, abandoned, dropped, cancelled, or delayed to a later date. No new date has been set, and the government has not said the requirement will never come in. The earlier news story that announced the profit and loss requirement (with an opt-out from publication) was withdrawn on 23 October 2026 and replaced; it should not be quoted, and nor should anything written off the back of it before that date.\n\nThe practical effect for small companies and micro-entities: nothing changes on the profit and loss front. They can still file abridged accounts, and they keep the option to remove - fillet - their profit and loss information from the accounts filed at Companies House, including after 1 April 2028. Companies House has confirmed the minimum they will have to file from 1 April 2028 is a balance sheet, the auditor's report unless they are exempt, and any accompanying notes.\n\nFilleting and abridging are different things and copywriters mix them up. Filleting is a filing choice: the company prepares a full set of accounts for its members, then delivers a reduced set to Companies House leaving out the profit and loss account (and, for a small company, the directors' report), and must state on the balance sheet that it has not delivered the profit and loss account. A small company that has filleted may also leave out the auditor's report, but then has to disclose the auditor's name, whether the report was qualified, and if so the qualification, in the notes. Abridging is a preparation choice, taken before anything is filed: the members have to agree to it, and the company then prepares a balance sheet and/or a profit and loss account containing a reduced sub-set of the usual line items. The same abridged accounts then go to both the members and Companies House, and the balance sheet must carry the statement that the members agreed to abridgement under section 444(2A). A company can abridge, fillet, both, or neither.\n\nFour changes ARE going ahead on 1 April 2028 and should be the focus of any client-facing content. First, and much the biggest: every UK registered company will have to file its accounts in iXBRL format using commercial software. Companies House web filing and paper filing close for accounts on that date, with no transition period - any accounts due after it, revised accounts included, must go through software. Web filing stays open for non-accounts filings such as confirmation statements and changes to director details. Second, any company claiming audit exemption will have to give an enhanced statement from its directors on the balance sheet, naming the exemption claimed and confirming the company qualifies. Third, all component parts of the accounts and reports must be delivered together rather than separately. Fourth, a company will have to give a business reason to shorten its accounting reference period more than once in 5 years; Companies House notes this one is still subject to forthcoming regulations.\n\nOne more point Companies House has flagged: ECCTA 2023 amended the existing requirement for small companies to file a directors' report, but the government has said that under its Modernising Corporate Reporting programme it intends to remove the requirement for any company to produce a directors' report at all, so Companies House expects that ECCTA change will not end up applying. Treat that as an expectation, not a rule - no date has been given.\n\nScope: this is UK-wide and identical in England, Wales, Scotland and Northern Ireland, because Companies House is the registrar for the whole UK. The only nation-level difference is linguistic - a company registered in Wales may file its accounts in Welsh with no English translation. LLPs are a separate regime with their own Companies House guidance and already cannot use web filing. The software-only requirement has no exclusions at all; the filleting and abridging reliefs are limited to companies that qualify under the small companies and micro-entity regimes, and public companies, members of ineligible groups, regulated financial services companies, charitable companies (for micro-entity accounts) and parents of non-small groups are among those shut out.",
   "used": [
    "2026-11-19"
   ]
@@ -14015,74 +14063,98 @@
  },
  {
   "id": "aeoi-service-closes-15-december-2026",
-  "verified": "2026-12-18",
-  "recheck_after": "2026-12-18",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-01-07",
   "brands": [
    "bham",
    "en",
    "ola"
   ],
-  "title": "AEOI reporting service closed on 15 December 2026 - no reports, corrections or registrations until the new service opens",
+  "title": "HMRC's Automatic Exchange of Information service closed on 15 December 2026 — what replaces it and when",
   "official_page": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
   "figures": [
    {
+    "value": "15 December 2026",
+    "what": "Date the combined CRS/FATCA Automatic Exchange of Information service closed. It closed to reporting (submit, correct and amend) and to registration and managing details alike.",
+    "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information and https://www.gov.uk/guidance/register-for-automatic-exchange-of-information (both HTTP 200; both 'Last updated: 15 December 2026')",
+    "read": "2026-12-20"
+   },
+   {
     "value": "3pm on 15 December 2026",
-    "what": "Exact time the combined CRS/FATCA AEOI reporting service closed. SOURCING MOVED 18 December 2026: the '3pm' detail has been DELETED from both live guidance pages and now survives at primary source only in Agent Update 149. Do NOT cite this to live guidance",
-    "source": "https://www.gov.uk/government/publications/agent-update-issue-149/issue-149-of-agent-update",
-    "read": "2026-12-18"
+    "what": "Time of closure, per the AEOI service availability page.",
+    "source": "https://www.gov.uk/government/publications/automatic-exchange-of-information-aeoi-service-availability-and-issues (update note dated 1 December 2026)",
+    "read": "2026-12-20"
    },
    {
-    "value": "closed on 15 December 2026",
-    "what": "The closure as the LIVE pages now state it, in the past tense and with no time of day: 'The combined Common Reporting Standard (CRS) and United States Foreign Account Tax Compliance Act (FATCA) reporting service closed on 15 December 2026. You can no longer use the service to submit, correct or amend reports.'",
+    "value": "From January 2027 (HMRC also says 'early January 2027')",
+    "what": "New service launches in phases. From January 2027 you can sign in, manage your details and manage your financial institutions. Existing users do not need to register again.",
+    "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information; https://www.gov.uk/guidance/register-for-automatic-exchange-of-information; 'early January 2027' wording at https://www.gov.uk/government/publications/automatic-exchange-of-information-aeoi-service-availability-and-issues",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Later in 2027",
+    "what": "When report submission returns. HMRC gives no date beyond 'later in 2027'.",
     "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-18"
-   },
-   {
-    "value": "closed to registration too, on 15 December 2026",
-    "what": "Independent confirmation on the register page: 'The Automatic Exchange of Information service closed on 15 December 2026. You can no longer use this service to register, manage your details, submit reports, or make corrections or amendments.'",
-    "source": "https://www.gov.uk/guidance/register-for-automatic-exchange-of-information",
-    "read": "2026-12-18"
-   },
-   {
-    "value": "from January 2027",
-    "what": "When the first phase of the new service opens, as the LIVE pages word it. Sign-in and manage-details only, NOT reporting. Agent Update 149 says 'early January 2027' but live body text has dropped 'early' - do not quote 'early January' as live guidance",
-    "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-18"
-   },
-   {
-    "value": "later in 2027",
-    "what": "When reporting functionality arrives: 'You'll be able to submit reports on the new service later in 2027.' A blackout of unknown length in which no report, correction or amendment can be submitted. Agent Update 149's framing of a three-week outage is SUPERSEDED and must not be published",
-    "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-18"
+    "read": "2026-12-20"
    },
    {
     "value": "31 May",
-    "what": "Annual AEOI return deadline following each 31 December year end: 'The filing date for returns for each year ending 31 December is the following 31 May.'",
-    "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-18"
+    "what": "Annual filing date for AEOI returns: for each year ending 31 December, the return is due the following 31 May. HMRC may charge a penalty for late returns.",
+    "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information ('Overview')",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Later of 31 December 2025 or 31 January following the calendar year in which the entity first becomes a Reporting Financial Institution",
+    "what": "Statutory mandatory registration deadline, regulation 10A of the International Tax Compliance Regulations 2015, inserted (16 July 2025) by the International Tax Compliance (Amendment) Regulations 2025 (SI 2025/740), reg 6. Applies to Reporting Financial Institutions and specified non-reporting financial institutions (Trustee-Documented Trusts).",
+    "source": "https://www.legislation.gov.uk/uksi/2015/878/regulation/10A and https://www.legislation.gov.uk/uksi/2025/740/made (reg 6)",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1 January 2026",
+    "what": "Date from which entities newly brought into scope by CRS 2.0 — Electronic Money Institutions among them — meet the definition of Financial Institution. The 2023 CRS update takes effect for reporting obligations for calendar year 2026 onwards (SI 2025/740 reg 1(2) and its Explanatory Note); HMRC states the EMI consequence expressly.",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim404510 (IEIM404510 Mandatory Registration, last updated 22 December 2025); corroborated by https://www.legislation.gov.uk/uksi/2025/740/made reg 1(2) and Explanatory Note; expanded FI definitions from 1 January 2026 also stated at https://www.gov.uk/guidance/automatic-exchange-of-information-financial-institutions",
+    "read": "2026-12-20"
    },
    {
     "value": "31 January 2027",
-    "what": "Deadline for Electronic Money Institutions to register for CRS, even with no reportable accounts. UNRECONCILED: the registration service is CLOSED until the new service opens, so this deadline currently cannot be met and no gov.uk page reconciles the two",
-    "source": "https://www.gov.uk/government/publications/agent-update-issue-149/issue-149-of-agent-update",
-    "read": "2026-12-18"
+    "what": "Registration deadline for entities first in scope from 1 January 2026, including Electronic Money Institutions. Still stated, unamended, on HMRC's manual as at 20 December 2026.",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim404510",
+    "read": "2026-12-20"
    },
    {
-    "value": "CRS schema v3.0 and FATCA schema v2.0.1",
-    "what": "Mandatory schema versions for XML submitted through the new 2027 service, including corrections to earlier years. CRS and FATCA reports must be submitted SEPARATELY on the new service, where the closed service combined them",
+    "value": "Not currently meetable by a first-time registrant",
+    "what": "As at 20 December 2026 the registration service is closed and no replacement is live, so an EMI that has never registered has no route to register. HMRC has published nothing after 15 December 2026 on the new service, has not deferred the 31 January 2027 deadline, and has described the January 2027 phase only as sign-in, manage your details and manage your financial institutions — not as new-entity registration.",
+    "source": "https://www.gov.uk/guidance/register-for-automatic-exchange-of-information; https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim404510; gov.uk search for AEOI content published after 2026-12-15 returned no AEOI item (https://www.gov.uk/api/search.json?q=automatic+exchange+of+information&filter_public_timestamp=from:2026-12-15); collection page https://www.gov.uk/government/collections/automatic-exchange-of-information-agreements last updated 16 December 2014",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "CRS XML schema version 3.0",
+    "what": "Schema required for CRS XML reports on the new service — version 3 of the amended CRS XML schema published by the OECD in October 2024. Required for all XML submissions from when the service opens in 2027, including corrections and resubmissions for earlier calendar years. HMRC CRS business rules (ODS, 11.1 KB) must also be checked.",
+    "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information ('Reports made from January 2027')",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "FATCA XML schema version 2.0.1",
+    "what": "Schema required for FATCA XML reports on the new service — published by the IRS in January 2017, updated 10 June 2025. Required for all XML submissions from when the service opens in 2027, including corrections and resubmissions for earlier calendar years. HMRC FATCA business rules (ODS, 10.5 KB) must also be checked.",
+    "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information ('Reports made from January 2027')",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Separately",
+    "what": "From January 2027 CRS and FATCA reports must be submitted as separate reports, not as one combined return.",
     "source": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
-    "read": "2026-12-18"
+    "read": "2026-12-20"
    }
   ],
   "scope": {
-   "nation": "UK-wide. AEOI is a reserved HMRC function under the FATCA and CRS international agreements, with no devolved variant",
-   "who": "Reporting Financial Institutions and Trustee-Documented Trusts with CRS or FATCA obligations. Would-be REGISTRANTS are locked out too, not only filers: the register page states the service closed to registration as well.",
-   "excluded": "Non-Reporting Financial Institutions. For FATCA these are Deemed Compliant Financial Institutions meeting the requirements of Annex II of the UK-US intergovernmental agreement; US regulations separately provide Registered, Certified and Owner Documented Deemed Compliant status, so Annex II is not the only route out. For CRS the only Non-Reporting Financial Institutions are those defined in Section VIII paragraph B of the Standard, plus Qualified Non-Profit Entities from 1 January 2026 - whose conditions sit at Section VIII sub-paragraph D(9)(h), and which must also be registered as a charity with a UK charity regulator, with HMRC for charitable tax purposes, or as a Community Amateur Sports Club. The UK has not defined in domestic law any Financial Institutions excluded by reference to Section VIII sub-paragraph B(1)(c). Excluded Accounts are specific categories of account or product carved out of reporting - for FATCA under Annex II, for CRS under Section VIII C.17 and Schedule 2 to the International Tax Compliance Regulations 2015 as amended - and that list has changed over time, most recently with effect from 13 May 2020.",
-   "from_when": "Service closed 15 December 2026; new service launches in phases from January 2027, with reporting available later in 2027.",
-   "automatic": false,
-   "how_to_claim": "Nothing can be done now. The service closed on 15 December 2026 and you can no longer register, manage details, submit reports, or make corrections or amendments. Existing users do not need to register again. Sign-in and manage-details return from January 2027; reporting returns later in 2027. Watch https://www.gov.uk/government/collections/automatic-exchange-of-information-agreements for the opening date."
+   "nation": "United Kingdom (UK-wide: England, Scotland, Wales and Northern Ireland). The International Tax Compliance Regulations 2015 extend to the whole UK.",
+   "who": "UK Reporting Financial Institutions and specified non-reporting financial institutions — banks, custodial institutions, specified insurance companies, investment entities (including professionally managed trusts), Trustee-Documented Trusts, and, from 1 January 2026, entities newly in scope under CRS 2.0 such as Electronic Money Institutions. Also any UK branch of a non-resident financial institution, a non-resident FI's UK representative, and anyone filing a return on behalf of an FI. One group member may register and report for other FIs in the group; collective investment schemes may report at umbrella or sub-fund level.",
+   "excluded": "NOT in scope / NOT affected: individual account holders and customers — this is an obligation on institutions, not on people with bank accounts. Non-UK financial institutions with no UK branch or UK presence. Charities and other entities meeting the Qualified Non-Profit Entity criteria, which CRS 2.0 takes OUT of scope from 1 January 2026 and which may deregister from 1 January 2026; HMRC accepts that such a non-profit which never had Reportable Accounts and never registered was not required to register by 31 December 2025 (IEIM404510, read 20 December 2026). Financial institutions ALREADY registered for AEOI: they need take no further action and must not register again, either under reg 10A or on the new service. Accounts listed as excluded accounts in Schedule 2 to the International Tax Compliance Regulations 2015 (certain retirement accounts and products, non-registered pension arrangements with capped annual contributions, immediate needs annuities, certain tax-favoured accounts and products, child trust funds, Premium Bonds, Children's Bonds, Fixed Interest and Index Linked Savings Certificates, friendly society tax exempt savings plans, HMRC-approved SIPs, SAYE option schemes and CSOP schemes, and qualifying dormant accounts) are not reportable accounts. Accounts excluded by regulation 2(2) of those Regulations: for FATCA, accounts where the holder is deceased or is a personal representative, accounts held to comply with a court order or judgment, and funds held solely as security for a party's obligation under a contract for the disposal of land or tangible moveable property. Dormant CRS accounts (other than annuity contracts) with a balance not exceeding US$1,000, and pre-existing entity accounts not exceeding US$250,000 at 31 December 2015, where a valid election is made for the year. Nil returns are not normally required, so an FI with no reportable accounts generally need not file one (the exception is where a nil return is needed to make a threshold election). 'Non-participating foreign financial institution (NPFFI)' is no longer in use and cannot be selected. Accounts held outside the UK cannot be reported to HMRC. Reporting is NOT available to anyone at present: between 15 December 2026 and some point 'later in 2027' no financial institution, however well registered, can submit, correct or amend a report. Registration is NOT available to anyone at present either, and HMRC has not said that the January 2027 phase will let a first-time entity register. Nothing here is advice on whether a particular entity is a Financial Institution.",
+   "from_when": "Closure took effect 15 December 2026 (3pm). The expanded CRS 2.0 financial institution definitions apply from 1 January 2026 and bite on reporting obligations for calendar year 2026 onwards. The new service opens in phases from January 2027 (sign-in, manage details, manage financial institutions); reporting returns later in 2027. The mandatory registration duty in regulation 10A has applied since 16 July 2025.",
+   "automatic": "Neither. Registration and reporting are obligations the institution must actively discharge — nothing is done for you and nothing is granted automatically. The one automatic element is continuity: an FI already registered before 15 December 2026 carries over to the new service without re-registering.",
+   "how_to_claim": "Not a claim. From January 2027, sign in to the new AEOI service with your Government Gateway user ID and password to manage your details and your financial institutions; submit reports there later in 2027, as separate CRS and FATCA reports using CRS schema 3.0 or FATCA schema 2.0.1. Until then there is no route to register, report, correct or amend. Watch https://www.gov.uk/government/collections/automatic-exchange-of-information-agreements, which HMRC says it will update."
   },
-  "notes": "QUARANTINED 18 December 2026 (recheck_after = today), and rewritten to the past tense so that nothing here reads as an upcoming deadline. WHY QUARANTINED, not merely re-dated: the scope.excluded block has now gone THREE consecutive checks without re-verification. It rests on the UK-US FATCA agreement Annex II, CRS Standard Section VIII paragraph B and the International Exchange of Information Manual, none of which has been opened. Under this bank's own standard an entry whose exclusions are unproven is not publishable, so it is held out of the pool until either those sources are read or the block is cut. The facts that WERE re-verified at primary source on 18 December 2026: the service closed on 15 December 2026 to reporting AND to registration; sign-in and manage-details return from January 2027; reporting returns only 'later in 2027'; the annual deadline remains 31 May. SOURCING FIXED: the '3pm' detail has been DELETED from both live guidance pages and now survives only in Agent Update 149, a dated archival publication - both '3pm' figures have been re-pointed there. Live body text says 'from January 2027', not 'early January 2027'. SUPERSEDED FRAMING: Agent Update 149 describes the outage as running 'from 15 December 2026 until early January 2027', which reads as three weeks; live guidance is clear that only sign-in and manage-details return in January. UNRESOLVED AND MATERIAL: the 31 January 2027 CRS registration deadline for Electronic Money Institutions still stands in Agent Update 149, but the registration service is shut until the new service opens, and no gov.uk page reconciles the two. Neither guidance page has been edited since 15 December 2026. | EXCLUSIONS BLOCK REBUILT 19 December 2026 at primary source, after three checks in which it had never been opened. Verified against HMRC's International Exchange of Information Manual, read 2026-12-19: IEIM400925 (Updated 15 October 2026) confirms Annex II of the UK-US IGA for FATCA, Section VIII paragraph B for CRS, and states verbatim that 'The UK has not defined in domestic law any Financial Institutions excluded by reference to Sub-paragraph B (1)(c)'. IEIM401005 confirms Annex II's headings and that Deemed Compliant status can also be reached as a Registered, Certified or Owner Documented FI under US regulations. IEIM400995 confirms Qualified Non-Profit Entities from 1 January 2026. IEIM401740 (Updated 31 July 2026) confirms the Excluded Accounts basis. THREE CORRECTIONS MADE: (a) QNPE conditions sit at Section VIII sub-paragraph D(9)(h), NOT paragraph B as the old block implied; (b) the old block omitted the charity-registration condition for QNPEs; (c) the informal label 'low-risk financial institutions' is replaced by HMRC's own B(1)(c) reference, because 'low risk' is the rationale for Excluded Accounts, a different concept. TWO SENTENCES CUT as unverified: the Crown Dependencies and Gibraltar claim (IEIM400020 establishes only reciprocal exchange arrangements and says nothing about those territories running their own services or about the HMRC service's scope - and the old wording risked implying the CDOT regime is live, when IEIM400020 records it is fully superseded by the CRS for 2017 onwards); and the 'account level rather than entity level' framing, which no page opened actually states. NEW FACT worth holding: IEIM401740 records that the amendment effective 13 May 2020 REMOVED four account types from CRS exclusion, so the excluded list is not static. THE 31 JANUARY 2027 EMI DEADLINE IS NOT A CONTRADICTION after all: IEIM404510 (Updated 8 December 2026, the most recent gov.uk statement found) grounds it in the International Tax Compliance (Amendment) Regulations 2025 - registration is due by the later of 31 December 2025 or 31 January following the calendar year in which the entity first becomes a Reporting FI, and EMIs count as Financial Institutions from 1 January 2026, hence 31 January 2027. Registration reopens in early January 2027, ahead of that deadline, and IEIM404510 records there is NO obligation to file a nil return - so reporting returning only 'later in 2027' does not bite on an EMI with no reportable accounts. STILL QUARANTINED, for two reasons that are not about the exclusions block: (1) legislation.gov.uk was unreachable this run, so the International Tax Compliance Regulations 2015 and the 2025 Amendment Regulations remain unopened and the statutory text is uncorroborated; (2) the two gov.uk pages that state the current registration and reporting position - the register page and the how-to-report page - could not be fetched, leaving a 15 to 19 December 2026 window unseen on exactly the pages that matter. No gov.uk page published after 15 December 2026 was found confirming the new service opened or that the 31 January 2027 deadline still stands. Release needs those three URLs opened; that is a short job for a run with fetch access to them.",
+  "notes": "HMRC's combined CRS/FATCA Automatic Exchange of Information service closed at 3pm on 15 December 2026. It closed to everything at once: registering, managing your details, submitting reports, and making corrections or amendments. A replacement opens in phases from January 2027 — HMRC's service availability page says 'early January 2027'. The first phase is sign-in only: you will be able to sign in, manage your details and manage your financial institutions. Submitting reports comes back 'later in 2027'; HMRC has given no firmer date. Anyone already using the old service does not need to register again. The annual filing date is unchanged: for each year ending 31 December, the return is due the following 31 May, and HMRC may charge a penalty for late returns. When reporting reopens, CRS and FATCA must be submitted as separate reports, using CRS XML schema version 3.0 (OECD, October 2024) and FATCA XML schema version 2.0.1 (IRS, January 2017, updated 10 June 2025) — including for corrections and resubmissions covering earlier years. The live problem: CRS 2.0 brought Electronic Money Institutions into the definition of Financial Institution from 1 January 2026, so under regulation 10A their registration deadline is 31 January 2027. That deadline is still on HMRC's manual, unamended, and HMRC has published nothing since the closure deferring it. But as at 20 December 2026 the registration service is closed, nothing has replaced it, and HMRC has described the January 2027 phase only as sign-in and managing existing details — not as new-entity registration. So an EMI that has never registered currently has no way to meet its own deadline. Do not tell EMIs to register now; they cannot. Tell them the deadline stands, that the service is due back in early January 2027, and that they should be ready to register the moment it opens. Check the AEOI collection page in early January before repeating any of this.",
   "used": []
  },
  {
@@ -23750,56 +23822,86 @@
  },
  {
   "id": "mandatory-payrolling-benefits-exception-globally-mobile",
-  "verified": "2026-12-04",
-  "recheck_after": "2026-12-19",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-01-19",
   "brands": [
    "bham",
    "en",
    "ola"
   ],
-  "title": "The globally mobile exception to mandatory payrolling, and the test that changed",
+  "title": "Exception from mandatory payrolling of benefits in kind for globally mobile employees",
   "official_page": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
   "figures": [
    {
-    "value": "At least 2 tax periods in a tax year",
-    "what": "the corrected eligibility test - guidance was corrected on 1 December 2026 to say globally mobile employees must be likely to receive benefits or expenses in at least 2 tax periods in a tax year",
-    "source": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-    "read": "2026-12-04"
-   },
-   {
     "value": "6 April 2027",
-    "what": "date mandatory payrolling of benefits in kind starts",
+    "what": "Date from which employers must report company cars and fuel, company vans and fuel, and medical insurance through payroll on the Full Payment Submission",
     "source": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-    "read": "2026-12-04"
+    "read": "2026-12-20"
    },
    {
-    "value": "Company cars and fuel, company vans and fuel, and medical insurance",
-    "what": "the only benefits that must be payrolled from 6 April 2027",
+    "value": "3 benefit categories mandated from 6 April 2027 (company cars and fuel; company vans and fuel; medical insurance)",
+    "what": "Scope of benefits that must be payrolled from the start of mandatory payrolling",
+    "source": "https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "6 April 2028",
+    "what": "Date from which all other benefits except loans and accommodation must be payrolled",
+    "source": "https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "at least 2 tax periods in a tax year",
+    "what": "First eligibility limb: the globally mobile employee is likely to receive benefits or expenses in at least 2 tax periods in a tax year (added by the 1 December 2026 correction)",
     "source": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-    "read": "2026-12-04"
+    "read": "2026-12-20"
+   },
+   {
+    "value": "6th of one calendar month to the 5th of the next (can also be quarterly)",
+    "what": "What a tax period ordinarily means for the 2-tax-period test",
+    "source": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
+    "read": "2026-12-20"
    },
    {
     "value": "5 April",
-    "what": "an exception can only end at the end of a tax year",
+    "what": "An exception can only end at the end of a tax year (on 5 April)",
     "source": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-    "read": "2026-12-04"
+    "read": "2026-12-20"
    },
    {
-    "value": "6th of one month to the 5th of the next",
-    "what": "what a tax period ordinarily means, though it can run quarterly",
+    "value": "28 days",
+    "what": "How long a part-completed online application can be saved before the employer must start again",
     "source": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
-    "read": "2026-12-04"
+    "read": "2026-12-20"
+   },
+   {
+    "value": "5 April 2027",
+    "what": "Date by which the Prepare page says employers need to apply for an exception; the interim manual's delivery timeline calls the same date a RECOMMENDED date for submitting globally mobile employee exception notifications and expressly says it is not a deadline. Two gov.uk pages conflict — treat 5 April 2027 as the practical target and do not describe it to clients as a hard statutory deadline.",
+    "source": "https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind and https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/timeline-of-delivery-and-future-updates",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "unlimited",
+    "what": "Number of employees that can be included on one application form (added individually or by uploading the spreadsheet template provided in the form)",
+    "source": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "early 2027",
+    "what": "When HMRC now expects to publish updated draft secondary legislation for mandatory payrolling (Annex 3 of the interim manual, change note dated 18 November 2026). No draft regulations had appeared as at 20 December 2026.",
+    "source": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/annex-3-draft-legislation",
+    "read": "2026-12-20"
    }
   ],
   "scope": {
-   "nation": "UK-wide",
-   "who": "employers with globally mobile employees - those who work or are likely to work both in and outside the UK, or in the UK while receiving benefits from an employer outside the UK, or outside the UK while receiving benefits from a UK employer. Eligibility needs BOTH limbs: likely to receive benefits or expenses in at least 2 tax periods in the year, AND the employer believes it will not have enough information to payroll them when the employee receives them",
-   "excluded": "employees who only have short-term business travel or remote working outside the UK, occasional overseas meetings, or other temporary travel arrangements are not usually eligible; an employee likely to receive benefits in only ONE tax period in the year does not meet the corrected test; exceptions cannot be backdated, so past periods are excluded; and the exception is all-or-nothing per employee, applying to all benefits in kind provided to that employee, so an employer cannot payroll some and put the rest on a P11D",
-   "from_when": "guidance corrected 1 December 2026; mandatory payrolling itself starts 6 April 2027",
-   "automatic": false,
-   "how_to_claim": "apply online using HMRC's form, linked from the guidance page, as soon as the employer becomes aware an employee is or is likely to be globally mobile. You need the business name and address, the PAYE reference, and for each employee their full name, National Insurance number or date of birth, payroll number if available, and the exception start date. Where an exception applies the benefits go on P11D and P11D(b) at year end instead"
+   "nation": "UK-wide. The obligation is a PAYE/RTI reporting obligation operated through HMRC for the whole United Kingdom (England, Scotland, Wales and Northern Ireland). Nothing in the guidance varies it by nation.",
+   "who": "Employers (and their agents) with globally mobile employees. A globally mobile employee is one who works, or is likely to work, either: both in and outside the UK; in the UK and receives benefits or expenses from their employer outside the UK; or outside the UK and receives benefits or expenses from their employer in the UK. An exception can be applied for only where BOTH limbs are met: (1) the employee is likely to receive benefits or expenses in at least 2 tax periods in a tax year, AND (2) the employer believes it will not have enough information to payroll those benefits or expenses when the employee receives them. Employees under an EP Appendix 5 arrangement can be the subject of an application.",
+   "excluded": "Employees who only have short-term business travel or remote working outside the UK; employees with only occasional overseas meetings; employees with only other temporary travel arrangements. Also excluded: any employer whose difficulty is a DELAY rather than a lack of information — specifically delays in getting invoices or supporting information where the actual or expected value of the benefit is already known, and delays caused by the employer's own internal processes (those employers must payroll using estimates and correct in later Full Payment Submissions within the same tax year). An employer who does have enough information when the benefit is provided cannot apply, even if the employee's residence position later changes mid-year. Employees covered by EP Appendix 4, 6 or 7A arrangements need no application (Appendix 4 employees are already outside scope because PAYE is not operated). Exceptions cannot be backdated, so benefits provided before the start date given on the form are not covered. An exception cannot be partial: it covers all benefits in kind provided to that employee, so an employer wanting to payroll some benefits and P11D others is excluded. Direct payment/direct collection schemes and National Insurance-only payrolls fall outside employer Class 1A liability and so are not served by this process.",
+   "from_when": "Guidance published 5 November 2026; corrected 1 December 2026; further updated 16 December 2026. The online notification service is open now. Mandatory payrolling itself begins 6 April 2027, and an exception takes effect from the start date given on the form, which must be on or after the date of submission.",
+   "automatic": "Not automatic — it must be claimed. The employer must apply to HMRC; the employee's benefits must continue to be payrolled until the exception's stated start date.",
+   "how_to_claim": "Apply online using HMRC's form 'Register or end a payrolling exception for globally mobile employees' at https://www.tax.service.gov.uk/submissions/new-form/register-or-end-a-payrolling-exception-for-globally-mobile-employees (linked as 'Apply now' from the guidance page). Sign-in is required; details can be created if the employer does not have them. Progress can be saved but the form must be submitted within 28 days or it must be started again. Employers supply business name and address and PAYE reference (format 123/AB456), plus for each employee: full name, National Insurance number (or date of birth if none), payroll or works number if available, exception start date (on or after the submission date) and end date if known. Any number of employees can go on one form, individually or via the spreadsheet template inside the form. HMRC emails an application reference; HMRC contacts the employer only if it cannot process the application. Submitted forms cannot be amended — a new form with the corrected details must be sent. The same form is used to end an exception."
   },
-  "notes": "The eligibility test CHANGED on 1 December 2026. Any employer who read the 5 November version and concluded a one-tax-period employee qualified now has the wrong answer, and applications cannot be backdated - that is the urgency. An exception changes only how and when benefits are reported, not the amount of tax or National Insurance due or how it is calculated, and existing PAYE arrangements for globally mobile employees are unaffected. Not the same as the voluntary payrolling regime that already exists, and only three benefit categories are mandated from April 2027. No nation differences. RECHECK PULLED FORWARD 18 December 2026 from 2027-03-01: HMRC said in Agent Update 150 (16 December 2026) that it expected to publish the draft regulations for mandatory payrolling 'before the new year'. Checked 18 December 2026 - https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind still shows Published 9 November 2026 with NO 'Last updated' line and no reference to draft regulations, so the regulations have not appeared with 13 days of the year left. Re-check in early January: if this entry asserts anywhere that draft regulations exist or are imminent, that must be corrected. | QUARANTINED 19 December 2026 - the condition in this entry is superseded and may be WRONG as banked. Verified at primary source on 2026-12-19 at https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits (published 5 November 2026, Last updated 16 December 2026). The page's own change log records a CORRECTION on 1 December 2026, whose notice begins 'Guidance has been corrected to say that...' and which adds the requirement that the employee is 'likely to receive benefits or expenses in at least 2 tax periods in a tax year'. An employee may qualify only where BOTH apply: that 2-tax-period condition, AND the employer believes it will not have enough information to payroll those benefits or expenses when the employee receives them. The page also states employees are not usually eligible where there is only short-term business travel, remote working outside the UK, occasional overseas meetings or other temporary travel arrangements, and that a tax period usually runs from the 6th of one month to the 5th of the next but can be quarterly. A FURTHER change on 16 December 2026 added a link to examples of whether an employer has enough information to payroll benefits, and a new section on delays in getting information - so even an entry already updated for the 1 December correction will not cover the newest material. REWRITE REQUIRED against the 16 December 2026 text before release.",
+  "notes": "From 6 April 2027 employers must payroll company cars and fuel, company vans and fuel, and medical insurance through the Full Payment Submission, with Income Tax and Class 1A National Insurance deducted in real time; all other benefits except loans and accommodation follow from 6 April 2028. Employers can apply to HMRC for an exception for eligible globally mobile employees, which lets those employees' benefits stay on P11D and P11D(b) at the end of the tax year.\n\nThe current eligibility test has TWO limbs and both must be met: the employee is likely to receive benefits or expenses in at least 2 tax periods in a tax year, AND the employer believes it will not have enough information to payroll those benefits or expenses when the employee receives them. The 2-tax-period limb was added by HMRC's correction of 1 December 2026 and is the point on which the earlier banked version was wrong. A tax period ordinarily runs from the 6th of one calendar month to the 5th of the next, but can also run quarterly. Employees who only travel for short-term business, work remotely outside the UK for short periods, attend occasional overseas meetings or have other temporary travel arrangements are not usually eligible.\n\nThe 16 December 2026 update added two things. First, a link from the eligibility test to worked examples in HMRC's interim manual (Common payrolling scenarios) showing what 'enough information' means. In the qualifying example, a UK employer sends an employee to Spain for a year; monthly accountancy advice varies in amount, is invoiced quarterly to the Spanish company and is not always passed on in time, so the employer reasonably believes it will lack enough information for at least 2 tax periods and can apply. In the non-qualifying example, a five-year assignment to South Africa where the employer does know the benefit details when provided: even when the employee unexpectedly becomes UK resident again mid-assignment, the employer still has enough information and cannot apply. Second, a new section on delays in getting information: an employer cannot apply because of delays in getting invoices or supporting information where it already knows the actual or expected value of a benefit, or because of delays caused by its own internal processes. Those employers must payroll using estimates and correct them in later Full Payment Submissions within the same tax year.\n\nAn exception changes only how and when benefits are reported. It does not change the amount of Income Tax or National Insurance due, or how it is calculated. It applies to all benefits in kind provided to that employee — an employer cannot payroll some and P11D others. It does not affect the operation of PAYE for globally mobile employees, including EP Appendix arrangements; existing PAYE obligations continue. Employees under EP Appendix 4, 6 or 7A arrangements need no application, Appendix 4 employees being already outside scope; Appendix 5 employees can be covered by an application. HMRC has said further guidance will follow on EP Appendix 8.\n\nTiming: apply as soon as the employer becomes aware an employee is or is likely to be globally mobile. Exceptions cannot be backdated and benefits must continue to be payrolled until the start date given on the form. Once started, an exception runs for the rest of that tax year and into following years unless an end date was given or HMRC is told it is ending; it can only end on 5 April. Benefits for the tax year containing the end date go on P11D and P11D(b), and payrolling resumes from the following 6 April. The Prepare page says employers need to apply by 5 April 2027; HMRC's own delivery timeline calls that a recommended date and expressly not a deadline — so treat it as the practical target and advise clients to apply well before it, not as a statutory cut-off.\n\nDraft regulations: as at 20 December 2026 HMRC has NOT published the updated draft secondary legislation. Annex 3 of the interim manual still lists only the November 2025 consultation drafts (Income Tax (PAYE) (Amendment) Regulations 2026 and 2027, and Social Security (Contributions) (Amendment) Regulations 2027) and states that updated draft legislation is expected in early 2027 — a change note dated 18 November 2026 records that the publication date was moved to early 2027. That supersedes the expectation reported in Agent Update 150 (16 December 2026) that drafts would appear before the new year. The updated drafts are expected to cover, among other things, provision for specified globally mobile employee benefits to remain outside mandatory payrolling pending further consideration of their long-term reporting treatment — so the statutory basis for this exception is still to be seen.",
   "used": []
  },
  {
@@ -28795,6 +28897,1055 @@
    "how_to_claim": "Nothing to claim - this is a tax charge, not an entitlement. The operator accounts for it on the online Landfill Tax Return for the accounting period containing the tax point, choosing either the disposal tax point, being the date of disposal, or the invoice date tax point."
   },
   "notes": "This is the clean nation story: a single UK-sounding tax that in fact stops at the Scottish and Welsh borders, with two separate devolved taxes behind them, while Northern Ireland is inside the HMRC regime - unusual, since Northern Ireland so often differs. THE NEWSWORTHY PART: the lower rate nearly doubles on 1 April 2027, from £8.65 to £14.60, a far bigger proportional jump than the standard rate's 4.6% rise. DO NOT describe the Scottish or Welsh rates from this page: Revenue Scotland and Welsh Revenue Authority figures were not verified and must not be inferred. Nation scope verified against Excise Notice LFT1 at https://www.gov.uk/government/publications/excise-notice-lft1-a-general-guide-to-landfill-tax/excise-notice-lft1-a-general-guide-to-landfill-tax, read 2026-12-19. Audience fit is narrow - waste, construction, skip hire and haulage clients - so it is deliberately NOT tagged ola.",
+  "used": []
+ },
+ {
+  "id": "household-energy-payment-100-england-january-2027",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-01-15",
+  "brands": [
+   "bham"
+  ],
+  "title": "£100 Household Energy Payment: council tax bands A to D in England, paid from 4 January 2027",
+  "official_page": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+  "figures": [
+   {
+    "value": "£100",
+    "what": "one-off Household Energy Payment, one payment per eligible household (not per person) even where residents are jointly liable for council tax",
+    "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "council tax bands A to D",
+    "what": "the eligible bands; eligibility is judged on the band of your sole or main residence on 4 January 2027",
+    "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "4 January 2027",
+    "what": "date payments start being made and the date band eligibility is fixed on",
+    "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1 March 2027",
+    "what": "if you have not given your council your bank details by this date, the council can instead put the £100 on your council tax account as a credit",
+    "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "around 20 million households / about 80% of households in England",
+    "what": "scale of the scheme",
+    "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "around 7 million households",
+    "what": "eligible households that do not pay council tax by direct debit and must supply bank details to be paid in cash",
+    "source": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£100 million",
+    "what": "separate Discretionary Fund given to councils for households not eligible for the core payment; councils asked to publish their scheme details by 12 February 2027",
+    "source": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "England only. The gov.uk factsheet carries an 'Applies to England' banner. Wales, Scotland and Northern Ireland are NOT covered: the factsheet says the devolved governments receive corresponding funding and the UK government is 'calling on' them to provide equivalent support — nothing is promised or dated for those nations. Northern Ireland has domestic rates, not council tax, so the band A-D test does not exist there.",
+   "who": "The person liable for council tax on a property in bands A to D in England that is their sole or main residence on 4 January 2027. Households that pay no council tax because of a discount or exemption still qualify if: they get a 100% discount under the council's local council tax support scheme; the property is exempt because all occupants are students; exempt because all occupants are assessed as having a severe mental impairment; exempt because all occupants are under 18; or the dwelling is an annexe occupied by a dependent relative. Service personnel in council-tax-exempt MOD accommodation get equivalent support funded by the Ministry of Defence. A new build that would otherwise have been eligible on 4 January 2027 qualifies if it is banded between 5 January 2027 and 31 May 2027.",
+   "excluded": "WHO DOES NOT GET IT: households in council tax bands E, F, G and H — no core payment at all. Anyone whose sole or main residence on 4 January 2027 is outside England (Wales, Scotland, Northern Ireland). Residents of a house in multiple occupation where the landlord is liable for the council tax — the factsheet states plainly that no one receives a payment for that property. Second homes and any property that is not the occupier's sole or main residence on 4 January 2027. Only one £100 per household, so a second jointly liable resident gets nothing extra. A successful council tax band challenge after 4 January 2027 does not create eligibility, even if the new band is backdated to 4 January or earlier.",
+   "from_when": "Payments made from 4 January 2027. Letters from local authorities went out in December 2026 to households with no council tax direct debit; the Chancellor's letter started landing from the week of 16 December 2026. All eligible band A-D households get a letter in January 2027.",
+   "automatic": "Mixed. Automatic for eligible households that pay council tax by direct debit — the council pays straight into the same bank account, referenced 'GOV ENERGY PAYMENT', with no action needed. NOT automatic as a cash payment for the roughly 7 million eligible households with no direct debit: they must give the council their bank details.",
+   "how_to_claim": "There is no application form and no claim to HMRC. If you pay council tax by direct debit, do nothing. If you do not, follow the instructions in the letter from your local authority (not from HMRC) to give your bank details securely to the council. If you do not want to give bank details, or miss 1 March 2027, you still get the £100 but as a credit on your council tax account, which reduces your bill or can be reclaimed from the council."
+  },
+  "notes": "Plain terms: the government is putting £100 towards energy costs through the council tax system, but it is NOT a discount on your energy bill and it is not paid by your energy supplier. Most people get cash in the bank; people without a council tax direct debit have to hand over bank details or it ends up as council tax credit instead. Commonly confused with three other things: (1) the £150 Warm Home Discount, which is a credit applied to your electricity bill by your supplier and is means-tested — you can get both; (2) Winter Fuel Payment, which is age-based and paid by DWP; (3) the Discretionary Fund, which is a separate £100 million pot councils run on their own criteria for people in bands E to H or otherwise outside the core scheme. Nation trap: this is an England-only scheme. Do not describe it as UK-wide. Wales, Scotland and Northern Ireland have no equivalent announced at the date of verification. Northern Ireland does not have council tax at all. Landlord-liable HMO tenants get nothing from the core scheme and should be pointed at their council's discretionary fund.",
+  "used": []
+ },
+ {
+  "id": "warm-home-discount-150-final-letters-helpline-26-february-2027",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-02-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "£150 Warm Home Discount 2026 to 2027: final letters issued, helpline deadline 26 February 2027",
+  "official_page": "https://www.gov.uk/the-warm-home-discount-scheme",
+  "figures": [
+   {
+    "value": "£150",
+    "what": "one-off discount off the electricity bill; the money is not paid to the customer",
+    "source": "https://www.gov.uk/the-warm-home-discount-scheme",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "23 August 2026",
+    "what": "the qualifying date — all the eligibility conditions had to apply on that day, in England, Wales and Scotland alike",
+    "source": "https://www.gov.uk/the-warm-home-discount-scheme/print",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "26 February 2027",
+    "what": "deadline to phone the Warm Home Discount helpline if your letter says you must confirm details before you can get the discount",
+    "source": "https://www.gov.uk/the-warm-home-discount-scheme/print",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "31 March 2027",
+    "what": "date by which the supplier must have applied the discount to the bill of an automatically eligible customer",
+    "source": "https://www.gov.uk/the-warm-home-discount-scheme/print",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "early January 2027",
+    "what": "if no letter has arrived by then, contact the Warm Home Discount Scheme",
+    "source": "https://www.gov.uk/the-warm-home-discount-scheme/print",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "over 140,000 households",
+    "what": "size of the final batch of confirmation letters, sent from the week of 14 December 2026 through to January 2027",
+    "source": "https://www.gov.uk/government/news/thousands-to-receive-confirmation-of-150-warm-home-discount",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "around 345,000 Scottish households",
+    "what": "number in Scotland expected to benefit, most receiving it automatically for the first time",
+    "source": "https://www.gov.uk/government/news/thousands-to-receive-confirmation-of-150-warm-home-discount",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain only — England, Wales and Scotland. The gov.uk guide states outright: 'The Warm Home Discount scheme is not available in Northern Ireland', and points Northern Ireland households to the Affordable Warmth scheme instead. England and Wales share one set of rules; Scotland has its own, narrower automatic 'core group' plus a 'broader group' you must apply for.",
+   "who": "England and Wales: you may be eligible if, on 23 August 2026, all of these applied — your energy supplier is part of the scheme, you or your partner got a qualifying means-tested benefit (Universal Credit, Housing Benefit, income-related Employment and Support Allowance, or Pension Credit), and your name or your partner's name was on the electricity bill. This is the 'core group'. Scotland: the same three conditions on 23 August 2026, but automatic only for a narrower core group — Pension Credit; an extra amount of Universal Credit for a disability or health condition in you or your child; a disability or pensioner premium of income-related ESA; a disability or pensioner premium plus a Support for Mortgage Interest loan; or responsibility for a child under 5 living with you combined with being unemployed on Universal Credit, income-related ESA, or a Support for Mortgage Interest loan. Prepayment and pay-as-you-go electricity meter customers do qualify and are usually given a voucher to top up the meter.",
+   "excluded": "WHO DOES NOT GET IT: anyone in Northern Ireland — the scheme does not operate there at all. Anyone whose electricity supplier is not part of the scheme, however low their income. Anyone whose name, or their partner's name, was not on the electricity bill on 23 August 2026. Anyone who did not hold a qualifying means-tested benefit on 23 August 2026 — qualifying later in the winter does not count. In Scotland, people on a means-tested benefit who fall outside the narrower automatic core group get nothing automatically and must apply to their supplier for the broader group, where the supplier can set extra criteria and funding is limited. Anyone told in their letter to ring the helpline who does not ring by 26 February 2027. Park (mobile) home residents are not covered by the standard route and must use the separate Park Homes Warm Home Discount application. The £150 is a credit on the electricity bill, so it is not paid out in cash.",
+   "from_when": "Winter 2026 to 2027 scheme year. Letters issued from late October 2026 to early January 2027; the final batch of over 140,000 began landing in the week of 14 December 2026 and continues into January 2027. Discounts applied to bills by 31 March 2027.",
+   "automatic": "Mostly automatic, but not always. In England and Wales core group members get it automatically and their letter says so. In Scotland the automatic core group is narrower and everyone else must claim. Anyone whose letter asks for more information must act.",
+   "how_to_claim": "Do nothing if your letter confirms you are eligible — your electricity supplier applies the £150 by 31 March 2027. If your letter says more information is needed, phone the Warm Home Discount helpline by 26 February 2027. If no letter has arrived by early January 2027, contact the Warm Home Discount Scheme. In Scotland, if you are not in the automatic core group, apply directly to your electricity supplier (the broader group). Park home residents apply through the Park Homes Warm Home Discount. If unsure of eligibility, contact your energy supplier."
+  },
+  "notes": "Plain terms: £150 knocked off the electricity bill, not paid into a bank account, and applied by the supplier rather than by government. Two deadlines matter — ring the helpline by 26 February 2027 if the letter asks you to, and chase a missing letter after early January 2027. Nation trap: it is Great Britain only, NOT UK-wide. Northern Ireland households have the Affordable Warmth scheme instead, which is a different scheme with different rules. Scotland is also different from England and Wales: fewer people get it automatically, and the rest must apply to their supplier before the money runs out. Commonly confused with: the £100 Household Energy Payment (England-only, council tax bands A to D, paid in cash in January 2027 — you can receive both); Winter Fuel Payment and Cold Weather Payment, which the gov.uk guide confirms are unaffected by the Warm Home Discount; and the Affordable Warmth scheme in Northern Ireland. Also note the discount can be applied to the gas bill instead if the same supplier provides both gas and electricity — ask the supplier.",
+  "used": []
+ },
+ {
+  "id": "cbam-record-keeping-starts-1-january-2027-500-penalty",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-03-31",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "UK Carbon Border Adjustment Mechanism: importers must keep records from 1 January 2027 or face a £500 penalty",
+  "official_page": "https://www.gov.uk/guidance/keeping-records-for-carbon-border-adjustment-mechanism-cbam",
+  "figures": [
+   {
+    "value": "£500",
+    "what": "fixed penalty HMRC may charge for failing to keep the required CBAM records; separate penalties may apply for not providing information or documents when HMRC asks",
+    "source": "https://www.gov.uk/guidance/keeping-records-for-carbon-border-adjustment-mechanism-cbam",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "6 years",
+    "what": "how long CBAM records must be kept, in written or electronic form, from the later of the date they were created or the end of the accounting period they relate to",
+    "source": "https://www.gov.uk/guidance/keeping-records-for-carbon-border-adjustment-mechanism-cbam",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1 January 2027",
+    "what": "date CBAM comes into effect and the date from which anyone importing CBAM goods into the UK must keep records",
+    "source": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£50,000 or more in a rolling 12 months",
+    "what": "registration threshold — from 1 January 2027, on the first day of each month check whether you imported £50,000 or more of CBAM goods in the previous 12 months; if so you may be liable to register from the date you crossed it",
+    "source": "https://www.gov.uk/guidance/work-out-the-date-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£50,000 or more in the next 30 days",
+    "what": "forward-looking test: you must register if, on or after 1 January 2027, you expect to import CBAM goods worth £50,000 or more within the next 30 days",
+    "source": "https://www.gov.uk/guidance/work-out-the-date-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1 January 2028",
+    "what": "date CBAM registration opens",
+    "source": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Q1 2027 rates per tonne CO2e: iron and steel £10.33, aluminium £10.43, cement £9.36, fertiliser £1.55, hydrogen £9.85",
+    "what": "CBAM rates for imports between 1 January and 31 March 2027; rates change quarterly to track the UK Emissions Trading Scheme carbon price",
+    "source": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom. The guidance is written as goods 'imported into the UK' and carries no 'Applies to' restriction banner on gov.uk, so it is not limited to one nation. Important: the exemption that matters is based on where the goods ORIGINATE, not which UK nation they arrive in, and HMRC's guidance sets out no separate Northern Ireland carve-out.",
+   "who": "Any business or person who imports goods into the UK that fall within the CBAM sectors — aluminium, cement, fertiliser, hydrogen, and iron and steel. The record-keeping duty bites on everyone importing those goods from 1 January 2027, regardless of value and regardless of whether they ever have to register. The separate duty to register applies once the £50,000 threshold is met, with registration opening 1 January 2028. Scope is set by commodity code, so check the published list of in-scope goods rather than guessing from the product name.",
+   "excluded": "WHO DOES NOT GET IT / WHO IS OUT OF SCOPE: goods outside the five sectors (aluminium, cement, fertiliser, hydrogen, iron and steel) are not CBAM goods at all. Within those sectors, HMRC's record-keeping guidance lists goods that can be exempt — goods for private use; goods of UK origin; goods that ORIGINATED in the EU, European Economic Area or Switzerland before being moved to the UK; and goods on which Returned Goods Relief is claimed. Critical trap: goods merely MOVED THROUGH the EU, EEA or Switzerland on their way to the UK are NOT exempt — the test is origin, not route. Exempt goods still require records to evidence their origin, and per Agent Update 150 they do not count towards the £50,000 registration threshold. Importers who stay under £50,000 on both the rolling 12-month and the 30-day forward test do not have to register, but are still caught by the £500 record-keeping penalty if they keep no records.",
+   "from_when": "CBAM comes into effect 1 January 2027. Record-keeping obligation starts 1 January 2027. Threshold monitoring starts 1 January 2027, checked on the first day of each month. Registration opens 1 January 2028.",
+   "automatic": "Neither. The record-keeping duty is automatic and unavoidable — it applies by law from 1 January 2027 with nothing to opt into. Registration is not automatic: the importer must monitor the threshold and register themselves when it is crossed.",
+   "how_to_claim": "Nothing to claim. Actions: identify whether any imported goods sit in the five CBAM sectors by commodity code; start keeping goods, import, weight, emissions, relief and exemption records from 1 January 2027 and hold them for 6 years; on the first day of every month from 1 January 2027 check rolling 12-month import value against £50,000, and also watch the 30-day forward test; register with HMRC when registration opens on 1 January 2028 if liable. Ask suppliers now for embodied emissions data, because default values apply where actual data is not held."
+  },
+  "notes": "Plain terms: from 1 January 2027 any UK importer of aluminium, cement, fertiliser, hydrogen or iron and steel has to keep CBAM records, even if they are far too small to ever pay the tax. The £500 penalty is for not keeping records — it is not the tax itself. The tax is charged on embodied emissions at a quarterly rate, which for the first quarter of 2027 sits between £1.55 and £10.43 per tonne of CO2e depending on sector. Two separate tests to get right: records start 1 January 2027 for everyone in scope; registration is a £50,000 rolling-12-month or 30-day-forward test and registration only opens 1 January 2028. The biggest trap for clients is the origin rule — EU, EEA and Swiss ORIGIN goods are exempt and do not count towards £50,000, but goods that only transited the EU, EEA or Switzerland are fully in scope. Exempt goods still need records to prove origin. Commonly confused with the EU's own CBAM, which is a different scheme with different dates, thresholds and reporting, and with the UK Emissions Trading Scheme, which the UK CBAM rate merely tracks. These figures were last confirmed against the CBAM record-keeping page (updated 15 December 2026), the CBAM collection (updated 15 December 2026) and the rates page (updated 17 December 2026); rates must be re-read each quarter.",
+  "used": []
+ },
+ {
+  "id": "plastic-packaging-tax-rate-236-56-april-2027",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-04-30",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "Plastic Packaging Tax rises to £236.56 per tonne from 1 April 2027",
+  "official_page": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax",
+  "figures": [
+   {
+    "value": "£236.56 per tonne",
+    "what": "Plastic Packaging Tax rate from 1 April 2027 (confirmed on gov.uk 15 December 2026)",
+    "source": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£228.82 per tonne",
+    "what": "the rate it replaces, which applies from 1 April 2026 to 31 March 2027",
+    "source": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£7.74 per tonne",
+    "what": "the increase — £236.56 less £228.82",
+    "source": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "10 tonnes",
+    "what": "registration threshold — you must register if you expect to import into or manufacture in the UK 10 tonnes or more of finished plastic packaging components in the next 30 days, or have done so in the last 12 months",
+    "source": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "less than 30% recycled plastic",
+    "what": "the test for the tax being payable — you pay on plastic packaging components containing less than 30% recycled plastic",
+    "source": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom. The guidance is framed as importing into the UK or manufacturing in the UK and carries no 'Applies to' nation banner on gov.uk, so it is not devolved and applies in England, Wales, Scotland and Northern Ireland alike.",
+   "who": "Businesses that manufacture finished plastic packaging components in the UK, or import finished plastic packaging components into the UK, at 10 tonnes or more over a 12-month period or expected in the next 30 days. The tax is charged on those components that contain less than 30% recycled plastic.",
+   "excluded": "WHO DOES NOT PAY IT: businesses that manufacture or import less than 10 tonnes of finished plastic packaging components in a 12-month period and do not expect to hit 10 tonnes in the next 30 days — they do not have to register and do not pay. Packaging components containing 30% or more recycled plastic are not charged the tax, although they still count towards the 10-tonne registration threshold, so a business can be required to register and file while owing nothing. Components that are not 'finished' and have not been substantially modified are outside the charge. Anyone whose plastic items are not packaging components at all is out of scope. Note the separate point in the guidance that recycled plastic may only be used in packaging where other regulations and food safety standards allow it, which limits how far food-contact packaging can be taken above 30%.",
+   "from_when": "The new £236.56 per tonne rate applies from 1 April 2027. The £228.82 rate applies up to and including 31 March 2027. Registration thresholds are unchanged.",
+   "automatic": "Not automatic. A business must assess its own tonnage and register with HMRC itself; HMRC does not register anyone automatically and the rate change does not trigger any letter.",
+   "how_to_claim": "Nothing to claim — this is a tax to pay, not a relief. Actions: check which of your packaging is subject to the tax and whether your components count as finished or substantially modified; keep running totals of tonnage over 12 months and watch the 30-day forward test; register with HMRC when you cross 10 tonnes; and if you are already registered, update pricing, quotes and any customer recharges for the new £236.56 rate on components imported or finished on or after 1 April 2027. Getting documented recycled content to 30% or above removes the charge on those components."
+  },
+  "notes": "Plain terms: the per-tonne charge on plastic packaging with under 30% recycled content goes up by £7.74 to £236.56 from 1 April 2027. The rate was confirmed on gov.uk on 15 December 2026. Two things get mixed up constantly: the 10-tonne REGISTRATION test counts all finished plastic packaging components regardless of recycled content, while the CHARGE only falls on components under 30% recycled content. That is why a registered business can file nil returns. Also commonly confused with Extended Producer Responsibility packaging fees and with the packaging waste recycling obligations — those are separate schemes with their own thresholds and are not this tax. UK-wide, including Northern Ireland; there is no devolved variation. Clients who recharge the tax to customers, or who quote long-term supply prices, need to reprice contracts straddling 1 April 2027.",
+  "used": []
+ },
+ {
+  "id": "vat-709-3-reduced-value-rule-28-days-worked-examples",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-06-30",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "VAT Notice 709/3: new worked examples for the 28-day reduced value rule on long hotel and boarding house stays",
+  "official_page": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+  "figures": [
+   {
+    "value": "28 consecutive days",
+    "what": "a guest must stay more than 28 consecutive days in the same establishment before the reduced value rule applies; VAT is charged in full on the first 28 days",
+    "source": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "the 29th day",
+    "what": "the day from which you charge VAT only on the part of the payment that is not for the sleeping accommodation",
+    "source": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "at least 20%",
+    "what": "after deducting meals, drinks and other services from an inclusive charge, at least 20% of the remainder must be treated as being for facilities and taxed; if the true value of the facilities is higher, you must use the true amount",
+    "source": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£120 daily charge becomes £10.40 daily VAT",
+    "what": "HMRC's own worked example in the new section 8, where £48 of a £120 VAT-inclusive daily charge is the tax-inclusive charge for meals: £8 VAT on the meals plus £2.40 VAT on the facilities element",
+    "source": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "one-sixth",
+    "what": "the VAT fraction used in the worked example to strip VAT out of a 20% VAT-inclusive figure",
+    "source": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom. VAT Notice 709/3 is a UK VAT notice and carries no nation restriction banner on gov.uk; VAT is reserved, so the rule is identical in England, Wales, Scotland and Northern Ireland.",
+   "who": "VAT-registered businesses providing accommodation in a hotel, inn, boarding house or similar establishment where an individual guest stays for a continuous period of more than 28 days. It also applies where the booking is made by someone other than the occupant but the individual's own stay exceeds 28 days — the notice gives the example of accommodation for homeless people supplied to a local authority, where the reduced value applies from the 29th day of each individual's stay. A guest's departure does not break the stay if they are a long-term resident away for an occasional weekend or holiday, a student away during the vacation who returns to the same accommodation, or someone paying a retaining fee; the time away is ignored. It does not matter whether the guest returns to the same room.",
+   "excluded": "WHO DOES NOT GET IT: holiday accommodation — the notice says outright in paragraph 5.8 that there is NO reduced value rule for holiday accommodation. Tents and pitches for tents — paragraph 6.1 says there is no reduced value rule for them either. Bookings by companies where the accommodation is used by a succession of short-term occupants each staying less than 29 days, with HMRC's example being airline block bookings for crew stopovers. Guests whose stay is not continuous: someone staying three weeks every month is charged VAT in full every time, and someone who stays five weeks, leaves for a week and returns for five more weeks gets the reduced value only in the fifth week of each separate stay. The first 28 days of any qualifying stay are always charged VAT in full. And the relief never covers the whole charge — meals, drinks and other services stay fully taxable, and at least 20% of the remaining accommodation charge must still be taxed as facilities.",
+   "from_when": "The reduced value rule itself is long-standing. What changed on 17 December 2026 is that HMRC added a new section 8 to VAT Notice 709/3 setting out worked examples of how to calculate the reduced VAT value. This followed an update on 27 October 2026 removing the old temporary-reduced-rate calculation material.",
+   "automatic": "Must be applied by the supplier. There is no claim to HMRC and no approval to obtain: the business applies the reduced value in its own VAT accounting from the 29th day. It is not exemption — the supply stays taxable and the normal input tax recovery rules continue to apply.",
+   "how_to_claim": "Nothing to claim from HMRC. Establish that the establishment is a hotel, inn, boarding house or similar and not holiday accommodation; track each individual guest's continuous stay; from the 29th day apportion any inclusive charge reasonably, charge VAT in full on meals, drinks and other services, and treat at least 20% of the remaining accommodation charge as taxable facilities (more if their true value is higher). Follow the arithmetic in the new section 8. Keep evidence of the length and continuity of each stay."
+  },
+  "notes": "Plain terms: if a guest stays more than 28 days straight in a hotel, inn, B&B or boarding house, from day 29 you stop charging VAT on the sleeping accommodation itself but keep charging it on meals and services plus at least a fifth of the remaining accommodation charge. HMRC has just published worked examples showing the arithmetic, which is the practical change for anyone with long-stay guests, contractor lets or local-authority placements. The relief is NOT exemption — the supply stays taxable, so input tax recovery is unaffected. Watch the three hard exclusions: holiday accommodation, tents and pitches, and company block bookings cycling short-stay occupants. The continuity rule catches people out: a guest who comes and goes resets the 28-day clock unless they are a long-term resident away briefly, a student away for the vacation returning to the same accommodation, or paying a retaining fee. Separately, paragraph 5.6 deals with off-season letting of holiday accommodation, which is a different relief — exempt if let as residential accommodation for more than 28 days in an area with clearly seasonal holiday trade, and there the whole let including the first 28 days is exempt. Do not confuse that with the reduced value rule. UK-wide; VAT is not devolved.",
+  "used": []
+ },
+ {
+  "id": "vat-742a-option-to-tax-notify-online-print-summary-december-2026",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-06-30",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "Option to tax: VAT1614 forms now go online and the printed summary page is your only proof",
+  "official_page": "https://www.gov.uk/guidance/opting-to-tax-land-and-buildings-notice-742a",
+  "figures": [
+   {
+    "value": "30 days",
+    "what": "you must normally notify HMRC of your option to tax within 30 days of your decision for it to be valid; a belated notification can be accepted only if HMRC is satisfied the decision was made at the relevant time",
+    "source": "https://www.gov.uk/guidance/opting-to-tax-land-and-buildings-notice-742a",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "6 years minimum",
+    "what": "how long you must keep your correspondence and the record of your decision to opt to tax; the notice says you should keep them longer",
+    "source": "https://www.gov.uk/guidance/opting-to-tax-land-and-buildings-notice-742a",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "20 years",
+    "what": "an option to tax cannot normally be revoked until at least 20 years have passed",
+    "source": "https://www.gov.uk/guidance/opting-to-tax-land-and-buildings-notice-742a",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "30 days",
+    "what": "also the deadline to notify a real estate election after making it, and the period HMRC can require a list of all properties held",
+    "source": "https://www.gov.uk/guidance/opting-to-tax-land-and-buildings-notice-742a",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom. VAT Notice 742A is a UK VAT notice with no nation restriction banner on gov.uk. VAT is reserved, so the option to tax rules are the same in England, Wales, Scotland and Northern Ireland, even though the underlying property law differs between them.",
+   "who": "Anyone opting to tax land or buildings for VAT, and anyone notifying an exclusion of a new building, a disapplication, or a real estate election. The notification must be made by an authorised signatory. From the 14 December 2026 update, the relevant VAT1614 forms should now be completed online, and the summary page produced on submission is what HMRC recommends you print and keep as proof.",
+   "excluded": "WHO DOES NOT GET IT: no acknowledgement letter — HMRC no longer issues letters of acknowledgement for a VAT1614A notification, so there is no HMRC confirmation document to rely on, and the notice states HMRC will only contact you if it needs more information. If you submit online and do not print the summary page, you have no proof of submission. If you email the Option to Tax Unit you get only an automated response showing the date received, and you must keep that instead. If you POST the form you get NO acknowledgement at all and must rely on proof of postage. The online route is not available to everyone: if you cannot complete the form online you must email it or request a paper form. An option to tax notified more than 30 days after the decision is not automatically valid. An option to tax normally cannot be revoked for 20 years. Cancelling your VAT registration does NOT cancel an existing option to tax. Members of a VAT group are generally bound by another member's option as a 'relevant associate' and must normally keep charging VAT on supplies of the opted property even after leaving the group. The notice also warns that a VAT registration application can be refused if you do not provide evidence of intention to make taxable supplies, such as a VAT1614 form.",
+   "from_when": "The notice was updated on 14 December 2026. The change note states that section 4 now advises the relevant VAT1614 forms should be completed online, that no acknowledgement letter will be issued, and that the summary page should be printed as proof; and that section 6 now clarifies that you may need to register for VAT once the total value of taxable supplies including those from opted land or property exceeds the VAT registration threshold.",
+   "automatic": "Nothing is automatic. An option to tax must be decided and then actively notified to HMRC by the authorised signatory within 30 days, and the proof of that notification must be saved by the taxpayer.",
+   "how_to_claim": "Complete the relevant VAT1614 form online at gov.uk and PRINT the summary page immediately — that is your proof. If you cannot use the online form, email the notification to the Option to Tax National Unit mailbox named on VAT Notice 742A with a subject line giving the property address including postcode and the effective date, and keep the automated reply showing the date received; or request a paper form and keep proof of postage. Notify within 30 days of the decision. Keep the records for at least 6 years. Begin charging VAT from the effective date of the option — the notice confirms the option has legal effect even though HMRC does not acknowledge receipt."
+  },
+  "notes": "Plain terms: HMRC has moved option-to-tax notifications online and the printed summary page is now the proof of submission. There is no acknowledgement letter and no confirmation in the post, so if the client does not save that summary page there is nothing to show a buyer, lender or solicitor years later. This is the practical risk on every property sale: conveyancers routinely ask for evidence of the option, and with no HMRC letter the burden sits entirely on the client's own records. Section 6 was also updated to spell out that taxable supplies from opted land or property count towards the VAT registration threshold, so a landlord who opts to tax can be dragged into VAT registration. Three figures to hold on to: notify within 30 days of the decision, keep the records at least 6 years, and the option normally cannot be revoked for 20 years. Commonly confused with: exemption (opting to tax makes an otherwise exempt supply taxable, it is not a relief); the separate disapplication rules; and the belief that cancelling VAT registration removes the option — the notice says it does not, and output tax must be accounted for where an opted property remains an asset on hand at deregistration. VAT group members should be warned about the relevant associate rule, which binds them to another member's option even after they leave the group. UK-wide; VAT is not devolved.",
+  "used": []
+ },
+ {
+  "id": "power-cut-compensation-guaranteed-standards-2026",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-04-01",
+  "brands": [
+   "bham",
+   "ola"
+  ],
+  "title": "Power cut compensation: £100 a home, £195 a business, paid automatically by the network operator",
+  "official_page": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+  "figures": [
+   {
+    "value": "£100",
+    "what": "paid to a HOME if fewer than 5,000 properties are off for more than 12 hours, or 5,000+ properties are off for more than 24 hours",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£195",
+    "what": "the same payment where the premises is a BUSINESS rather than a home",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£45",
+    "what": "extra, for every further 12-hour period without electricity (normal weather)",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£400",
+    "what": "maximum payable where the power cut affects 5,000 or more properties",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£90 + £45 per 6 hours",
+    "what": "severe weather: £90 for the first 24 hours in a storm category 1, or the first 48 hours in a storm category 2, then £45 for every 6 hours after. Applies to homes and businesses",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£2,235",
+    "what": "maximum claimable in severe weather, both storm categories",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£100",
+    "what": "extra, if your power went off more than 4 times between 1 April and 31 March, each cut lasting at least 3 hours. This one MUST be claimed",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£40",
+    "what": "extra your network operator may owe if it missed the automatic payment and you had to chase it",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£50 home / £120 business",
+    "what": "gas supply cut off (planned); unplanned gas cuts add £70 for every further 24 hours; £40 extra if the gas network operator gave less than 7 working days' notice of planned work",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "12 / 24 / 48 hours",
+    "what": "the deadline the network operator has to restore supply: 12 hours outside severe weather, 24 hours in storm category 1, 48 hours in storm category 2",
+    "source": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "England, Scotland and Wales. Ofgem states these rules 'cover England, Scotland and Wales'. Northern Ireland is NOT covered by Ofgem's Guaranteed Standards - NI electricity is regulated by the Utility Regulator, and this entry must not be written as UK-wide.",
+   "who": "Any household or business premises in Great Britain whose electricity or gas was cut off by the local network operator's wires, cables, pipes or equipment - faults, storm damage, or planned work. It does not depend on who you buy your energy from; the money comes from the distribution network operator, not the supplier.",
+   "excluded": "No payment for: blackouts caused by a national power shortage; damage to your electrical equipment or appliances; a low supply after a power cut. Also excluded: Northern Ireland premises (different regulator); and being on the Priority Services Register gets you extra practical help (for example battery packs) but NO extra payment. Payment levels also depend on whether the operator was at fault and whether the cut was planned, so a cut that was not the operator's fault may pay nothing.",
+   "from_when": "Standing scheme. The amounts are the Guaranteed Standards of Performance figures in force now - Ofgem reviews and uprates them each year for inflation, with adjustments published for 2026.",
+   "automatic": "MOSTLY AUTOMATIC. The main interruption payment is paid automatically by the network operator - Ofgem says 'You do not need to make a claim'. Two things are NOT automatic: the £100 for more than 4 power cuts in a year must be claimed, and the operator will decide whether you get it; and an automatic payment that never arrives has to be chased.",
+   "how_to_claim": "Report the cut to your local electricity network operator's website or call 105 free. Find the electricity operator on the Energy Networks Association site, the gas operator on the Meter Point Administration Service site. Payment comes by cheque, cash or bank transfer, or as credit on your energy account or prepayment meter. If several months pass with no payment, contact the network operator directly and ask for the missed-payment £40 too. For the 4-cuts-in-a-year £100, claim with the network operator."
+  },
+  "notes": "This is the single best winter subject in the bank: it is the money people lose after a December or January storm and never ask for. Commonly confused with three other things. (1) It is NOT your energy supplier's compensation - it is the DISTRIBUTION NETWORK OPERATOR's, a company most people have never heard of, and it is the same operator whoever you buy energy from. (2) It is NOT the Ofgem price cap or any cost-of-living payment. (3) Ofgem's storm categories 1 and 2 are NOT the Met Office's named-storm categories - Ofgem bases them on how many faults the weather caused on the high-voltage network in a day (8 to 13 times normal = category 1, 13+ times normal = category 2), so a storm with a name is not automatically a 'severe weather' power cut. Businesses get a higher flat payment than homes (£195 v £100) outside severe weather, but in severe weather homes and businesses are paid the same. Do not promise a payment for a specific outage: the amount turns on property count, duration, planning and fault.",
+  "used": []
+ },
+ {
+  "id": "employment-allowance-10500-2026-27",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "en",
+   "bham",
+   "ola"
+  ],
+  "title": "Employment Allowance: £10,500 off an employer's National Insurance bill, but not for a one-director company",
+  "official_page": "https://www.gov.uk/claim-employment-allowance",
+  "figures": [
+   {
+    "value": "£10,500",
+    "what": "the maximum reduction in an eligible employer's annual employers' Class 1 National Insurance liability",
+    "source": "https://www.gov.uk/claim-employment-allowance",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "4 tax years",
+    "what": "how far back an unclaimed allowance can be claimed - back to the 2021 to 2022 tax year",
+    "source": "https://www.gov.uk/claim-employment-allowance/eligibility",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£5,000",
+    "what": "the allowance for each year between 6 April 2022 and 5 April 2025, which is what a backdated claim for those years is worth (£10,500 for 6 April 2025 to 5 April 2026)",
+    "source": "https://www.gov.uk/claim-employment-allowance/eligibility",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "no limit",
+    "what": "there is no longer a cap on the employer's own NIC liability: from April 2025 employers paying more than £100,000 in Class 1 NIC liabilities can claim. The £100,000 previous-year test still applies to claims for 2024 to 2025 and earlier",
+    "source": "https://www.gov.uk/claim-employment-allowance/eligibility",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide. It is an HMRC payroll allowance set against employers' Class 1 National Insurance, so it works the same in England, Scotland, Wales and Northern Ireland. One NI-specific wrinkle: de minimis state aid limits are likely to apply if the business is located in Northern Ireland AND makes or sells goods or wholesale electricity.",
+   "who": "A business or public body that does less than half its work in the public sector, a charity (including community amateur sports clubs), or someone who employs a care or support worker. It must have employers' Class 1 NIC to set the allowance against.",
+   "excluded": "NOT a one-director company where that director is the only employee liable for secondary Class 1 National Insurance - the single most common reason a small limited company cannot claim. Also excluded: public bodies, and businesses doing more than half their work in the public sector (local councils, NHS services), unless they are a charity. Certain employees cannot be counted in the claim at all: anyone caught by IR35 off-payroll working rules, and anyone employed for personal, household or domestic work such as a nanny or gardener, unless they are a care or support worker. Only ONE company in a group of connected companies may claim; only ONE payroll may claim where an employer has more than one PAYE reference. A business over its de minimis state aid limit (20,000 euros agriculture, 30,000 euros fisheries and aquaculture, 100,000 euros road freight, 200,000 euros industrial/other, over 3 years) cannot claim.",
+   "from_when": "£10,500 applies for the current tax year and applied from 6 April 2025. Each tax year must be claimed separately - the claim does NOT roll over.",
+   "automatic": "MUST BE CLAIMED, every single tax year. HMRC does not apply it for you and does not carry last year's claim forward.",
+   "how_to_claim": "Put 'Yes' in the Employment Allowance indicator field on the next Employer Payment Summary (EPS) sent to HMRC from your payroll software, or via HMRC's Basic PAYE Tools. Claim as early in the year as possible. If claimed late and the allowance is unused, ask HMRC to set it against other tax or NIC owed (including VAT and Corporation Tax) or to refund it after the year end. You can check how much allowance you have used in your HMRC online account."
+  },
+  "notes": "The cleanest small-business subject in this batch, and the exclusion is the story: a director-only limited company with no second employee on the secondary threshold cannot claim, which catches a very large number of one-person contractor companies. The second story is the four-year backdating window - an employer who never ticked the box can go back to 2021 to 2022, at £5,000 a year for 2022-23 to 2024-25 and £10,500 for 2025-26. Commonly confused with: the Employment Allowance is NOT a cash grant and NOT a reduction in employees' National Insurance - it only reduces the EMPLOYER's secondary Class 1 NIC, and you cannot get a refund of the gap between your actual liability and the full £10,500. Not to be confused with the separate £100,000 liability cap, which was removed for 2025-26 onwards but still governs claims for 2024-25 and earlier.",
+  "used": []
+ },
+ {
+  "id": "small-business-rate-relief-england-2026-27",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-03-01",
+  "brands": [
+   "bham"
+  ],
+  "title": "Small business rate relief: no business rates at all under £12,000 rateable value - England only, and you have to ask the council",
+  "official_page": "https://www.gov.uk/apply-for-business-rate-relief/small-business-rate-relief",
+  "figures": [
+   {
+    "value": "£12,000",
+    "what": "rateable value at or below which you pay NO business rates, if it is the only property you use",
+    "source": "https://www.gov.uk/apply-for-business-rate-relief/small-business-rate-relief",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£12,001 to £15,000",
+    "what": "the taper band - relief falls gradually from 100% to 0%. At £13,500 you get 50% off; at £14,000 you get 33% off",
+    "source": "https://www.gov.uk/apply-for-business-rate-relief/small-business-rate-relief",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£15,000",
+    "what": "rateable value at or above which small business rate relief is not available at all",
+    "source": "https://www.gov.uk/apply-for-business-rate-relief/small-business-rate-relief",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "43.2p v 48p",
+    "what": "the small business multiplier against the standard multiplier, 1 April 2026 to 31 March 2027. Any property under £51,000 rateable value is billed on the small business multiplier even with no relief",
+    "source": "https://www.gov.uk/apply-for-business-rate-relief/small-business-rate-relief",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "36 months",
+    "what": "how long you keep relief on your main property after taking a second property, if you took it on or after 27 November 2025 (12 months if before that date)",
+    "source": "https://www.gov.uk/apply-for-business-rate-relief/small-business-rate-relief",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£2,899 / £20,000",
+    "what": "the continuing multi-property test: no other property above £2,899 rateable value, and all your properties together under £20,000 (£28,000 in London)",
+    "source": "https://www.gov.uk/apply-for-business-rate-relief/small-business-rate-relief",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "ENGLAND ONLY. GOV.UK states 'Some businesses in England are eligible' and that the rules are different in Scotland, Wales and Northern Ireland. Northern Ireland does not have the same system at all. Do not write this as UK-wide.",
+   "who": "A business occupying property in England with a rateable value under £15,000 that uses only one property - and, in some cases, a business using more than one property that meets the continuing tests.",
+   "excluded": "NOT available at a rateable value of £15,000 or more. NOT available at the same time as charitable rate relief - the council decides which one you get. A business that takes a second property keeps relief on its main property for only 12 months (second property taken before 27 November 2025) or 36 months (on or after that date), and after that keeps it only if no other property is above £2,899 rateable value and the total of all properties is under £20,000 (£28,000 in London). The multipliers may be different in the City of London. Relief can also fall away or shrink if the rateable value rises - after an extension, renovation, a change in the nature of the business or a move - and you must report those changes or face a backdated increase.",
+   "from_when": "Standing relief. The multiplier figures quoted (43.2p small business, 48p standard, 38.2p small business retail/hospitality/leisure) run 1 April 2026 to 31 March 2027. The 1 April 2026 revaluation has already taken effect.",
+   "automatic": "NOT automatic - you contact your local council. GOV.UK carries a specific line for people who think they should be getting it but are not: contact the council.",
+   "how_to_claim": "Contact your local council (for a Birmingham business, Birmingham City Council) to check eligibility, apply, and ask whether any other relief stacks on top. If you believe the rateable value itself is wrong, challenge it with the Valuation Office through your business rates valuation account."
+  },
+  "notes": "England-only, so this is Birmingham material and must never be tagged or written as UK-wide. Two things worth saying plainly. First, a shop or unit under £12,000 rateable value can pay nothing at all - but only if it is the only property the business uses, and only if someone asks the council. Second, even a business that does NOT qualify for relief is billed on the lower small business multiplier if its rateable value is below £51,000, which a lot of owners do not realise. Commonly confused with the separate retail, hospitality and leisure relief (already in the bank) and with supporting small business relief, which is the cushion for businesses that LOST relief because of the 1 April 2026 revaluation - different scheme, different page. Also not the same as hardship relief or empty property relief.",
+  "used": []
+ },
+ {
+  "id": "sure-start-maternity-grant-500",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "ola"
+  ],
+  "title": "Sure Start Maternity Grant: a one-off £500 you never pay back - but there is an 11-week deadline and Scotland is out",
+  "official_page": "https://www.gov.uk/sure-start-maternity-grant",
+  "figures": [
+   {
+    "value": "£500",
+    "what": "one-off payment towards the costs of having a child. Not repayable and does not affect other benefits",
+    "source": "https://www.gov.uk/sure-start-maternity-grant",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "11 weeks / 6 months",
+    "what": "the claim window - within 11 weeks of the baby's due date, or within 6 months after the birth",
+    "source": "https://www.gov.uk/sure-start-maternity-grant",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "under 16",
+    "what": "the usual bar: you must have no other children under 16 (unless an exception applies)",
+    "source": "https://www.gov.uk/sure-start-maternity-grant/eligibility",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "less than 1 year old",
+    "what": "where you are not giving birth - adopting, a surrogacy parental order, guardianship - the baby must be under 1 year old on the date you claim",
+    "source": "https://www.gov.uk/sure-start-maternity-grant/eligibility",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "Not UK-wide. GOV.UK states plainly: 'If you live in Scotland you cannot get a Sure Start Maternity Grant' - a Scottish resident applies for the Pregnancy and Baby Payment instead. The GOV.UK guide is the England and Wales route (it is published in Welsh). Northern Ireland's social security is separately legislated and was NOT verified in this run, so do not state an NI position from this entry.",
+   "who": "An expectant or new parent expecting their FIRST child (or a multiple birth such as twins even if they already have children) where they or their partner already receive income-related Employment and Support Allowance, Pension Credit or Universal Credit. A Support for Mortgage Interest loan may also qualify you. Adopters, surrogacy parents, appointed guardians and people with an adoption or residence order can qualify for a baby under 1.",
+   "excluded": "NOT paid if you already have a child under 16, unless one of the listed exceptions applies: a multiple birth; the child you care for is someone else's (not your partner's) and was over 12 months old when the arrangement started; you have refugee status or humanitarian protection or came to the UK from Afghanistan or Ukraine; or you are claiming for a family member who is under 16, or 16 to 19 and in approved education or training. NOT paid to anyone living in Scotland. NOT paid if neither you nor your partner receives one of the qualifying benefits - being on a low wage alone is not enough. And it is LOST ENTIRELY if you miss the deadline: more than 11 weeks before the due date is too early to count, and more than 6 months after the birth is too late.",
+   "from_when": "Standing scheme, £500 at the date read.",
+   "automatic": "MUST BE CLAIMED. Nothing arrives by itself, and there is no late claim once the 6-month window closes.",
+   "how_to_claim": "Print out and fill in the Sure Start Maternity Grant claim form SF100, add evidence of the pregnancy or childbirth from a health professional such as a doctor or midwife, and post it to 'Freepost DWP SSMG' - no postcode and no stamp needed (GOV.UK, https://www.gov.uk/sure-start-maternity-grant/how-to-claim, read 2026-12-20). The guide is also published in Welsh and in Easy Read."
+  },
+  "notes": "A clean figure with a hard deadline, which makes it good single-image material: £500, claim between 11 weeks before the due date and 6 months after the birth, or it is gone. The exception worth spelling out for a Romanian-speaking or recently-arrived audience: a family with refugee status, humanitarian protection, or who came from Ukraine or Afghanistan can get the grant for their FIRST CHILD BORN IN THE UK even if they already have children under 16 - the Ukraine test is residence in Ukraine immediately before 1 January 2022, the Afghanistan test is leaving because of the collapse of the Afghan government on 15 August 2021. Commonly confused with Maternity Allowance (a weekly payment for people without enough Statutory Maternity Pay - a different thing) and with Scotland's Best Start Grant Pregnancy and Baby Payment, which replaces this grant north of the border. The 'approved education' test for a 16 to 19 family member means more than 12 hours a week of supervised study; a university degree or a course paid for by an employer does not count.",
+  "used": []
+ },
+ {
+  "id": "budgeting-loan-interest-free-812",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "ola"
+  ],
+  "title": "Budgeting Loan: up to £812 interest-free for a washing machine, a bed or rent in advance - but not if you are on Universal Credit",
+  "official_page": "https://www.gov.uk/budgeting-help-benefits",
+  "figures": [
+   {
+    "value": "£812",
+    "what": "the most you can borrow if you or your partner claim Child Benefit",
+    "source": "https://www.gov.uk/budgeting-help-benefits/what-youll-get",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£464",
+    "what": "the most you can borrow if you have a partner (no Child Benefit)",
+    "source": "https://www.gov.uk/budgeting-help-benefits/what-youll-get",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£348",
+    "what": "the most you can borrow if you are single",
+    "source": "https://www.gov.uk/budgeting-help-benefits/what-youll-get",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£100",
+    "what": "the lowest amount you can borrow",
+    "source": "https://www.gov.uk/budgeting-help-benefits/what-youll-get",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "0%",
+    "what": "a Budgeting Loan is interest free - you pay back only what you borrow, taken automatically from your benefits",
+    "source": "https://www.gov.uk/budgeting-help-benefits/repayments",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "6 months",
+    "what": "how long you must have been on a qualifying benefit before you can get one",
+    "source": "https://www.gov.uk/budgeting-help-benefits/eligibility",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "104 weeks",
+    "what": "the normal repayment period - 2 years",
+    "source": "https://www.gov.uk/budgeting-help-benefits/repayments",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£1,000 / £2,000",
+    "what": "savings above which the amount offered is reduced - £1,000, or £2,000 if you or your partner are 63 or over",
+    "source": "https://www.gov.uk/budgeting-help-benefits/what-youll-get",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£1,500",
+    "what": "the debt ceiling: you cannot get one if you already owe more than £1,500 in total for Crisis Loans and Budgeting Loans",
+    "source": "https://www.gov.uk/budgeting-help-benefits/eligibility",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain - England, Scotland and Wales. GOV.UK states there is a different way to get a Budgeting Loan in NORTHERN IRELAND, so the GOV.UK route and these figures must not be presented to an NI reader.",
+   "who": "Someone who has been getting Income Support, income-based Jobseeker's Allowance, income-related Employment and Support Allowance or Pension Credit for the past 6 months. Time spent on Universal Credit counts towards the 6 months if you moved from Universal Credit to Pension Credit. It can pay for furniture and white goods, clothes and footwear, rent in advance, moving costs, home maintenance, improvements or security, travel within the UK, costs of starting a new job, maternity costs, funeral costs, or repaying hire purchase or loans taken for those items.",
+   "excluded": "NOT available if you currently get UNIVERSAL CREDIT - you must apply for a Budgeting Advance instead, and GOV.UK says do not even apply. NOT available if you get New Style Jobseeker's Allowance or New Style Employment and Support Allowance. NOT available if you are involved in industrial action - a strike, walkout or lockout. NOT available if you already owe more than £1,500 in total for Crisis Loans and Budgeting Loans. The amount offered is cut if you have savings over £1,000 (£2,000 if you or your partner are 63 or over), if you are already repaying a Budgeting Loan or Crisis Loan, or if DWP judges you cannot afford to repay. Crisis Loans no longer exist. Northern Ireland uses a different route.",
+   "from_when": "Standing scheme at the amounts above. Note the Social Fund Enquiry Line's Christmas hours: open 10am to 3pm on Monday 21, Tuesday 22 and Wednesday 23 December 2026, closed Thursday 24 December 2026.",
+   "automatic": "MUST BE APPLIED FOR. Nothing is offered automatically.",
+   "how_to_claim": "Apply online from the GOV.UK guide (quickest - you can take the decision by email or text and accept it online), or on paper form SF500, downloaded and printed or posted out by the Social Fund Enquiry Line on 0800 169 0140 (Welsh 0800 169 0240, Monday to Friday 10am to 3pm; allow 7 days for a posted form). Payment goes into the same account as your benefit, so change that account BEFORE applying if you want it paid elsewhere. Do not reapply while waiting for a decision - phone the enquiry line to change details."
+  },
+  "notes": "Winter-relevant for the plainest reason: a broken boiler, a dead washing machine or a bed needed in December, borrowed at 0% and repaid out of benefit over up to 2 years, instead of on a credit card or from a doorstep lender. The headline exclusion is the one that catches most people now: if you are on Universal Credit you cannot have a Budgeting Loan at all, and must ask for a Budgeting Advance through your Universal Credit account instead - a separate scheme whose figures were NOT verified in this run, so do not quote these amounts for it. Also commonly confused with the Scottish Welfare Fund crisis grants (Scotland runs its own crisis grants alongside this reserved loan) and with the discretionary local welfare schemes run by councils in England. 'Interest free' is the honest selling point - GOV.UK says you pay back only what you borrow. The repayment rate is set on income and affordability, and if you stop getting benefits DWP Debt Management writes to you to arrange repayment directly.",
+  "used": []
+ },
+ {
+  "id": "nhs-prescription-prepayment-certificate-england-2026",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-04-01",
+  "brands": [
+   "bham"
+  ],
+  "title": "NHS prescription prepayment certificate: £114.50 covers a year of prescriptions in England, however many you need",
+  "official_page": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+  "figures": [
+   {
+    "value": "£9.90",
+    "what": "the NHS prescription charge per item in England",
+    "source": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£114.50",
+    "what": "cost of a 12-month prepayment certificate, covering all your NHS prescriptions however many items you need",
+    "source": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£32.05",
+    "what": "cost of a 3-month prepayment certificate",
+    "source": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "more than 3 in 3 months, or 11 in 12 months",
+    "what": "the break-even point - above this number of items you save money",
+    "source": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£123 a year",
+    "what": "NHSBSA's own stated saving on a 12-month certificate for someone needing 2 prescribed medicines a month; more than £241 a year at 3 a month; more than £360 a year at 4 a month",
+    "source": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£19.80",
+    "what": "cost of the separate 12-month HRT prepayment certificate, which covers certain HRT medicines - the price of 2 prescribed items",
+    "source": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "10 monthly instalments",
+    "what": "a 12-month certificate can be paid by Direct Debit in 10 instalments - online only, not at a pharmacy",
+    "source": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "3 months",
+    "what": "the refund deadline - an FP57 refund form must be used within 3 months of paying the charge, and the FP57 can only be given to you AT the time you pay, never afterwards",
+    "source": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "ENGLAND. The £9.90 charge and the prepayment certificate are the NHS Business Services Authority's England scheme - its guidance set is published as 'England: Help with health costs'. The other three nations run their own arrangements, which were NOT verified in this run, so this entry must not be written for Wales, Scotland or Northern Ireland.",
+   "who": "Anyone in England who pays for NHS prescriptions and needs more than 3 items in 3 months, or more than 11 items in 12 months. There is no income test and no medical test - anyone who pays can buy one.",
+   "excluded": "Worth NOTHING to anyone already entitled to free NHS prescriptions, and NHSBSA tells you to check that first: people aged 60 or over (who do not need to apply or renew anything), holders of a valid medical exemption certificate, maternity exemption certificate holders, and people with an HC2 certificate for full help with health costs. Some items are always free anyway, including contraception and medicines prescribed for hospital inpatients. Also outside this entry: people in Wales, Scotland and Northern Ireland. And the certificate is NOT retrospective - it only covers prescriptions dated while it is valid, so a charge already paid is only recoverable by an FP57 form issued at the moment of payment, claimed within 3 months. A change of name voids the certificate and needs a new one.",
+   "from_when": "Prices in force at the date read. NHS prescription charges and certificate prices are normally reset in April.",
+   "automatic": "MUST BE BOUGHT. Nobody is given one, and nobody is told they would be better off with one.",
+   "how_to_claim": "Buy online from the NHSBSA page, or in person at some pharmacies. A digital certificate arrives instantly by email. Before buying, run NHSBSA's eligibility checker in case you are entitled to free prescriptions anyway. Help line 0300 330 1341. If you become entitled to free prescriptions part-way through, contact NHSBSA for a possible refund (HC11 booklet)."
+  },
+  "notes": "Everyday winter money: someone on two or three repeat medicines through a Birmingham winter pays £9.90 an item and NHSBSA's own table puts the saving at £123 a year on two items a month and more than £241 on three. The exclusion to lead with is that it is pointless for anyone aged 60 or over or holding a medical or maternity exemption - they already pay nothing, and NHSBSA says over-60s do not even need to apply. Commonly confused with: the HRT prepayment certificate, which is a SEPARATE £19.80 certificate covering only certain HRT medicines, and can be the cheaper option; the HC2 and HC3 certificates under the Low Income Scheme, which are means-tested help, not a prepayment; and medical exemption certificates, which are condition-based. One practical trap worth stating: the FP57 refund form can only be handed to you when you pay at the counter - you cannot get one later - and must be used within 3 months.",
+  "used": []
+ },
+ {
+  "id": "unfair-dismissal-qualifying-period-six-months-1-january-2027",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-02-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Unfair dismissal qualifying period falls from 2 years to 6 months, and the compensation cap is abolished, from 1 January 2027",
+  "official_page": "https://www.legislation.gov.uk/uksi/2026/559/made",
+  "figures": [
+   {
+    "value": "6 months",
+    "what": "New qualifying period of continuous employment for the ordinary right not to be unfairly dismissed. Employment Rights Act 2025 s.25(2) replaces \"two years\" with \"six months\" in s.108(1) and (2) of the Employment Rights Act 1996.",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/25",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1 January 2027",
+    "what": "Commencement date. The Employment Rights Act 2025 (Commencement No. 4 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/559), reg.3, brings s.25 and Schedule 3 into force (so far as not already in force) on 1 January 2027.",
+    "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Effective date of termination on or after 1 January 2027",
+    "what": "The transitional test in SI 2026/559 reg.4: the change applies where an employee is dismissed before 1 January 2027 but the effective date of termination falls on or after it; it does NOT apply where the effective date of termination falls before 1 January 2027.",
+    "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Cap removed entirely",
+    "what": "ERA 2025 s.25(3) omits s.124 of the Employment Rights Act 1996 (limit of compensatory award), so from 1 January 2027 the compensatory award for unfair dismissal is uncapped.",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/25",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£123,543",
+    "what": "The compensatory award cap that applies until it is abolished — the figure substituted into s.124(1ZA)(a) ERA 1996 by the Employment Rights (Increase of Limits) Order 2026 (SI 2026/310) for cases with an appropriate date on or after 6 April 2026.",
+    "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "6 months",
+    "what": "Written statement of reasons for dismissal: Sch.3 para.1(2) ERA 2025 also cuts the qualifying period in s.92(3) ERA 1996 from two years to six months, from the same date.",
+    "source": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/3",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain only — England, Wales and Scotland. Section 25 and Schedule 3 of the Employment Rights Act 2025 are marked extent E+W+S on legislation.gov.uk. They do NOT extend to Northern Ireland.",
+   "who": "Employees (people working under a contract of employment) of any employer in Great Britain, including one-person and micro companies. From 1 January 2027 an employee needs only 6 months' continuous service to bring an ordinary unfair dismissal claim, and there is no statutory ceiling on the compensatory award.",
+   "excluded": "NOT in scope: (1) employees in Northern Ireland — unfair dismissal there is governed separately by the Employment Rights (Northern Ireland) Order 1996 and this change does not extend to NI; (2) any dismissal whose effective date of termination falls before 1 January 2027 — SI 2026/559 reg.4(1)(b) expressly disapplies the change to those; (3) workers who are not employees (agency workers not employed by the hirer, genuinely self-employed contractors, most non-executive office-holders) — they have no unfair dismissal right at all, before or after the change; (4) the qualifying period never applied in the first place to automatically unfair dismissals listed in s.108(3) ERA 1996 (for example pregnancy, whistleblowing, trade union grounds, asserting a statutory right), so for those grounds nothing changes.",
+   "from_when": "1 January 2027, by SI 2026/559 reg.3, made 26 May 2026. Section 25(5) and Sch.3 para.5 (regulation-making powers only) were already in force from 1 July 2026.",
+   "automatic": "Automatic. Employers do not apply for or claim anything; the law changes on the date and applies to every qualifying dismissal.",
+   "how_to_claim": "Nothing for the employer to claim. Practical action: review probation and dismissal procedures, and the point at which employees pass 6 months' service, before 1 January 2027. An employee brings a claim at the employment tribunal; since 1 October 2026 the tribunal time limit for most claims is 6 months (9 November 2026 for breach of employment contract claims in Scotland), per the GOV.UK Plan to Make Work Pay timeline update."
+  },
+  "notes": "This is the Employment Rights Act 2025 change that bites soonest and hardest on small employers. It IS commenced — the commencement SI (2026/559) was made on 26 May 2026 and is on legislation.gov.uk, so this is real law, not an announcement. Two separate things happen on the same day: the qualifying period drops from 2 years to 6 months, and the cap on the compensatory award (£123,543) disappears. The basic award is unaffected and is still worked out using the capped week's pay (£751 from 6 April 2026) — do not confuse the two. The transitional rule turns on the effective date of termination, not the date notice was given, so a notice given in December 2026 that expires in January 2027 falls on the new side of the line. The government's separate plan to introduce a shorter 'initial period of employment' / statutory probation regime is NOT part of this and is not in force. Northern Ireland is genuinely different here — do not say 'UK-wide'. Commonly confused with: the 2-year service requirement for statutory redundancy pay, which is unchanged.",
+  "used": []
+ },
+ {
+  "id": "national-minimum-wage-rates-from-april-2027",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-03-10",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "National Minimum Wage and National Living Wage rates from April 2027",
+  "official_page": "https://www.gov.uk/government/publications/minimum-wage-rates-for-2027",
+  "figures": [
+   {
+    "value": "£13.21 per hour",
+    "what": "National Living Wage, 21 and over, from April 2027. Up 50p (3.9%) from £12.71.",
+    "source": "https://www.gov.uk/government/publications/minimum-wage-rates-for-2027",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£11.27 per hour",
+    "what": "18 to 20 year old rate from April 2027. Up 42p (3.9%).",
+    "source": "https://www.gov.uk/government/publications/minimum-wage-rates-for-2027",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£8.31 per hour",
+    "what": "16 to 17 year old rate from April 2027. Up 31p (3.9%).",
+    "source": "https://www.gov.uk/government/publications/minimum-wage-rates-for-2027",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£8.31 per hour",
+    "what": "Apprentice rate from April 2027. Up 31p (3.9%). Same cash figure as the 16-17 rate.",
+    "source": "https://www.gov.uk/government/publications/minimum-wage-rates-for-2027",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£11.53 per day",
+    "what": "Accommodation offset from April 2027. Up 43p (3.9%).",
+    "source": "https://www.gov.uk/government/publications/minimum-wage-rates-for-2027",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£12.71 per hour",
+    "what": "The National Living Wage in force now (from 1 April 2026), for comparison.",
+    "source": "https://www.gov.uk/national-minimum-wage-rates",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1 April",
+    "what": "GOV.UK states the minimum wage rates change on 1 April every year.",
+    "source": "https://www.gov.uk/national-minimum-wage-rates",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom — England, Wales, Scotland and Northern Ireland. The National Minimum Wage Act 1998 and the National Minimum Wage Regulations 2015 apply UK-wide; there is no separate Northern Ireland minimum wage.",
+   "who": "Almost all workers aged school leaving age and over who work in the UK, whatever the size of the employer: employees, most agency workers, casual and zero-hours workers, piece workers and part-time staff. The 21-and-over National Living Wage rate applies from a worker's 21st birthday.",
+   "excluded": "NOT entitled to the minimum wage: the genuinely self-employed; company directors with no contract of employment or worker's contract (a sole director taking only dividends is outside it); volunteers and voluntary workers; workers on a government employment programme; members of the armed forces; share fishermen; prisoners; people living as part of the employer's family in the family home (the family-worker exemption, e.g. some au pairs); students on a work placement of up to one year as part of a UK higher or further education course; work-shadowing. Separately, apprentices lose the apprentice rate and move to the rate for their age once they are 19 or over AND have completed the first year of the apprenticeship, so the apprentice rate is not an open-ended discount.",
+   "from_when": "April 2027 (the annual uprating date is 1 April). Announced 28 October 2026; the Government accepted the Low Pay Commission's recommendations in full.",
+   "automatic": "Automatic once in force — the employer must pay at least the rate for each worker's age from the first pay reference period beginning on or after the change date. Nothing to claim.",
+   "how_to_claim": "Employer action: reprice payroll before the first pay period starting on or after 1 April 2027, re-check anyone who turns 18 or 21 during the year, re-check apprentices passing their first year, and re-check salaried staff whose hours make their effective hourly rate fall below the rate. Underpayment is enforced by HMRC on behalf of the Fair Work Agency and workers can also claim at an employment tribunal."
+  },
+  "notes": "COMMENCEMENT WARNING — as at 20 December 2026 these rates are ANNOUNCED BUT NOT YET LAW. A title search of legislation.gov.uk for 'National Minimum Wage' shows the most recent amending SI is the National Minimum Wage (Amendment) Regulations 2026 (SI 2026/357), which set the April 2026 rates; no 2027 amendment regulations have been made. The rates are normally laid as a statutory instrument in the new year and come into force on 1 April, so expect the SI around February or March 2027. Treat the figures as firm government policy (accepted in full from the Low Pay Commission, and already published on the GOV.UK rates page) but do not describe them as current law until the SI appears. Note a known typo on the GOV.UK publication page: the narrative says the increases 'will be effective from April 2026' while the table it sits above is headed 'NMW rate from April 2027' and the main GOV.UK rates page lists them under April 2027 — April 2027 is the correct date. Commonly confused with the Real Living Wage published by the Living Wage Foundation, which is a voluntary rate and is not law.",
+  "used": []
+ },
+ {
+  "id": "statutory-maternity-sick-and-family-pay-rates-2027-to-2028",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-03-10",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Statutory sick pay and statutory family pay rates for 2027 to 2028",
+  "official_page": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+  "figures": [
+   {
+    "value": "£127.55 a week",
+    "what": "Statutory Sick Pay standard rate for 2027 to 2028, up from £123.25 in 2026 to 2027.",
+    "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£201.11 a week",
+    "what": "Standard rate for 2027 to 2028 of Statutory Maternity Pay, Statutory Paternity Pay, Statutory Adoption Pay, Statutory Shared Parental Pay, Statutory Parental Bereavement Pay and Statutory Neonatal Care Pay, up from £194.32.",
+    "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£133 a week",
+    "what": "Earnings threshold for 2027 to 2028 for the statutory family payments above (average weekly earnings an employee must reach to qualify), up from £129.",
+    "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£123.25 a week",
+    "what": "Statutory Sick Pay rate in force now (2026 to 2027), for comparison.",
+    "source": "https://www.gov.uk/statutory-sick-pay",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "28 weeks",
+    "what": "Maximum period an employer pays Statutory Sick Pay for one period of sickness.",
+    "source": "https://www.gov.uk/statutory-sick-pay",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain — these are the Department for Work and Pensions rates for England, Wales and Scotland. Northern Ireland sets its own equivalents by a separate parity order (the Social Security Benefits Up-rating Order (Northern Ireland)); the figures are normally identical but are made under NI legislation, so check the NI order before quoting these to a Northern Ireland employer.",
+   "who": "Employers of employees who qualify. Statutory family payments (SMP, SPP, SAP, ShPP, SPBP, Statutory Neonatal Care Pay) require average weekly earnings of at least the earnings threshold (£133 for 2027 to 2028) plus the relevant service and notice conditions. Statutory Sick Pay is payable by the employer to employees who are off sick.",
+   "excluded": "NOT entitled: the genuinely self-employed and most contractors (no employer to pay it); for the family payments, employees whose average weekly earnings fall below the £133 threshold — they get no SMP/SPP/SAP/ShPP, though a mother below the threshold may instead claim Maternity Allowance from DWP; employees who do not meet the continuous service and notice conditions for each payment; employees who have already had 28 weeks of SSP for the same period of incapacity; for SSP, employees in Northern Ireland are covered by NI legislation rather than these DWP figures. Employees who do not qualify for SMP must be given form SMP1 so they can claim Maternity Allowance instead.",
+   "from_when": "Rates apply for the 2027 to 2028 tax year. Announced in the Secretary of State for Work and Pensions' written ministerial statement of 28 October 2026 and published by DWP on 11 November 2026.",
+   "automatic": "Automatic once in force — the employer must pay at least the statutory rate to a qualifying employee. The employee must give the required notice and evidence; the employer does not apply for anything, but reclaims part or all of the family payments through payroll.",
+   "how_to_claim": "Employer action: load the new rates into payroll for the 2027 to 2028 tax year, and re-check the earnings threshold for anyone close to £133 a week. Employees give notice and evidence (MATB1 for maternity). Employers recover statutory family payments through their PAYE scheme; small employers may qualify for Small Employers' Relief, which is a separate rule to confirm against HMRC guidance."
+  },
+  "notes": "COMMENCEMENT WARNING — the DWP publication is headed 'Proposed benefit and pension rates 2027 to 2028'. As at 20 December 2026 the uprating statutory instrument has not been made: a title search of legislation.gov.uk for 'Social Security Benefits Up-rating Order' shows the most recent is the Social Security Benefits Up-rating Order 2026 (SI 2026/148), with an equivalent Northern Ireland order (SR 2026/59). Expect the 2027 order in the new year. Quote these as the announced 2027 to 2028 rates, not as law in force. Important SSP point: since 6 April 2026 the Employment Rights Act 2025 removed the SSP lower earnings limit and the three waiting days, so SSP is now payable from the first day of sickness and low earners are no longer excluded by an earnings floor — that change IS in force (per the GOV.UK Plan to Make Work Pay timeline update) and matters far more to a small employer than the 4.3% rate rise. Commonly confused: the £133 earnings threshold for family payments is not the same number as the National Insurance lower earnings limit or primary threshold; and Maternity Allowance (paid by DWP, not the employer) is a separate benefit for employees who miss the SMP conditions.",
+  "used": []
+ },
+ {
+  "id": "psc-identity-verification-14-day-deadline-companies-house",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-04-30",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "People with significant control must give Companies House a personal code within 14 days — the transition period ended 18 November 2026",
+  "official_page": "https://www.gov.uk/guidance/provide-psc-verification",
+  "figures": [
+   {
+    "value": "14 days",
+    "what": "A PSC must provide their Companies House personal code and identity verification statement when first added to the register, or within 14 days of being added.",
+    "source": "https://www.gov.uk/guidance/provide-psc-verification",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "14 days",
+    "what": "The registrar has discretion to extend a PSC's identity verification due date by up to 14 days. While extended, the PSC stays compliant rather than falling into default. The request must be made before the deadline passes.",
+    "source": "https://www.gov.uk/government/publications/companies-house-approach-to-non-compliance-with-mandatory-identity-verification/companies-house-approach-to-non-compliance-with-mandatory-identity-verification",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "2 digital extensions",
+    "what": "After 2 digital extensions, Companies House refers further extension requests to an examiner to consider with supporting evidence.",
+    "source": "https://www.gov.uk/government/publications/companies-house-approach-to-non-compliance-with-mandatory-identity-verification/companies-house-approach-to-non-compliance-with-mandatory-identity-verification",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "18 November 2026",
+    "what": "End of the 12 month identity verification transition period — the GOV.UK PSC verification service page records a 19 November 2026 update made for 'the end of the 12 month identity verification transition period'.",
+    "source": "https://www.gov.uk/guidance/provide-psc-verification",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "11 characters",
+    "what": "Length of a Companies House personal code — the identifier issued once an individual has verified their identity. One code per person, reused for every directorship and PSC role.",
+    "source": "https://www.gov.uk/guidance/companies-house-personal-codes-for-identity-verification",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "3 or more offences in 5 years",
+    "what": "Companies House's published guideline for treating identity verification non-compliance as 'serious' and more likely to be referred for prosecution, which can lead to conviction, director disqualification and fines.",
+    "source": "https://www.gov.uk/government/publications/companies-house-approach-to-non-compliance-with-mandatory-identity-verification/companies-house-approach-to-non-compliance-with-mandatory-identity-verification",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "Section 167M, Companies Act 2006",
+    "what": "The offence a director or equivalent commits by continuing to act without identity verification; Companies House states the company may also be in breach for failing to rectify an unverified director. The meaning of 'identity is verified' is in section 1110A of the Companies Act 2006.",
+    "source": "https://www.gov.uk/government/publications/companies-house-approach-to-non-compliance-with-mandatory-identity-verification/companies-house-approach-to-non-compliance-with-mandatory-identity-verification",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom — the Companies Act 2006, as amended by the Economic Crime and Corporate Transparency Act 2023, applies to companies registered in England and Wales, Scotland and Northern Ireland alike.",
+   "who": "Individuals who must verify their identity for Companies House: directors; the equivalent of directors, including LLP members, general partners and managing officers; directors of overseas companies registered in the UK; people with significant control (PSCs); and Authorised Corporate Service Providers. For a typical small limited company the same person is usually both the sole director and the sole PSC and must satisfy both limbs. Verification is normally a one-off: one personal code covers every role. Two steps are required — pass the identity check and get the code, then file an identity verification statement supplying that code.",
+   "excluded": "OUT OF SCOPE for now: Companies House states it will introduce identity verification at a later date for people who file at Companies House, limited partnerships, corporate directors of companies, corporate members of LLPs, and officers of corporate PSCs — so a corporate PSC or corporate director does not yet have to put a natural person through this. Also out of scope: sole traders and ordinary partnerships that are not registered at Companies House; shareholders who are not PSCs; employees and non-PSC staff. A PSC whose personal information is protected at Companies House, or who is waiting on a protection application, CANNOT use the online PSC verification service and must contact Companies House another way. Separately, anyone who has already verified must not verify again unless Companies House asks them to.",
+   "from_when": "Mandatory identity verification started on 18 November 2025 with a 12 month transition for existing directors via the confirmation statement. That transition period ended on 18 November 2026, so as at 20 December 2026 the duty is fully live and the 14 day PSC deadline applies to every newly added PSC.",
+   "automatic": "Must be done. Nothing is automatic: the individual must verify and then actively file the statement and personal code.",
+   "how_to_claim": "Verify free of charge through the 'Verify your identity for Companies House' service using GOV.UK One Login (app, online security questions, or photo ID plus a participating Post Office), or pay an Authorised Corporate Service Provider — an accountant or solicitor registered with Companies House and supervised by a UK anti-money-laundering body — to verify you. Then provide the code: a director supplies it on the appointment filing or at incorporation; a PSC uses the 'Provide identity verification details for a PSC' service within 14 days and can request a 14 day extension through the same service before the deadline passes."
+  },
+  "notes": "This is live law now, not a future change, and it is the Companies House item most likely to catch a small company out in early 2027. The two limbs have different mechanics and people mix them up: a DIRECTOR's code goes in with the appointment filing or the incorporation, and it is unlawful to act as an unverified director at all, while a PSC's code goes in through a separate service with a hard 14 day clock from being added to the register. The PSC clock is the one that is easy to miss, because a company usually adds a new PSC as a by-product of a share transfer or a new shareholder. Companies House will sign in and show the exact 14 day window. Enforcement routes are prosecution through the courts, referral to the Insolvency Service and financial penalties, and penalties can be issued at company level as well as against the individual officer or PSC — one unverified director puts the whole company in breach. Companies House also says it will in future annotate the public register against the name of someone who has not verified. Commonly confused with: the confirmation statement itself (a separate annual filing), with the Register of Overseas Entities, and with anti-money-laundering ID checks your own accountant does on you — none of those satisfy section 1110A unless done by a registered ACSP as a Companies House verification.",
+  "used": []
+ },
+ {
+  "id": "weeks-pay-cap-751-and-statutory-redundancy-pay-maximum",
+  "verified": "2026-12-20",
+  "recheck_after": "2027-03-20",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "The capped week's pay is £751 and maximum statutory redundancy pay is £22,530 — next uprating due 6 April 2027",
+  "official_page": "https://www.gov.uk/staff-redundant/redundancy-pay",
+  "figures": [
+   {
+    "value": "£751",
+    "what": "Maximum amount of 'a week's pay' under s.227(1) Employment Rights Act 1996, used to calculate a statutory redundancy payment and the basic award for unfair dismissal. Raised from £719 by the Employment Rights (Increase of Limits) Order 2026 (SI 2026/310), Schedule.",
+    "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£22,530",
+    "what": "Maximum statutory redundancy payment, as stated on the GOV.UK employer guidance (30 capped weeks).",
+    "source": "https://www.gov.uk/staff-redundant/redundancy-pay",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "6 April 2026",
+    "what": "Date SI 2026/310 came into force. The transitional rule in article 4 means the old figures still apply where the 'appropriate date' (for redundancy, the date of dismissal) falls before 6 April 2026.",
+    "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "2 years",
+    "what": "Minimum continuous service for a statutory redundancy payment — unchanged by the Employment Rights Act 2025.",
+    "source": "https://www.gov.uk/staff-redundant/redundancy-pay",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "20 years",
+    "what": "Cap on length of service counted, applied backwards from the date of dismissal.",
+    "source": "https://www.gov.uk/staff-redundant/redundancy-pay",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "1.5 / 1 / 0.5 weeks per year",
+    "what": "Statutory redundancy multipliers: 1.5 weeks' pay per full year of employment after the 41st birthday, 1 week per full year after the 22nd birthday, half a week per full year up to the 22nd birthday.",
+    "source": "https://www.gov.uk/staff-redundant/redundancy-pay",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "£41 a day",
+    "what": "Limit on a guarantee payment for a workless day under s.31(1) ERA 1996 from 6 April 2026, up from £39 — the payment owed to employees laid off without work.",
+    "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
+    "read": "2026-12-20"
+   },
+   {
+    "value": "6 months",
+    "what": "Time limit for an employee to bring a tribunal claim for unpaid redundancy pay, running from the date employment ended.",
+    "source": "https://www.gov.uk/staff-redundant/redundancy-pay",
+    "read": "2026-12-20"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain only. Article 1(3) of SI 2026/310 states the Order extends to England and Wales and Scotland. GOV.UK states expressly that statutory redundancy pay rates may be different in Northern Ireland, where the figures are set separately.",
+   "who": "Employers in Great Britain making an employee redundant. The employee must be working under a contract of employment, have at least 2 years' continuous service, and have been dismissed, laid off or put on short-time working. Payment must be made when the employee is dismissed or soon after, and the employee is entitled to a written statement showing the amount and how it was worked out.",
+   "excluded": "NO statutory redundancy payment for: workers who are not employees (genuinely self-employed contractors, agency workers not employed by the hirer); employees with under 2 years' continuous service; employees who opted for early retirement rather than being made redundant — GOV.UK states they do not qualify; employees who unreasonably refuse a suitable alternative job; service beyond 20 years and pay above £751 a week, which are simply not counted. Employees in Northern Ireland are outside these GB figures. An employer may always pay more than the statutory minimum or use a shorter qualifying period, but cannot pay less.",
+   "from_when": "£751 and £22,530 apply where the date of dismissal falls on or after 6 April 2026. The limits are normally re-set each April, so a new Employment Rights (Increase of Limits) Order is expected to take effect on 6 April 2027.",
+   "automatic": "Automatic — the employer must calculate and pay it without the employee claiming. Nothing to apply for.",
+   "how_to_claim": "Employer action: use the GOV.UK redundancy pay calculator, pay on or soon after dismissal, and give the written statement of how the figure was reached. Budget for a higher capped week's pay from 6 April 2027. If the employer does not pay, the employee has 6 months from the end of employment to claim at an employment tribunal; where the business is insolvent, payments come from the Redundancy Payments Service."
+  },
+  "notes": "COMMENCEMENT STATUS: the £751 and £22,530 figures ARE in force — SI 2026/310 was made 16 March 2026 and came into force 6 April 2026. The 2027 figures do NOT yet exist: as at 20 December 2026 no Employment Rights (Increase of Limits) Order 2027 appears on legislation.gov.uk, so do not quote an April 2027 number. Do not confuse the capped week's pay with the unfair dismissal compensatory award: both are set by the same Order, but the compensatory award cap (£123,543) is abolished from 1 January 2027 by s.25(3) of the Employment Rights Act 2025, while the £751 week's pay cap survives and still governs the redundancy payment and the unfair dismissal BASIC award. Also note the Employment Rights Act 2025 does not shorten the 2 year service requirement for redundancy pay — only the unfair dismissal qualifying period drops to 6 months. A separate collective redundancy change, moving the consultation threshold to an organisation-wide count, is listed on the GOV.UK timeline for April 2027 but has no commencement regulations on legislation.gov.uk as at 20 December 2026, so it is not yet law. Northern Ireland genuinely differs — GOV.UK says so on the page itself.",
   "used": []
  }
 ]
