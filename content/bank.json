@@ -9932,7 +9932,9 @@
    "how_to_claim": "It must be claimed. If you file Self Assessment, complete the Married Couple's Allowance section of the return. If not, contact HMRC with details of the marriage or civil partnership ceremony and your spouse's or civil partner's date of birth. A joint election to switch who receives it, or to apply the post-2005 rules to a pre-2005 marriage, must be made not more than 4 years after the end of the tax year it relates to (ITA 2007 s46(6)(b))."
   },
   "notes": "This is NOT Marriage Allowance, and the two are constantly confused. Marriage Allowance transfers £1,260 of personal allowance between spouses; Married Couple's Allowance is a flat 10% tax reducer and needs a pre-6-April-1935 birth date. You cannot have both. The publishing trap: as at 18 November 2026 the live gov.uk guidance pages still quote the 2025-26 saving of £436 to £1,127, while the HMRC rates table and the statute carry the 2026-27 amounts of £4,530 to £11,700, i.e. £453 to £1,170 of tax saved. Quote the rates table or statute figures, and always say which tax year you are quoting. You can still claim if you cannot live together because of illness or old age (including a partner in residential care), working away, an armed forces posting, prison, or training. The allowance is pro-rated in the year of marriage and continues to the end of the tax year on death, divorce or separation. CORRECTED 4 December 2026: the 2026-27 figures of £11,700 and £4,530 are right but are NOT on the gov.uk Married Couple's Allowance page, which carries no amounts at all and whose only figure - a £436 to £1,127 range - is the 2025-26 value. The official page has been repointed to Budget 2026 OOTLAR Annex A for the amounts, with the PAYE manual for the 10% rate and the taper. The 2027-28 figures are now published and are banked above. The income limit was missing from the previous entry and the taper is the part clients get wrong. It is a tax reducer at 10%, not an allowance deducted from income, so the Scottish and Welsh rates do not change its value. UK-wide.",
-  "used": []
+  "used": [
+   "2026-12-20"
+  ]
  },
  {
   "id": "small-pot-and-trivial-commutation-lump-sums",
@@ -29376,7 +29378,9 @@
    "how_to_claim": "Put 'Yes' in the Employment Allowance indicator field on the next Employer Payment Summary (EPS) sent to HMRC from your payroll software, or via HMRC's Basic PAYE Tools. Claim as early in the year as possible. If claimed late and the allowance is unused, ask HMRC to set it against other tax or NIC owed (including VAT and Corporation Tax) or to refund it after the year end. You can check how much allowance you have used in your HMRC online account."
   },
   "notes": "The cleanest small-business subject in this batch, and the exclusion is the story: a director-only limited company with no second employee on the secondary threshold cannot claim, which catches a very large number of one-person contractor companies. The second story is the four-year backdating window - an employer who never ticked the box can go back to 2021 to 2022, at £5,000 a year for 2022-23 to 2024-25 and £10,500 for 2025-26. Commonly confused with: the Employment Allowance is NOT a cash grant and NOT a reduction in employees' National Insurance - it only reduces the EMPLOYER's secondary Class 1 NIC, and you cannot get a refund of the gap between your actual liability and the full £10,500. Not to be confused with the separate £100,000 liability cap, which was removed for 2025-26 onwards but still governs claims for 2024-25 and earlier.",
-  "used": []
+  "used": [
+   "2026-12-20"
+  ]
  },
  {
   "id": "small-business-rate-relief-england-2026-27",
