@@ -21547,7 +21547,9 @@
    "how_to_claim": "File form DS01 online through the Companies House guided filing service with the £13 fee by card, or post a signed paper DS01 with £18 by cheque or postal order. A majority of directors must sign"
   },
   "notes": "The three-month bar is measured backwards from the date of application, so a company that has traded recently must wait. Section 1005 applies across the UK but names the Northern Ireland equivalents (Part 2 of the Insolvency (Northern Ireland) Order 1989 and para 45 of Sch B1) alongside the Insolvency Act 1986; the judicial factor bar is the Scottish mechanism. Companies struck off on a directors' voluntary application under s1003 cannot later use administrative restoration and must go to court. Could not open the combined strike off, dissolution and restoration guidance page or the general DS01 landing page for the eligibility list, so the conditions here are taken from the Act itself, which is the controlling source.",
-  "used": []
+  "used": [
+   "2026-12-22"
+  ]
  },
  {
   "id": "small-and-micro-entity-size-thresholds",
@@ -21715,7 +21717,9 @@
    "how_to_claim": "The exemption must be claimed, not assumed: the directors include the required audit exemption statement on the balance sheet when the accounts are prepared and filed. No application to Companies House is needed, but the statement must name the exemption relied on and confirm the company qualifies for it"
   },
   "notes": "Two traps for copy. First, group membership defeats the exemption even where the individual company is small: a parent or subsidiary in a group that is not a small group, or that is an ineligible group, must be audited. Second, the exemption is claimed by directors' statement, so a company that simply files unaudited accounts without the statement has not validly claimed it. The ECCTA strengthened eligibility statement from April 2028 will require directors to name the exemption and confirm qualification, so expect the wording on the balance sheet to change. UK-wide with no Scotland or Northern Ireland variation. Note that s477 itself carries no figures, it points to s382, so the audit exemption thresholds move whenever the small company thresholds move.",
-  "used": []
+  "used": [
+   "2026-12-22"
+  ]
  },
  {
   "id": "restoring-a-dissolved-company",
