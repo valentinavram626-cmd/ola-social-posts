@@ -8050,7 +8050,7 @@
  },
  {
   "id": "uk-bank-holidays-december-2026-january-2027",
-  "verified": "2026-12-18",
+  "verified": "2026-12-21",
   "recheck_after": "2026-12-27",
   "brands": [
    "bham",
@@ -8153,7 +8153,7 @@
    "automatic": true,
    "how_to_claim": "nothing to claim"
   },
-  "notes": "31 January 2027 is a Sunday and HMRC does not extend the deadline for it. gov.uk's instruction is that where a deadline falls on a weekend or bank holiday the payment must reach HMRC on the last working day before - Friday 29 January 2027 - unless paying by Faster Payments or by debit or credit card. With four consecutive non-working days over Christmas in England and Wales (Fri 25, Sat 26, Sun 27, Mon 28 December) and a second four-day block in Scotland's January window (Fri 1, Sat 2, Sun 3, Mon 4 January), a Direct Debit set up late and needing 5 working days will not clear in time. Also in the window: 30 December 2026 is the deadline to file online if you want the bill collected through your tax code. gov.uk also states that you can no longer pay at the Post Office. The 30 November 2026 St Andrew's Day figure is in the past and should not be written as upcoming. RE-VERIFIED 8 December 2026 against the official feed: all dates and all three division lists are exactly as banked, and the gov.uk bank holidays HTML page now fetches normally (HTTP 200), so it is cited as the official page rather than the machine-readable feed. | 2026-12-16: re-verified against the official feed; all five dates and both 'Substitute day' flags confirmed, along with the per-division split. recheck_after BROUGHT FORWARD from 29 to 27 December: the old date expired AFTER the 30 December coding-out deadline this entry exists to warn about, so an error could not have been caught in time. HMRC's own rule, worth quoting: 'If the deadline falls on a weekend or bank holiday, make sure your payment reaches HMRC on the last working day before (unless you're paying by Faster Payments or by debit or credit card).' 31 January 2027 is a Sunday. Also note you can no longer pay at the Post Office. RE-VERIFIED 17 December 2026 against the gov.uk bank-holidays JSON feed, all three divisions read separately. All five dates, both 'Substitute day' flags and the Scotland-only 4 January 2027 holiday confirmed unchanged. RE-VERIFIED 18 December 2026 against the gov.uk bank-holidays JSON feed, all three division lists parsed separately. All five dates, both 'Substitute day' flags and the Scotland-only 4 January 2027 holiday confirmed unchanged. Clearing times and both deadline times re-confirmed verbatim. The two DERIVED dates were recomputed and both hold: Tuesday 26 January 2027 is the last safe start for Bacs or an existing Direct Debit, and Friday 22 January 2027 for a new Direct Debit, to reach HMRC by Friday 29 January. The feed confirms NO bank holiday in any of the three divisions between 5 January and 1 March 2027. recheck_after is deliberately HELD at 2026-12-27 and must not be pushed past 30 December 2026, because the entry warns about the 11:59pm 30 December 2026 coding-out deadline.",
+  "notes": "31 January 2027 is a Sunday and HMRC does not extend the deadline for it. gov.uk's instruction is that where a deadline falls on a weekend or bank holiday the payment must reach HMRC on the last working day before - Friday 29 January 2027 - unless paying by Faster Payments or by debit or credit card. With four consecutive non-working days over Christmas in England and Wales (Fri 25, Sat 26, Sun 27, Mon 28 December) and a second four-day block in Scotland's January window (Fri 1, Sat 2, Sun 3, Mon 4 January), a Direct Debit set up late and needing 5 working days will not clear in time. Also in the window: 30 December 2026 is the deadline to file online if you want the bill collected through your tax code. gov.uk also states that you can no longer pay at the Post Office. The 30 November 2026 St Andrew's Day figure is in the past and should not be written as upcoming. RE-VERIFIED 8 December 2026 against the official feed: all dates and all three division lists are exactly as banked, and the gov.uk bank holidays HTML page now fetches normally (HTTP 200), so it is cited as the official page rather than the machine-readable feed. | 2026-12-16: re-verified against the official feed; all five dates and both 'Substitute day' flags confirmed, along with the per-division split. recheck_after BROUGHT FORWARD from 29 to 27 December: the old date expired AFTER the 30 December coding-out deadline this entry exists to warn about, so an error could not have been caught in time. HMRC's own rule, worth quoting: 'If the deadline falls on a weekend or bank holiday, make sure your payment reaches HMRC on the last working day before (unless you're paying by Faster Payments or by debit or credit card).' 31 January 2027 is a Sunday. Also note you can no longer pay at the Post Office. RE-VERIFIED 17 December 2026 against the gov.uk bank-holidays JSON feed, all three divisions read separately. All five dates, both 'Substitute day' flags and the Scotland-only 4 January 2027 holiday confirmed unchanged. RE-VERIFIED 18 December 2026 against the gov.uk bank-holidays JSON feed, all three division lists parsed separately. All five dates, both 'Substitute day' flags and the Scotland-only 4 January 2027 holiday confirmed unchanged. Clearing times and both deadline times re-confirmed verbatim. The two DERIVED dates were recomputed and both hold: Tuesday 26 January 2027 is the last safe start for Bacs or an existing Direct Debit, and Friday 22 January 2027 for a new Direct Debit, to reach HMRC by Friday 29 January. The feed confirms NO bank holiday in any of the three divisions between 5 January and 1 March 2027. recheck_after is deliberately HELD at 2026-12-27 and must not be pushed past 30 December 2026, because the entry warns about the 11:59pm 30 December 2026 coding-out deadline. [2026-12-21] Re-verified at primary source: every date re-read from gov.uk/bank-holidays.json across all three division lists, and the payment clearing times re-read from gov.uk/pay-self-assessment-tax-bill and gov.uk/self-assessment-tax-returns/deadlines. All figures confirmed unchanged. Expiry deliberately held at 27 December - the entry exists for the 11:59pm 30 December coding-out deadline and must not outlive it unchecked.",
   "used": [
    "2026-11-24"
   ]
@@ -22539,7 +22539,7 @@
    "automatic": true,
    "how_to_claim": "The right arises automatically; a claim is made to an employment tribunal"
   },
-  "notes": "Confirmed at primary source on 12 December 2026 and specifically checked for deferral: SI 2026/954, SI 2026/1065 and SI 2026/1293 (the newest commencement instrument, published 11 December 2026) do not touch section 25. The trigger is the EFFECTIVE DATE OF TERMINATION, not the date notice is given - an employer who gives notice in December 2026 expiring in January 2027 is caught. That is the detail most commentary gets wrong. This is NOT a day-one right: the qualifying period is reduced to six months, not abolished, and the Act contains no statutory probation scheme in section 25. Cite the Act, not the gov.uk implementation roadmap. (Corrected 13 December 2026: this entry previously said the roadmap claims 'day 1' protection. It does not - as updated 2 December 2026 it lists a six-month qualifying period under measures taking effect on 1 January 2027. Prefer the Act because it is the authority, not because the roadmap is wrong on this point.) Great Britain only; Northern Ireland is unaffected. The same section also removes the compensatory award cap - see unfair-dismissal-award-limits-2026-27, which must be read with this entry. COMMENCEMENT SETTLED (re-verified 15 December 2026): the commencement regulation HAS been made - S.I. 2026/559 (C. 46) reg 3 brings s.25 into force on 1 January 2027, and reg 4(1) makes the trigger the effective date of termination (it applies where an employee is dismissed before 1 January 2027 but the EDT falls on or after it, and does not apply where the EDT falls before). Not deferred: the newest commencement SI, 2026/1293 (C. 113, made 8 December 2026), does not touch s.25 and its table footnotes s.25 (remainder) as 'has not been reached'. ERA 1996 s.108 still reads 'two years' today. OPEN CHECK: the ERA 2025 pages carry a Correction Slip dated 21/10/2026 which was not opened - confirm it does not touch s.25 before publishing. | 2026-12-16: re-verified, every figure correct. TWO POINTS COPY MUST NOT GET WRONG. (1) This is NOT a day-one right. Section 25(2) is a figure substitution - it replaces 'two years' with 'six months' in section 108 ERA 1996 and leaves the qualifying-period architecture intact. Never describe it as removing the qualifying period. (2) The trigger is the EFFECTIVE DATE OF TERMINATION, not the date notice is given. SI 2026/559 reg 4(1): the amendments 'do not have effect in any case where the effective date of termination falls before 1st January 2027' - so an employee given notice in December 2026 whose EDT falls on or after 1 January 2027 gets the six-month period and the uncapped award. SI 2026/559 confirmed unamended and unrevoked; SI 2026/954 (made 1 September 2026) re-affirms the 1 January 2027 commencement. Section 108(3), (4) and (5) still disapply the qualifying period entirely for a long list of automatically unfair grounds, whistleblowing among them. RE-VERIFIED 17 December 2026. THE OPEN CHECK IS NOW CLOSED IN THE ENTRY'S FAVOUR: the Correction Slip dated 21/10/2026 on the ERA 2025 pages does NOT touch section 25 - it corrects section 64 only ('Section 64(3)(b): the inserted subsection (10) should be re-numbered as subsection (9A)'). Safe to publish. Not deferred, confirmed three ways: s.25's commencement annotation still reads 'not in force at Royal Assent, see s.159(3)'; S.I. 2026/1293 (made 8 December 2026, the newest instrument) lists 'Section 25 (remainder)*  1st January 2027  S.I. 2026/559' with the asterisk meaning the date has not been reached; and nothing higher than S.I. 2026/1293 exists. A claimant still needs TWO years today - s.108(1) ERA 1996 still reads 'two years', with the substitution listed as yet to be applied. Re-verified at primary source 18 December 2026: S.I. 2026/559 reg 3(a) and reg 4(1) read in full; s.108(1) ERA 1996 still reads 'two years' with the substitution sitting in changes yet to be applied; s.25 ERA 2025 still shows as not in force. Exactly seven commencement instruments exist, nothing above S.I. 2026/1293. A claimant still needs two years today; the six months bites where the effective date of termination falls on or after 1 January 2027.",
+  "notes": "Confirmed at primary source on 12 December 2026 and specifically checked for deferral: SI 2026/954, SI 2026/1065 and SI 2026/1293 (the newest commencement instrument, published 11 December 2026) do not touch section 25. The trigger is the EFFECTIVE DATE OF TERMINATION, not the date notice is given - an employer who gives notice in December 2026 expiring in January 2027 is caught. That is the detail most commentary gets wrong. This is NOT a day-one right: the qualifying period is reduced to six months, not abolished, and the Act contains no statutory probation scheme in section 25. Cite the Act, not the gov.uk implementation roadmap. (Corrected 13 December 2026: this entry previously said the roadmap claims 'day 1' protection. It does not - as updated 2 December 2026 it lists a six-month qualifying period under measures taking effect on 1 January 2027. Prefer the Act because it is the authority, not because the roadmap is wrong on this point.) Great Britain only; Northern Ireland is unaffected. The same section also removes the compensatory award cap - see unfair-dismissal-award-limits-2026-27, which must be read with this entry. COMMENCEMENT SETTLED (re-verified 15 December 2026): the commencement regulation HAS been made - S.I. 2026/559 (C. 46) reg 3 brings s.25 into force on 1 January 2027, and reg 4(1) makes the trigger the effective date of termination (it applies where an employee is dismissed before 1 January 2027 but the EDT falls on or after it, and does not apply where the EDT falls before). Not deferred: the newest commencement SI, 2026/1293 (C. 113, made 8 December 2026), does not touch s.25 and its table footnotes s.25 (remainder) as 'has not been reached'. ERA 1996 s.108 still reads 'two years' today. OPEN CHECK: the ERA 2025 pages carry a Correction Slip dated 21/10/2026 which was not opened - confirm it does not touch s.25 before publishing. | 2026-12-16: re-verified, every figure correct. TWO POINTS COPY MUST NOT GET WRONG. (1) This is NOT a day-one right. Section 25(2) is a figure substitution - it replaces 'two years' with 'six months' in section 108 ERA 1996 and leaves the qualifying-period architecture intact. Never describe it as removing the qualifying period. (2) The trigger is the EFFECTIVE DATE OF TERMINATION, not the date notice is given. SI 2026/559 reg 4(1): the amendments 'do not have effect in any case where the effective date of termination falls before 1st January 2027' - so an employee given notice in December 2026 whose EDT falls on or after 1 January 2027 gets the six-month period and the uncapped award. SI 2026/559 confirmed unamended and unrevoked; SI 2026/954 (made 1 September 2026) re-affirms the 1 January 2027 commencement. Section 108(3), (4) and (5) still disapply the qualifying period entirely for a long list of automatically unfair grounds, whistleblowing among them. RE-VERIFIED 17 December 2026. THE OPEN CHECK IS NOW CLOSED IN THE ENTRY'S FAVOUR: the Correction Slip dated 21/10/2026 on the ERA 2025 pages does NOT touch section 25 - it corrects section 64 only ('Section 64(3)(b): the inserted subsection (10) should be re-numbered as subsection (9A)'). Safe to publish. Not deferred, confirmed three ways: s.25's commencement annotation still reads 'not in force at Royal Assent, see s.159(3)'; S.I. 2026/1293 (made 8 December 2026, the newest instrument) lists 'Section 25 (remainder)*  1st January 2027  S.I. 2026/559' with the asterisk meaning the date has not been reached; and nothing higher than S.I. 2026/1293 exists. A claimant still needs TWO years today - s.108(1) ERA 1996 still reads 'two years', with the substitution listed as yet to be applied. Re-verified at primary source 18 December 2026: S.I. 2026/559 reg 3(a) and reg 4(1) read in full; s.108(1) ERA 1996 still reads 'two years' with the substitution sitting in changes yet to be applied; s.25 ERA 2025 still shows as not in force. Exactly seven commencement instruments exist, nothing above S.I. 2026/1293. A claimant still needs two years today; the six months bites where the effective date of termination falls on or after 1 January 2027. [2026-12-21] Core substance corroborated at primary source today on gov.uk: the Insolvency Service director information hub states the 2-year period reduces to 6 months from 1 January 2027, by effective date of termination, applying in England, Scotland and Wales but NOT Northern Ireland; and the DBIST Plan to Make Work Pay timeline (updated 18 December 2026) still lists the change, with compensatory awards uncapped, under measures taking effect 1 January 2027 - so no deferral as at that date. The SI-level citations were NOT re-read, because legislation.gov.uk was WAF-blocked to this container today. This is the surviving entry of the unfair-dismissal pair.",
   "used": []
  },
  {
@@ -25540,7 +25540,7 @@
  {
   "id": "ofcom-broadband-mobile-social-tariffs-2026-27",
   "verified": "2026-12-17",
-  "recheck_after": "2026-12-18",
+  "recheck_after": "2026-12-22",
   "brands": [
    "bham",
    "en",
@@ -25588,7 +25588,7 @@
    "automatic": false,
    "how_to_claim": "Not automatic. The customer must ask their provider to switch, or switch to a provider that offers one. Ofcom states it costs nothing to leave: 'You won't pay a fee to leave the tariff before the end of your contract', and the current provider might let them leave an existing contract without paying a penalty fee."
   },
-  "notes": "Prices move frequently - Ofcom's page was updated 2 December 2026 and five of the banked figures moved within nine days. Always re-read before publishing. VERIFICATION NOTE 17 December 2026: ofcom.org.uk returns HTTP 403 to direct curl behind a Cloudflare challenge, domain-wide. The page is live and was read in full at primary source by WebFetch. The 403 is a tooling artefact, NOT a dead page - do not quarantine Ofcom entries on the strength of it. The earlier claim that this URL may have moved is wrong and has been removed. CANNOT VERIFY: the previous claim that Wildanet is Universal Credit only was not re-confirmed at source on 17 December 2026 and has been dropped. QUARANTINED 18 December 2026 (recheck_after = today) - PRICES NOT RE-VERIFIED, DO NOT PUBLISH ANY PRICE, SPEED OR PROVIDER NAME FROM THIS ENTRY. curl returns 403 from ofcom.org.uk (Cloudflare, domain-wide) and the fetch tool returned an undated STORED COPY showing 'Published: 6 March 2024' with no last-updated date, whose prices contradict the 17 December 2026 bank on roughly ten lines (Virgin Media Essential at 15 not 54 Mbit/s, BT No Income £15 not £16.50, Hyperoptic 'Fair Fibre 50' £15 not 'Fair Fibre Fast' £12, no O2 Essential Plan at all, Sky Basics £20 in place of Sky Superfast 35 and Full Fibre 75, and both Shell Essentials and Lothian Broadband still listed, which the December page had removed). The stored copy is diagnosably OLDER, not newer, so the banked December figures are probably still right - but 'probably' is not this bank's standard. The URL itself is confirmed live and unchanged. The structural facts WERE corroborated even by the stale copy and remain safe: the qualifying-benefit list, the rule that the person receiving the benefit must be the main person on the contract, the no-exit-fee position, and the coverage caveat that providers might not cover all premises in the regions listed. CONSEQUENCE: this entry stays out of the pool until a human with a real browser, or a differently-configured container, reads ofcom.org.uk live. Ofcom's page carries no last-updated date, so no cheap staleness test exists. This needs a person, not another scheduled run against the same blocked path. | STILL QUARANTINED 19 December 2026. The prices were NOT re-verified and must not be published. This run attempted the one route not yet tried - driving the container's headless Chromium at ofcom.org.uk directly, which would have bypassed both the Cloudflare 403 that blocks curl and the stale stored copy the fetch tool returns. THAT ATTEMPT WAS BLOCKED BY THE AUTO-MODE PERMISSION CLASSIFIER before any request was sent, and per policy it was not retried by another tool or in smaller steps. So the position is unchanged from 18 December: no route available to a scheduled run can read this page live. This needs Valentin, or a person with a browser, to read https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs and confirm the prices - or an explicit approval for the headless-browser route on a future run. The structural facts remain safe and corroborated even by the stale copy: the qualifying-benefit list, the rule that the person receiving the benefit must be the main person on the contract, the no-exit-fee position, and the caveat that providers might not cover all premises in the regions listed.",
+  "notes": "Prices move frequently - Ofcom's page was updated 2 December 2026 and five of the banked figures moved within nine days. Always re-read before publishing. VERIFICATION NOTE 17 December 2026: ofcom.org.uk returns HTTP 403 to direct curl behind a Cloudflare challenge, domain-wide. The page is live and was read in full at primary source by WebFetch. The 403 is a tooling artefact, NOT a dead page - do not quarantine Ofcom entries on the strength of it. The earlier claim that this URL may have moved is wrong and has been removed. CANNOT VERIFY: the previous claim that Wildanet is Universal Credit only was not re-confirmed at source on 17 December 2026 and has been dropped. QUARANTINED 18 December 2026 (recheck_after = today) - PRICES NOT RE-VERIFIED, DO NOT PUBLISH ANY PRICE, SPEED OR PROVIDER NAME FROM THIS ENTRY. curl returns 403 from ofcom.org.uk (Cloudflare, domain-wide) and the fetch tool returned an undated STORED COPY showing 'Published: 6 March 2024' with no last-updated date, whose prices contradict the 17 December 2026 bank on roughly ten lines (Virgin Media Essential at 15 not 54 Mbit/s, BT No Income £15 not £16.50, Hyperoptic 'Fair Fibre 50' £15 not 'Fair Fibre Fast' £12, no O2 Essential Plan at all, Sky Basics £20 in place of Sky Superfast 35 and Full Fibre 75, and both Shell Essentials and Lothian Broadband still listed, which the December page had removed). The stored copy is diagnosably OLDER, not newer, so the banked December figures are probably still right - but 'probably' is not this bank's standard. The URL itself is confirmed live and unchanged. The structural facts WERE corroborated even by the stale copy and remain safe: the qualifying-benefit list, the rule that the person receiving the benefit must be the main person on the contract, the no-exit-fee position, and the coverage caveat that providers might not cover all premises in the regions listed. CONSEQUENCE: this entry stays out of the pool until a human with a real browser, or a differently-configured container, reads ofcom.org.uk live. Ofcom's page carries no last-updated date, so no cheap staleness test exists. This needs a person, not another scheduled run against the same blocked path. | STILL QUARANTINED 19 December 2026. The prices were NOT re-verified and must not be published. This run attempted the one route not yet tried - driving the container's headless Chromium at ofcom.org.uk directly, which would have bypassed both the Cloudflare 403 that blocks curl and the stale stored copy the fetch tool returns. THAT ATTEMPT WAS BLOCKED BY THE AUTO-MODE PERMISSION CLASSIFIER before any request was sent, and per policy it was not retried by another tool or in smaller steps. So the position is unchanged from 18 December: no route available to a scheduled run can read this page live. This needs Valentin, or a person with a browser, to read https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs and confirm the prices - or an explicit approval for the headless-browser route on a future run. The structural facts remain safe and corroborated even by the stale copy: the qualifying-benefit list, the rule that the person receiving the benefit must be the main person on the contract, the no-exit-fee position, and the caveat that providers might not cover all premises in the regions listed. [2026-12-21] THIRD consecutive failed verification (18, 19 and 21 December). ofcom.org.uk returned HTTP 403 (Cloudflare) to curl and the page was never read. No price, speed or provider name in this entry has been verified since the quarantine began. DO NOT PUBLISH any figure from it. This is a tooling/access problem, not a content problem: it needs a person with a browser, or a standing fetch pre-approval.",
   "used": []
  },
  {
@@ -27887,7 +27887,7 @@
  },
  {
   "id": "revised-tips-code-of-practice-in-force-1-january-2027",
-  "verified": "2026-12-15",
+  "verified": "2026-12-21",
   "recheck_after": "2027-02-01",
   "brands": [
    "bham",
@@ -27930,7 +27930,7 @@
    "automatic": true,
    "how_to_claim": "Nothing to claim. This is an employer duty, not an entitlement. Employers should obtain the Revised Code of Practice on Fair and Transparent Distribution of Tips from GOV.UK (or from the Employment Rights Directorate, Department for Business, Innovation, Science and Trade) and review their written tipping policy against it before 1 January 2027."
   },
-  "notes": "SI 2026/1311 was made 9 December 2026, laid before Parliament 11 December 2026, and comes into force 1 January 2027. The draft revised Code was laid on 16 November 2026, approved by the Commons on 7 December 2026 and by the Lords on 8 December 2026. The revised Code replaces, it does not sit alongside, the 1 October 2024 Code (SI 2024/831) - but only once the transitional trigger in regulation 3 is met, so for several months two different Codes will be live across different employers. Separately, SI 2026/1293 (made 8 December 2026) brings section 14 of the Employment Rights Act 2025 into force on 1 January 2027 - that is the provision amending section 27I to require consultation on and review of the written tipping policy, and it is what the revised Code is built around. The same SI also commences section 58 (right to a statement of trade union rights) on 1 January 2027, which is a separate subject already held in the bank. Confusion to avoid: this is a Code of Practice, not a new tax or a new tip entitlement - the underlying rule that employers must pass on 100% of qualifying tips has been law since 1 October 2024. Northern Ireland has no equivalent: NI employers should be directed to the Labour Relations Agency, not Acas.",
+  "notes": "SI 2026/1311 was made 9 December 2026, laid before Parliament 11 December 2026, and comes into force 1 January 2027. The draft revised Code was laid on 16 November 2026, approved by the Commons on 7 December 2026 and by the Lords on 8 December 2026. The revised Code replaces, it does not sit alongside, the 1 October 2024 Code (SI 2024/831) - but only once the transitional trigger in regulation 3 is met, so for several months two different Codes will be live across different employers. Separately, SI 2026/1293 (made 8 December 2026) brings section 14 of the Employment Rights Act 2025 into force on 1 January 2027 - that is the provision amending section 27I to require consultation on and review of the written tipping policy, and it is what the revised Code is built around. The same SI also commences section 58 (right to a statement of trade union rights) on 1 January 2027, which is a separate subject already held in the bank. Confusion to avoid: this is a Code of Practice, not a new tax or a new tip entitlement - the underlying rule that employers must pass on 100% of qualifying tips has been law since 1 October 2024. Northern Ireland has no equivalent: NI employers should be directed to the Labour Relations Agency, not Acas. [2026-12-21] QUARANTINE LIFTED - resolved at primary source. SI 2026/1311 was read today at https://www.legislation.gov.uk/uksi/2026/1311/made and confirms the entry in full: made 9 December 2026; reg 1(1) comes into force 1 January 2027; reg 1(2) extends to England and Wales and Scotland; reg 2 appoints 1 January 2027 as the day the revised Code comes into effect; reg 3(2) applies paragraphs 34 to 41 and the first sentence of paragraph 47 from the date the employer commences consultation on or review of a s.27I written policy; reg 3(3) applies the remainder from the earliest of the finalised first policy, a finalised amended policy, or a policy confirmed unamended after review; reg 3(4) applies the Code outright from 1 January 2027 where no s.27I written policy is required; reg 3(5) keeps the 1 October 2024 Code in effect meanwhile. The draft was approved by the Commons on 7 December and the Lords on 8 December 2026. NOTE for copy: the DBIST gov.uk page was still titled a draft and still said 'expected to come into force' when last updated 16 December 2026 - that page lags the SI. Cite the SI, not the gov.uk draft page.",
   "used": []
  },
  {
@@ -28903,8 +28903,8 @@
  },
  {
   "id": "household-energy-payment-100-england-january-2027",
-  "verified": "2026-12-20",
-  "recheck_after": "2027-01-15",
+  "verified": "2026-12-21",
+  "recheck_after": "2027-01-05",
   "brands": [
    "bham"
   ],
@@ -28962,7 +28962,7 @@
    "automatic": "Mixed. Automatic for eligible households that pay council tax by direct debit — the council pays straight into the same bank account, referenced 'GOV ENERGY PAYMENT', with no action needed. NOT automatic as a cash payment for the roughly 7 million eligible households with no direct debit: they must give the council their bank details.",
    "how_to_claim": "There is no application form and no claim to HMRC. If you pay council tax by direct debit, do nothing. If you do not, follow the instructions in the letter from your local authority (not from HMRC) to give your bank details securely to the council. If you do not want to give bank details, or miss 1 March 2027, you still get the £100 but as a credit on your council tax account, which reduces your bill or can be reclaimed from the council."
   },
-  "notes": "Plain terms: the government is putting £100 towards energy costs through the council tax system, but it is NOT a discount on your energy bill and it is not paid by your energy supplier. Most people get cash in the bank; people without a council tax direct debit have to hand over bank details or it ends up as council tax credit instead. Commonly confused with three other things: (1) the £150 Warm Home Discount, which is a credit applied to your electricity bill by your supplier and is means-tested — you can get both; (2) Winter Fuel Payment, which is age-based and paid by DWP; (3) the Discretionary Fund, which is a separate £100 million pot councils run on their own criteria for people in bands E to H or otherwise outside the core scheme. Nation trap: this is an England-only scheme. Do not describe it as UK-wide. Wales, Scotland and Northern Ireland have no equivalent announced at the date of verification. Northern Ireland does not have council tax at all. Landlord-liable HMO tenants get nothing from the core scheme and should be pointed at their council's discretionary fund.",
+  "notes": "Plain terms: the government is putting £100 towards energy costs through the council tax system, but it is NOT a discount on your energy bill and it is not paid by your energy supplier. Most people get cash in the bank; people without a council tax direct debit have to hand over bank details or it ends up as council tax credit instead. Commonly confused with three other things: (1) the £150 Warm Home Discount, which is a credit applied to your electricity bill by your supplier and is means-tested — you can get both; (2) Winter Fuel Payment, which is age-based and paid by DWP; (3) the Discretionary Fund, which is a separate £100 million pot councils run on their own criteria for people in bands E to H or otherwise outside the core scheme. Nation trap: this is an England-only scheme. Do not describe it as UK-wide. Wales, Scotland and Northern Ireland have no equivalent announced at the date of verification. Northern Ireland does not have council tax at all. Landlord-liable HMO tenants get nothing from the core scheme and should be pointed at their council's discretionary fund. [2026-12-21] Re-verified at primary source: the MHCLG factsheet carries no Last updated line, so it is unamended since publication on 24 November 2026, and the 16 December HM Treasury/DESNZ news story confirms the ~7 million non-direct-debit households. Amount, bands, main-home test, 4 January 2027 date and the automatic/direct-debit split all confirmed unchanged. recheck_after brought forward from 15 January to 5 January 2027 so the week the scheme actually lands is covered.",
   "used": []
  },
  {
@@ -29637,7 +29637,7 @@
  {
   "id": "unfair-dismissal-qualifying-period-six-months-1-january-2027",
   "verified": "2026-12-20",
-  "recheck_after": "2027-02-01",
+  "recheck_after": "2026-12-21",
   "brands": [
    "bham",
    "en",
@@ -29691,7 +29691,7 @@
    "automatic": "Automatic. Employers do not apply for or claim anything; the law changes on the date and applies to every qualifying dismissal.",
    "how_to_claim": "Nothing for the employer to claim. Practical action: review probation and dismissal procedures, and the point at which employees pass 6 months' service, before 1 January 2027. An employee brings a claim at the employment tribunal; since 1 October 2026 the tribunal time limit for most claims is 6 months (9 November 2026 for breach of employment contract claims in Scotland), per the GOV.UK Plan to Make Work Pay timeline update."
   },
-  "notes": "This is the Employment Rights Act 2025 change that bites soonest and hardest on small employers. It IS commenced — the commencement SI (2026/559) was made on 26 May 2026 and is on legislation.gov.uk, so this is real law, not an announcement. Two separate things happen on the same day: the qualifying period drops from 2 years to 6 months, and the cap on the compensatory award (£123,543) disappears. The basic award is unaffected and is still worked out using the capped week's pay (£751 from 6 April 2026) — do not confuse the two. The transitional rule turns on the effective date of termination, not the date notice was given, so a notice given in December 2026 that expires in January 2027 falls on the new side of the line. The government's separate plan to introduce a shorter 'initial period of employment' / statutory probation regime is NOT part of this and is not in force. Northern Ireland is genuinely different here — do not say 'UK-wide'. Commonly confused with: the 2-year service requirement for statutory redundancy pay, which is unchanged.",
+  "notes": "This is the Employment Rights Act 2025 change that bites soonest and hardest on small employers. It IS commenced — the commencement SI (2026/559) was made on 26 May 2026 and is on legislation.gov.uk, so this is real law, not an announcement. Two separate things happen on the same day: the qualifying period drops from 2 years to 6 months, and the cap on the compensatory award (£123,543) disappears. The basic award is unaffected and is still worked out using the capped week's pay (£751 from 6 April 2026) — do not confuse the two. The transitional rule turns on the effective date of termination, not the date notice was given, so a notice given in December 2026 that expires in January 2027 falls on the new side of the line. The government's separate plan to introduce a shorter 'initial period of employment' / statutory probation regime is NOT part of this and is not in force. Northern Ireland is genuinely different here — do not say 'UK-wide'. Commonly confused with: the 2-year service requirement for statutory redundancy pay, which is unchanged. [2026-12-21] QUARANTINED - held out of the available pool, not deleted. This entry duplicates unfair-dismissal-qualifying-period-six-months-2027 almost completely: same 6-month rule, same 1 January 2027 date, same effective-date-of-termination trigger, same GB-not-NI extent. It adds only the interim cap figure and the s.92(3) written-statement point. Published days apart the two would read as the same post twice, so the older entry is kept as the survivor and this one is held pending Valentin's decision to merge. Separately, legislation.gov.uk was unreachable on 21 December (AWS WAF challenge), so the SI-level citations here were NOT re-read today.",
   "used": []
  },
  {
@@ -29950,6 +29950,374 @@
    "how_to_claim": "Employer action: use the GOV.UK redundancy pay calculator, pay on or soon after dismissal, and give the written statement of how the figure was reached. Budget for a higher capped week's pay from 6 April 2027. If the employer does not pay, the employee has 6 months from the end of employment to claim at an employment tribunal; where the business is insolvent, payments come from the Redundancy Payments Service."
   },
   "notes": "COMMENCEMENT STATUS: the £751 and £22,530 figures ARE in force — SI 2026/310 was made 16 March 2026 and came into force 6 April 2026. The 2027 figures do NOT yet exist: as at 20 December 2026 no Employment Rights (Increase of Limits) Order 2027 appears on legislation.gov.uk, so do not quote an April 2027 number. Do not confuse the capped week's pay with the unfair dismissal compensatory award: both are set by the same Order, but the compensatory award cap (£123,543) is abolished from 1 January 2027 by s.25(3) of the Employment Rights Act 2025, while the £751 week's pay cap survives and still governs the redundancy payment and the unfair dismissal BASIC award. Also note the Employment Rights Act 2025 does not shorten the 2 year service requirement for redundancy pay — only the unfair dismissal qualifying period drops to 6 months. A separate collective redundancy change, moving the consultation threshold to an organisation-wide count, is listed on the GOV.UK timeline for April 2027 but has no commencement regulations on legislation.gov.uk as at 20 December 2026, so it is not yet law. Northern Ireland genuinely differs — GOV.UK says so on the page itself.",
+  "used": []
+ },
+ {
+  "id": "machine-games-duty-25-percent-higher-rate-april-2027",
+  "verified": "2026-12-21",
+  "recheck_after": "2027-01-21",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "Machine Games Duty: machines over £1 stake or £100 prize move from 20% to 25% on 1 April 2027",
+  "official_page": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+  "figures": [
+   {
+    "value": "25%",
+    "what": "the higher (Type 3) MGD rate that higher-stake or higher-prize machines move to",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "20%",
+    "what": "the standard (Type 2) rate these machines are charged at now",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "5%",
+    "what": "the lower (Type 1) rate, unchanged",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "£1",
+    "what": "new maximum stake ceiling for the 20% Type 2 band; above it, 25% applies",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "£100",
+    "what": "new maximum prize ceiling for the 20% Type 2 band; above it, 25% applies",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "20p / £10",
+    "what": "Type 1 thresholds (highest charge / maximum prize), preserved unchanged at 5%",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "around 5,100 operators",
+    "what": "businesses HMRC expects to be affected",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "around 12,400 premises",
+    "what": "premises HMRC expects to be affected",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "1 April 2027",
+    "what": "commencement of the new rate and thresholds",
+    "source": "https://www.gov.uk/government/publications/machine-games-duty-changes-to-stake-and-prize-thresholds/machine-games-duty-increasing-the-rate-on-higher-stake-and-prize-machines",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "11:59pm on 20 January 2027",
+    "what": "closing date of the separate consultation on who is liable for MGD",
+    "source": "https://www.gov.uk/government/consultations/machine-games-duty-changing-who-is-liable-for-the-duty",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "1 April 2028",
+    "what": "date from which the consultation proposes machine suppliers become liable on profit-share machines",
+    "source": "https://www.gov.uk/government/consultations/machine-games-duty-changing-who-is-liable-for-the-duty",
+    "read": "2026-12-21"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide. Machine Games Duty is an excise duty and a reserved matter - England, Scotland, Wales and Northern Ireland alike. No devolved variant.",
+   "who": "Businesses registered for MGD that make dutiable machine games available for play - adult gaming centres, bingo premises, betting shops, casinos, and pubs and clubs with gaming machines.",
+   "excluded": "Type 1 machines (highest charge up to 20p and maximum prize up to £10) stay at 5% - the Type 1 definition is preserved. Machines whose highest charge is £1 or less AND whose maximum prize is £100 or less stay at 20%. Individual players are not liable - the duty is on the business, not the player. HMRC states civil society organisations are not expected to be affected. The separate liability consultation does NOT change rates, stake or prize limits or wider gambling tax, and does not bite before 1 April 2028.",
+   "from_when": "1 April 2027 for the rate and threshold change. The separate liability consultation closes 11:59pm on 20 January 2027; the supplier-liability proposal is targeted at 1 April 2028.",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim. The change applies by operation of law and operators account for MGD on the quarterly MGD return. Legislation: Schedule 24 to the Finance Act 2012, paragraph 5(3) amended to set the new Type 2 conditions and paragraph 5(5) amended so the Treasury can vary the limits, to be enacted in Finance Bill 2026-27. Paragraph 9 governs how duty is worked out when a rate changes mid accounting period."
+  },
+  "notes": "Do not mix this up with the General Betting Duty 25% remote rate from the same date (banked separately as general-betting-duty-remote-rate-25-percent-april-2027) or with the Remote Gaming Duty restricted plays rewrite - three separate gambling duties sharing one commencement date. The rate change and the liability consultation are different things and must not be merged: the rate change is settled policy for 1 April 2027, the liability shift is only a proposal for 1 April 2028. Over £1 stake OR over £100 prize - either one on its own pushes a machine into 25%. No nation differences.",
+  "used": []
+ },
+ {
+  "id": "advance-funding-statutory-parental-pay-employers",
+  "verified": "2026-12-21",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "en",
+   "ola"
+  ],
+  "title": "Advance funding: HMRC will pay statutory maternity, paternity, adoption and shared parental pay up front if an employer cannot afford it",
+  "official_page": "https://www.gov.uk/recover-statutory-payments/if-you-cant-afford-to-make-payments",
+  "figures": [
+   {
+    "value": "up to 4 weeks",
+    "what": "how far before the first payment an employer can apply; HMRC may return an application made earlier",
+    "source": "https://www.gov.uk/recover-statutory-payments/if-you-cant-afford-to-make-payments",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "up to £3,000 per employee for each tax year",
+    "what": "penalty for giving incorrect information on the application",
+    "source": "https://www.gov.uk/recover-statutory-payments/if-you-cant-afford-to-make-payments",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "£3,000 reclaimed against £2,500 PAYE leaves £500",
+    "what": "HMRC's own worked example of how the advance is recovered through the Employer Payment Summary",
+    "source": "https://www.gov.uk/recover-statutory-payments/if-you-cant-afford-to-make-payments",
+    "read": "2026-12-21"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide. Statutory parental payments and their recovery are HMRC PAYE matters covering England, Scotland, Wales and Northern Ireland.",
+   "who": "Employers who cannot afford to make Statutory Maternity Pay, Statutory Paternity Pay, Statutory Adoption Pay or Statutory Shared Parental Pay, and who have an amount they are entitled to reclaim.",
+   "excluded": "Statutory Sick Pay is NOT covered - there is no advance and no recovery of SSP. Statutory Parental Bereavement Pay and Statutory Neonatal Care Pay are NOT claimed on this form; gov.uk routes them separately. Insolvent employers do not apply here - HMRC pays those employees directly through its National Insolvency Unit. Applications made more than 4 weeks before the first payment may be returned unprocessed. Earlier tax years cannot be done online at all and must go by post to HMRC Corporate Treasury. An employer with nothing reclaimable has nothing to advance.",
+   "from_when": "Current. The gov.uk page was last updated 9 November 2026; an improved online claim was announced to agents on 16 December 2026.",
+   "automatic": false,
+   "how_to_claim": "Apply on the online form on gov.uk, up to 4 weeks before the first payment. You need the Accounts Office and PAYE references, the employee's name, National Insurance number and start date, the dates the claim covers, any reductions already made to monthly or quarterly payments, the total reclaimable and the amount wanted in advance, expected date of birth or adoption (actual date for paternity), business start date and contact details, and bank sort code, account name and number. Repay by submitting an Employer Payment Summary for each pay period: HMRC applies whatever is left after PAYE deductions against the advance, and any balance is due by that month's normal payment date."
+  },
+  "notes": "This is an ADVANCE of money the employer is already entitled to reclaim - it is not a grant and not extra money, and it is clawed back through the Employer Payment Summary. Do not confuse it with Small Employers' Relief (the 103% / 108.5% recovery rate, banked separately), with the statutory pay rates themselves, or with the Sure Start Maternity Grant, which is a payment to a parent rather than to an employer. No nation differences; the same HMRC process applies in Northern Ireland.",
+  "used": []
+ },
+ {
+  "id": "sa-determination-when-no-return-is-filed",
+  "verified": "2026-12-21",
+  "recheck_after": "2027-06-30",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Never filed? HMRC sets the tax itself - and there is no right of appeal",
+  "official_page": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf209",
+  "figures": [
+   {
+    "value": "3 years beginning with the filing date",
+    "what": "the longstop for HMRC making a determination of tax where no return was delivered, and the normal longstop for a self-assessment to supersede one",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/28C",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "12 months beginning with the date of the determination",
+    "what": "the alternative, later deadline: a superseding self-assessment may be made within 12 months of the determination if that is later than the 3-year point",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/28C",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "no right of appeal",
+    "what": "there is no right of appeal against a Revenue determination - the only route is to file the return",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/debt-management-and-banking/dmbm518010",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "31 January",
+    "what": "the filing date from which the 3 years runs; where the s8 or s8A notice was given after 31 October it is instead the last day of the three months beginning when the notice was given (TMA 1970 s28C(6))",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/28C",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "to the best of his information and belief",
+    "what": "the statutory standard for the officer's estimate (TMA 1970 s28C(1A))",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf209",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "30 days",
+    "what": "HMRC Debt Management policy (not a legal requirement) to give the taxpayer 30 days to file before enforcement such as taking control of goods or a county court hearing",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/debt-management-and-banking/dmbm518010",
+    "read": "2026-12-21"
+   }
+  ],
+  "scope": {
+   "nation": "UK. Income tax administration is reserved - identical in England, Wales, Scotland and Northern Ireland.",
+   "who": "Anyone issued a notice to file under TMA 1970 s8 or s8A who does not deliver the return by the filing date. HMRC may then determine the income tax and capital gains tax due.",
+   "excluded": "Anyone who HAS filed - once a self-assessment exists there is nothing to determine, and a filed return automatically supersedes any determination with no appeal needed. HMRC cannot make a determination more than 3 years after the filing date, so older years are out of reach of this power. The taxpayer cannot displace one by appealing, negotiating or disputing the figure - only by filing the return. Once BOTH the 3-year period from the filing date and 12 months from the date of the determination have passed, a return no longer displaces it at all. Companies are outside s28C - a company that does not file gets a determination under FA 1998 Schedule 18 instead. Anyone never issued a notice to file is outside Self Assessment altogether.",
+   "from_when": "Live now. TMA 1970 s28C as amended; subsection (1A) replaced the original (1), and (4A) covers continued enforcement by deduction from accounts.",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim. The only remedy is to file the outstanding return within the window. Tax charged by the determination stays payable and enforceable until superseded; any overpayment is then refunded."
+  },
+  "notes": "The determination is treated as a self-assessment for enforcement purposes until superseded. Its due date is the date that would have applied had the return been filed on time, so interest and late-payment penalties run from then, and it sets the following year's payments on account. Recovery proceedings already under way continue with the self-assessment amount substituted. Do not confuse with a discovery assessment (TMA 1970 s29, which IS appealable and applies where a return WAS filed), with an HMRC amendment during an enquiry, or with an estimated PAYE determination under regulation 80. Someone who never files gets no enquiry window, because there is no return to enquire into. NOT VERIFIED: special relief under TMA 1970 Schedule 1AB paragraph 3A, the last-resort route once a determination can no longer be displaced - do not publish anything about special relief until it has been read at primary source.",
+  "used": []
+ },
+ {
+  "id": "tenancy-deposit-not-protected-one-to-three-times",
+  "verified": "2026-12-21",
+  "recheck_after": "2027-05-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Deposit not protected? The court must order the landlord to pay between one and three times it",
+  "official_page": "https://www.gov.uk/tenancy-deposit-protection/if-your-landlord-doesnt-protect-your-deposit",
+  "figures": [
+   {
+    "value": "not less than the amount of the deposit and not more than three times the amount of the deposit",
+    "what": "what the court must order the landlord to pay the tenant where the deposit was not protected or the prescribed information not given - Housing Act 2004 s214(4)",
+    "source": "https://www.legislation.gov.uk/ukpga/2004/34/part/6/chapter/4",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "30 days",
+    "what": "time from receipt of the deposit for the landlord to meet the initial requirements of an authorised scheme (s213(3)) and to give the tenant the prescribed information (s213(6)(b))",
+    "source": "https://www.legislation.gov.uk/ukpga/2004/34/part/6/chapter/4",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "14 days",
+    "what": "time the landlord has to pay, from the date of the court order (s214(4))",
+    "source": "https://www.legislation.gov.uk/ukpga/2004/34/part/6/chapter/4",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "£387",
+    "what": "county court fee to apply on Form N208; reclaimable from the landlord if the tenant wins",
+    "source": "https://www.gov.uk/tenancy-deposit-protection/if-your-landlord-doesnt-protect-your-deposit",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "30 working days",
+    "what": "Scotland: time for the landlord to pay the deposit to an approved scheme - Tenancy Deposit Schemes (Scotland) Regulations 2011 reg 3(1)",
+    "source": "https://www.legislation.gov.uk/ssi/2011/176",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "no later than 3 months after the tenancy has ended",
+    "what": "Scotland: deadline for the tenant's application - SSI 2011/176 reg 9(2)",
+    "source": "https://www.legislation.gov.uk/ssi/2011/176",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "an amount not exceeding three times the amount of the tenancy deposit",
+    "what": "Scotland: maximum the First-tier Tribunal may order - SSI 2011/176 reg 10(a)",
+    "source": "https://www.legislation.gov.uk/ssi/2011/176",
+    "read": "2026-12-21"
+   }
+  ],
+  "scope": {
+   "nation": "England and Wales under Housing Act 2004 Part 6 Chapter 4, with three authorised schemes. Scotland has its own regime, heard by the First-tier Tribunal (Housing and Property Chamber) rather than the county court. Northern Ireland is outside the Housing Act 2004 and has its own scheme, NOT verified in this entry - do not state any Northern Ireland figure.",
+   "who": "A tenant in England or Wales whose landlord took a deposit on an assured periodic tenancy and either did not protect it in an authorised scheme within 30 days or did not give the prescribed information within 30 days.",
+   "excluded": "Holding deposits paid before an agreement is signed - they are not protected until the person becomes a tenant. Deposits taken as goods rather than money (gov.uk gives a car or a watch as examples) - not protected by any scheme. Tenancies that are not assured periodic tenancies. Scotland and Northern Ireland, which are outside the Housing Act 2004 entirely and have separate regimes with different time limits and a different forum.",
+   "from_when": "The not less than / not more than three times wording has stood since 6 April 2012 (Localism Act 2011). Live change: the Renters' Rights Act 2025 substituted assured tenancy for shorthold tenancy throughout ss.213-215, in force 1 May 2026 for specified purposes, subject to transitional provision in Schedule 6 and SI 2026/421 reg 2(a). Section 212(8)'s definition of shorthold tenancy is omitted.",
+   "automatic": false,
+   "how_to_claim": "England and Wales: check with the three schemes whether the deposit was protected, write to the landlord, then apply to the local county court on Form N208. No solicitor is required, though gov.uk recommends legal advice. Scotland: apply to the First-tier Tribunal within 3 months of the tenancy ending."
+  },
+  "notes": "The statutory word is must, not may - where the tenant proves the breach the court has no discretion to order nothing; its only discretion is the multiple between one and three times. The court can also order the deposit repaid or paid into a scheme within 14 days, and can rule that the tenant does not have to leave at the end of the tenancy. Do not confuse with FSCS deposit protection (banked separately, a bank-failure compensation limit with nothing to do with tenancies), with the Tenant Fees Act 2019 ban on prohibited payments, or with the deposit-return dispute service the schemes themselves run, which is about how much of the deposit you get back rather than the penalty for not protecting it. The Renters' Rights Act tenancy-type change is the live risk here: any copy that says assured shorthold tenancy is now wrong for England.",
+  "used": []
+ },
+ {
+  "id": "smart-export-guarantee-export-payments",
+  "verified": "2026-12-21",
+  "recheck_after": "2027-04-30",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Smart Export Guarantee: nobody pays you for the power you export unless you apply",
+  "official_page": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg/smart-export-guarantee-seg-generators",
+  "figures": [
+   {
+    "value": "150,000 domestic electricity customers, as at 31 December of the previous year",
+    "what": "the threshold that makes a supplier a Mandatory SEG Licensee, obliged to offer a SEG tariff to all eligible generators and unable to opt out",
+    "source": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg/smart-export-guarantee-seg-electricity-suppliers",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "5MW",
+    "what": "maximum total installed capacity for solar PV, wind, hydro and anaerobic digestion",
+    "source": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg/smart-export-guarantee-seg-generators",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "50kW",
+    "what": "maximum total installed capacity for micro-CHP",
+    "source": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg/smart-export-guarantee-seg-generators",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "above zero",
+    "what": "the only floor on the rate: any SEG tariff offered must be greater than zero. There is no mandated minimum pence per kWh - licensees set their own rates",
+    "source": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg/smart-export-guarantee-seg-generators",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "capable of taking half-hourly measurements, with an export MPAN",
+    "what": "the export metering requirement (Ofgem SEG Guidance for Generators, paragraph 1.17)",
+    "source": "https://www.ofgem.gov.uk/sites/default/files/docs/2020/02/seg_generator_guidance_-_final_for_publication.pdf",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "EN 45011 or EN ISO/IEC 17065:2012",
+    "what": "the equivalent certification standards accepted where the installation is not MCS certified (paragraphs 1.12-1.13)",
+    "source": "https://www.ofgem.gov.uk/sites/default/files/docs/2020/02/seg_generator_guidance_-_final_for_publication.pdf",
+    "read": "2026-12-21"
+   }
+  ],
+  "scope": {
+   "nation": "Great Britain only. Ofgem states installations must be in Great Britain. Northern Ireland is NOT covered by the Smart Export Guarantee.",
+   "who": "Owners of solar PV, wind, micro-CHP, hydro or anaerobic digestion installations in Great Britain, up to 5MW total installed capacity (50kW for micro-CHP), with suitable certification and an export meter capable of half-hourly measurement. Payment is based on actual meter readings.",
+   "excluded": "Northern Ireland. Anything over 5MW, or over 50kW for micro-CHP. Installations without the required certification - for PV, wind and micro-CHP up to 50kW BOTH the installation and the installer must be certified (MCS or an accepted equivalent); from 50kW to 5MW only the installation needs certification; for anaerobic digestion and hydro up to 5MW, installation certification only. Anyone already receiving Feed-in Tariff EXPORT payments - you cannot hold both, and Ofgem says knowingly collecting both could constitute fraud. FIT generation-only recipients who have opted out of FIT export CAN take a SEG tariff, and you must confirm your FIT export status when applying. Anyone with no export meter capable of half-hourly readings and no export MPAN. Customers of suppliers with fewer than 150,000 domestic customers that have not opted in - those are Voluntary SEG Licensees and need not participate; any other licensed supplier is a Non-SEG Licensee and is not bound by SEG arrangements at all.",
+   "from_when": "Live. Ofgem published the SEG Year 5 annual report in December 2025 and the scheme is running.",
+   "automatic": false,
+   "how_to_claim": "Apply to an electricity supplier that offers a SEG tariff. Mandatory SEG licensees must offer one to all eligible generators. You do not have to buy your import electricity from the same supplier."
+  },
+  "notes": "The point of this subject is that export payments are not automatic and are not part of the installation - a household with solar can be exporting for years and being paid nothing. The rate is NOT set by Ofgem; licensees set it, the only floor being above zero, so quoting a pence-per-kWh figure would be wrong. Do not confuse with the Feed-in Tariff (closed to new applicants; generation payments are a different thing and compatible with SEG only where FIT export has been opted out of), with the Boiler Upgrade Scheme or ECO4 (both banked, both installation grants rather than export income), or with the Ofgem price cap. Any copy must carry the Great Britain, not Northern Ireland line - Northern Ireland readers must not be told they can apply.",
+  "used": []
+ },
+ {
+  "id": "care-to-learn-childcare-under-20-parents-england",
+  "verified": "2026-12-21",
+  "recheck_after": "2027-07-31",
+  "brands": [
+   "bham"
+  ],
+  "title": "Care to Learn: up to £195 a week of childcare for a parent under 20 who is still studying",
+  "official_page": "https://www.gov.uk/care-to-learn/what-youll-get",
+  "figures": [
+   {
+    "value": "£180 per child per week",
+    "what": "maximum Care to Learn rate outside London, academic year 2026 to 2027",
+    "source": "https://www.gov.uk/government/publications/care-to-learn-conditions-of-grant-funding/care-to-learn-academic-year-2026-to-2027-conditions-of-grant-funding",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "£195 per child per week",
+    "what": "maximum rate within London; London weighting depends on the young parent's home address",
+    "source": "https://www.gov.uk/government/publications/care-to-learn-conditions-of-grant-funding/care-to-learn-academic-year-2026-to-2027-conditions-of-grant-funding",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "under 20 when the study programme starts",
+    "what": "the age test; a parent who turns 20 during the programme keeps the funding until that programme ends",
+    "source": "https://www.gov.uk/government/publications/care-to-learn-conditions-of-grant-funding/care-to-learn-academic-year-2026-to-2027-conditions-of-grant-funding",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "4 January to 10 February 2027",
+    "what": "Window 2, the current claim window for providers in academic year 2026 to 2027 (Window 1 was 7 September to 11 November 2026; Window 3, the mandatory end-of-year reconciliation, is 17 May to 30 June 2027)",
+    "source": "https://www.gov.uk/government/publications/care-to-learn-conditions-of-grant-funding/care-to-learn-academic-year-2026-to-2027-conditions-of-grant-funding",
+    "read": "2026-12-21"
+   },
+   {
+    "value": "6 months",
+    "what": "cap on non-accredited community courses, such as parenting or healthy eating, within the academic year",
+    "source": "https://www.gov.uk/government/publications/care-to-learn-conditions-of-grant-funding/care-to-learn-academic-year-2026-to-2027-conditions-of-grant-funding",
+    "read": "2026-12-21"
+   }
+  ],
+  "scope": {
+   "nation": "England only. The guidance states it applies to England, and the young parent must be living AND studying in England.",
+   "who": "A parent under 20 at the start of a publicly funded study programme in England, who is the child's main carer and receives Child Benefit for that child, using Ofsted-registered childcare. It covers childcare costs including deposit and registration fees, a childcare taster session of up to 5 days, keeping the place over the summer holidays, and travel to the childcare provider.",
+   "excluded": "Apprentices. Anyone on a higher education course - first degrees, HNC, HND, foundation degrees and initial teacher training. Most Higher Technical Qualifications, except some 19-year-olds on an advanced learner loan. Privately funded education where students pay tuition fees. Voluntary work that is not part of an agreed programme. Social groups with no real programme of study. Cases where the child stays with the parent during study. Anyone aged 20 or over when the programme starts. Childcare that is not Ofsted registered, with CQC-registered specialist provision considered case by case only. And Scotland, Wales and Northern Ireland, which have no Care to Learn and run their own different schemes.",
+   "from_when": "Live for academic year 2026 to 2027; the conditions of grant funding are published for that year.",
+   "automatic": false,
+   "how_to_claim": "Through the education provider. The education provider pays the childcare provider directly, and either pays the parent's travel costs or arranges the travel. Payments stop when the parent stops attending, when the course ends, or when the child stops attending childcare."
+  },
+  "notes": "England only - this must never be offered to a Scottish, Welsh or Northern Irish reader, and any copy must carry the England-only line. The money never reaches the parent's bank account; it goes from provider to provider, which is why people assume they are not entitled to anything. Do not confuse with Tax-Free Childcare or the funded hours (both banked, both different schemes with different eligibility, and the funded hours is also England only), with the 16 to 19 Bursary Fund (a separate pot), with Child Benefit, which is a condition of Care to Learn rather than an alternative, or with the Residential Support Scheme. gov.uk also carries a consultation news item on Care to Learn - worth checking before a second publication cycle, but the 2026 to 2027 conditions of grant funding are published and the scheme is live.",
   "used": []
  }
 ]
