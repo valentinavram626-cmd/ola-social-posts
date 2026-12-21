@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ola-en-01-tip",
+    "kind": "tip",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Thought of the day",
+    "hero": "No business is built in a good week. It is built in the ordinary ones.",
+    "sub": "The job done properly, the call returned, the invoice sent the same day. Do that on an ordinary Tuesday and the good years look after themselves.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-02-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "<em>Thirty minutes</em>, free, with an accountant. Nothing to sign.",
+    "sub": "Bring whatever you have and whatever you want to ask. Filing and work on your own figures begin only if you decide to join us.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-03-acq",
+    "kind": "acq",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Come to Ola Accountancy",
+    "hero": "<em>One fee a month</em>, agreed with you before we start.",
+    "sub": "It covers the year-end accounts, the returns and the questions in between. Anything beyond that we agree with you first. We keep your filing dates, not you.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-04-joke",
+    "kind": "joke",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Joke of the day",
+    "setup": "No presents this year, we all agreed.",
+    "punch": "Everyone turned up with one anyway.",
+    "hook": "Gifts to staff and gifts to clients are not treated the same. Keep the receipts apart and we will sort out which is which.",
+    "cta": "Message us on WhatsApp 0330 133 1886"
+  },
+  {
+    "id": "ola-en-05-quote",
+    "kind": "quote",
+    "sizes": [
+      "feed"
+    ],
+    "slot": "Evening quote",
+    "line": "Money is like muck, not good except it be spread.",
+    "attrib": "Francis Bacon"
+  }
+]

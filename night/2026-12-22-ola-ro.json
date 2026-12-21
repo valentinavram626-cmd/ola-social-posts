@@ -1,0 +1,112 @@
+[
+ {
+  "id": "ola-ro-01-tip",
+  "kind": "tip",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gândul zilei",
+  "hero": "Oamenii țin minte cine le-a răspuns.",
+  "sub": "Săptămâna asta se amână aproape tot. Un răspuns scurt, dat azi și nu la anul, îți aduce omul înapoi în ianuarie.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-02-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Îți explicăm în română. Termenii rămân în engleză.",
+  "sub": "Self Assessment, Capital Gains Tax sau Companies House rămân pe numele lor englezești. Nu traducem acte oficiale; îți explicăm ce scrie în ele.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-03-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Vrei alt contabil? Actele vin la noi.",
+  "sub": "Noi scriem scrisoarea de predare și cerem actele firmei. Pe fostul contabil nu îl putem obliga să răspundă; afli imediat de la noi.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-04-acq",
+  "kind": "acq",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Vino la Ola Accountancy",
+  "hero": "Serile rămân ale tale. Hârtiile rămân la noi.",
+  "sub": "Noi urmărim facturile, chitanțele și termenele, ca tu să nu fii nevoit să le ții minte. Prima discuție e gratuită și ține 30 de minute.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-06-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Închizi firma cu <em>£13</em> online. Condițiile sunt altă treabă.",
+  "sub": "Cererea se face cu formularul DS01 și nu se poate depune dacă în ultimele 3 luni firma a făcut comerț ori și-a schimbat numele.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-07-edu",
+  "kind": "edu",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Educație financiară cu Ola Accountancy",
+  "hero": "Conturi fără audit? Numai cu <em>două condiții din trei</em>.",
+  "sub": "Praguri: £15 milioane vânzări, £7,5 milioane total bilanț, 50 de angajați, pentru perioade contabile începute de la 6 aprilie 2025. Grupurile au reguli proprii.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-08-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma zilei",
+  "setup": "— Ai un sistem pentru actele firmei?",
+  "punch": "— Da. Torpedoul.",
+  "hook": "Chitanțele pe hârtie termică se șterg în câteva luni. Adu-le cum sunt, cât se mai citesc, și ne ocupăm noi de ele.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-09-joke",
+  "kind": "joke",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Gluma serii",
+  "setup": "Moș Crăciun a vrut sania pe firmă.",
+  "punch": "Renii nu dau chitanță.",
+  "hook": "Fără chitanță, cheltuiala nu există în acte. Cere chitanțe și pentru sumele mici: ele fac diferența la final.",
+  "cta": "Scrie-ne pe WhatsApp la 0330 133 1886"
+ },
+ {
+  "id": "ola-ro-10-quote",
+  "kind": "quote",
+  "sizes": [
+   "feed",
+   "story"
+  ],
+  "slot": "Citatul serii",
+  "line": "Nimic nu îți poate aduce liniște în afară de tine însuți.",
+  "attrib": "Ralph Waldo Emerson",
+  "line_size": 76
+ }
+]
