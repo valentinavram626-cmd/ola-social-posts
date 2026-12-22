@@ -29640,8 +29640,8 @@
  },
  {
   "id": "unfair-dismissal-qualifying-period-six-months-1-january-2027",
-  "verified": "2026-12-20",
-  "recheck_after": "2026-12-21",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-01",
   "brands": [
    "bham",
    "en",
@@ -29654,37 +29654,37 @@
     "value": "6 months",
     "what": "New qualifying period of continuous employment for the ordinary right not to be unfairly dismissed. Employment Rights Act 2025 s.25(2) replaces \"two years\" with \"six months\" in s.108(1) and (2) of the Employment Rights Act 1996.",
     "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/25",
-    "read": "2026-12-20"
+    "read": "2026-12-22"
    },
    {
     "value": "1 January 2027",
     "what": "Commencement date. The Employment Rights Act 2025 (Commencement No. 4 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/559), reg.3, brings s.25 and Schedule 3 into force (so far as not already in force) on 1 January 2027.",
     "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
-    "read": "2026-12-20"
+    "read": "2026-12-22"
    },
    {
     "value": "Effective date of termination on or after 1 January 2027",
     "what": "The transitional test in SI 2026/559 reg.4: the change applies where an employee is dismissed before 1 January 2027 but the effective date of termination falls on or after it; it does NOT apply where the effective date of termination falls before 1 January 2027.",
     "source": "https://www.legislation.gov.uk/uksi/2026/559/made",
-    "read": "2026-12-20"
+    "read": "2026-12-22"
    },
    {
     "value": "Cap removed entirely",
     "what": "ERA 2025 s.25(3) omits s.124 of the Employment Rights Act 1996 (limit of compensatory award), so from 1 January 2027 the compensatory award for unfair dismissal is uncapped.",
     "source": "https://www.legislation.gov.uk/ukpga/2025/36/section/25",
-    "read": "2026-12-20"
+    "read": "2026-12-22"
    },
    {
     "value": "£123,543",
     "what": "The compensatory award cap that applies until it is abolished — the figure substituted into s.124(1ZA)(a) ERA 1996 by the Employment Rights (Increase of Limits) Order 2026 (SI 2026/310) for cases with an appropriate date on or after 6 April 2026.",
     "source": "https://www.legislation.gov.uk/uksi/2026/310/made",
-    "read": "2026-12-20"
+    "read": "2026-12-22"
    },
    {
     "value": "6 months",
     "what": "Written statement of reasons for dismissal: Sch.3 para.1(2) ERA 2025 also cuts the qualifying period in s.92(3) ERA 1996 from two years to six months, from the same date.",
     "source": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/3",
-    "read": "2026-12-20"
+    "read": "2026-12-22"
    }
   ],
   "scope": {
@@ -29695,7 +29695,7 @@
    "automatic": "Automatic. Employers do not apply for or claim anything; the law changes on the date and applies to every qualifying dismissal.",
    "how_to_claim": "Nothing for the employer to claim. Practical action: review probation and dismissal procedures, and the point at which employees pass 6 months' service, before 1 January 2027. An employee brings a claim at the employment tribunal; since 1 October 2026 the tribunal time limit for most claims is 6 months (9 November 2026 for breach of employment contract claims in Scotland), per the GOV.UK Plan to Make Work Pay timeline update."
   },
-  "notes": "This is the Employment Rights Act 2025 change that bites soonest and hardest on small employers. It IS commenced — the commencement SI (2026/559) was made on 26 May 2026 and is on legislation.gov.uk, so this is real law, not an announcement. Two separate things happen on the same day: the qualifying period drops from 2 years to 6 months, and the cap on the compensatory award (£123,543) disappears. The basic award is unaffected and is still worked out using the capped week's pay (£751 from 6 April 2026) — do not confuse the two. The transitional rule turns on the effective date of termination, not the date notice was given, so a notice given in December 2026 that expires in January 2027 falls on the new side of the line. The government's separate plan to introduce a shorter 'initial period of employment' / statutory probation regime is NOT part of this and is not in force. Northern Ireland is genuinely different here — do not say 'UK-wide'. Commonly confused with: the 2-year service requirement for statutory redundancy pay, which is unchanged. [2026-12-21] QUARANTINED - held out of the available pool, not deleted. This entry duplicates unfair-dismissal-qualifying-period-six-months-2027 almost completely: same 6-month rule, same 1 January 2027 date, same effective-date-of-termination trigger, same GB-not-NI extent. It adds only the interim cap figure and the s.92(3) written-statement point. Published days apart the two would read as the same post twice, so the older entry is kept as the survivor and this one is held pending Valentin's decision to merge. Separately, legislation.gov.uk was unreachable on 21 December (AWS WAF challenge), so the SI-level citations here were NOT re-read today.",
+  "notes": "This is the Employment Rights Act 2025 change that bites soonest and hardest on small employers. It IS commenced - the commencement SI (2026/559) was made on 26 May 2026 and is on legislation.gov.uk, so this is real law, not an announcement. Two separate things happen on the same day: the qualifying period drops from 2 years to 6 months, and the cap on the compensatory award (£123,543) disappears. The basic award is unaffected and is still worked out using the capped week's pay (£751 from 6 April 2026) - do not confuse the two. The transitional rule turns on the effective date of termination, not the date notice was given, so a notice given in December 2026 that expires in January 2027 falls on the new side of the line. The government's separate plan to introduce a shorter 'initial period of employment' / statutory probation regime is NOT part of this and is not in force. Northern Ireland is genuinely different here - do not say 'UK-wide'. Commonly confused with: the 2-year service requirement for statutory redundancy pay, which is unchanged. [2026-12-22 RE-VERIFIED AT PRIMARY SOURCE - QUARANTINE LIFTED ON THE LEGAL POINTS] legislation.gov.uk was reachable today and every citation in this entry was re-read. NOTHING HAS CHANGED. Specifically: (1) SI 2026/559 read in full at https://www.legislation.gov.uk/uksi/2026/559/made - still the original as-made version, reg.3 still commences s.25 and Sch.3 on 1 January 2027, reg.4(1)(a)/(b) transitional test still turns on the effective date of termination, reg.2 still commences s.25(5) (partially) and Sch.3 para.5 on 1 July 2026. (2) The SI has NOT been amended or revoked: https://www.legislation.gov.uk/changes/affected/uksi/2026/559/data.htm returns 0 results ('changes that affect UK Statutory Instruments in 2026 numbered 559 made by all legislation has returned 0 results'). (3) The s.25 'Changes to legislation' banner says s.25 'is up to date with all changes known to be in force on or before 17 December 2026', and the only outstanding changes listed are 's. 25(1)-(4) coming into force by S.I. 2026/559 reg. 3(a)' and 's. 25(5) coming into force by S.I. 2026/559 reg. 3(a)' - i.e. no amendment and no later commencement SI has displaced 2026/559. (4) s.25(3) still reads 'Omit section 124 (limit of compensatory award etc)', and s.124 ERA 1996 still carries the pending effect 's. 124 omitted by 2025 c. 36 s. 25(3)'. (5) s.108(1) ERA 1996 still reads 'two years' today, confirming the change has not yet taken effect. (6) SI 2026/310 re-read at https://www.legislation.gov.uk/uksi/2026/310/made - the Schedule still substitutes £123,543 for £118,223 in s.124(1ZA)(a) ERA 1996; the Order is unamended and unrevoked (changes/affected/uksi/2026/310 returns 0 results), so £123,543 is still the cap in force until abolition. NOT RE-READ TODAY (outside the scope of this recheck, carried over from 20 December and still attributed to its source in how_to_claim): the GOV.UK Plan to Make Work Pay tribunal time-limit point. [DUPLICATION FLAG - STILL OPEN, NOT A VERIFICATION PROBLEM] This entry still overlaps unfair-dismissal-qualifying-period-six-months-2027 almost completely: same 6-month rule, same 1 January 2027 date, same effective-date-of-termination trigger, same GB-not-NI extent. It adds only the interim cap figure and the s.92(3) written-statement point. Published days apart the two would read as the same post twice. The law here is fully verified; what is still pending is Valentin's editorial decision to merge the two or retire one.",
   "used": []
  },
  {
@@ -30322,6 +30322,546 @@
    "how_to_claim": "Through the education provider. The education provider pays the childcare provider directly, and either pays the parent's travel costs or arranges the travel. Payments stop when the parent stops attending, when the course ends, or when the child stops attending childcare."
   },
   "notes": "England only - this must never be offered to a Scottish, Welsh or Northern Irish reader, and any copy must carry the England-only line. The money never reaches the parent's bank account; it goes from provider to provider, which is why people assume they are not entitled to anything. Do not confuse with Tax-Free Childcare or the funded hours (both banked, both different schemes with different eligibility, and the funded hours is also England only), with the 16 to 19 Bursary Fund (a separate pot), with Child Benefit, which is a condition of Care to Learn rather than an alternative, or with the Residential Support Scheme. gov.uk also carries a consultation news item on Care to Learn - worth checking before a second publication cycle, but the 2026 to 2027 conditions of grant funding are published and the scheme is live.",
+  "used": []
+ },
+ {
+  "id": "vat-reverse-charge-overseas-services-wholly-exempt-businesses-remain-registrable",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-03-01",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Reverse charge on overseas services: wholly exempt UK businesses will stay VAT registered after all",
+  "official_page": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad/vat-reverse-charge-on-services-received-from-abroad",
+  "figures": [
+   {
+    "value": "22 December 2026",
+    "what": "Date HMRC updated Revenue and Customs Brief 17 (2026) to add the wholly exempt business position. The brief was first published 15 December 2026. HMRC's own change note reads: 'Information has been added after an amendment to the Finance Bill which allows businesses exempt from registering for VAT to remain registered, and continue to account for UK VAT on relevant services received overseas.'",
+    "source": "https://www.gov.uk/api/content/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "1 April 2027",
+    "what": "Date the reformed business to business reverse charge for services received from overseas is due to take effect, subject to the legislation completing its passage through Parliament.",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad/vat-reverse-charge-on-services-received-from-abroad",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "wholly exempt businesses remain registrable",
+    "what": "The government amendment to the Finance Bill. HMRC: 'the government has amended the Finance Bill so that wholly exempt businesses remain registrable and continue to account for UK VAT on relevant services they receive from overseas' - this covers UK customers whose liability to register for VAT arises solely from the reverse charge.",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad/vat-reverse-charge-on-services-received-from-abroad",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "no registration threshold",
+    "what": "Overseas businesses with no UK establishment are not entitled to the normal UK VAT registration threshold and are required to register and account for UK VAT from their first taxable supply in the UK.",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad/vat-reverse-charge-on-services-received-from-abroad",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "section 9(4) VATA 1994",
+    "what": "The 'relevant establishment' test HMRC points to where an overseas supplier also has a UK establishment. If the overseas and UK establishments are the same legal entity, the reverse charge VAT is accounted for by the existing UK VAT registration; if not, the overseas business registers as a Non-Established Taxable Person (NETP).",
+    "source": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad/vat-reverse-charge-on-services-received-from-abroad",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "United Kingdom (England, Wales, Scotland and Northern Ireland) - VAT on services is UK-wide and the Northern Ireland Protocol/Windsor Framework goods rules do not change the place of supply of services",
+   "who": "UK businesses whose own supplies are wholly VAT exempt (for example insurance and finance intermediaries, and some health, welfare and education providers) that buy services from overseas suppliers where the place of supply is the UK, and whose only reason for being liable to register for VAT is the reverse charge on those purchases. Under the headline 1 April 2027 reform the reverse charge was to apply only where the UK customer is VAT registered, which would have taken these businesses out of the reverse charge and handed the VAT obligation to the overseas supplier. The Finance Bill amendment reverses that for them: they stay registrable and keep self-accounting for UK VAT on relevant overseas services. Also read this if you are an overseas business supplying services to UK customers, or a UK adviser or agent acting for either side.",
+   "excluded": "UK businesses that are already VAT registered because they make taxable supplies are NOT affected by this carve-out - nothing changes for them, they carry on applying the existing reverse charge rules and should make sure overseas suppliers hold their UK VAT number. UK businesses that are not VAT registered and are not wholly exempt (the ordinary small trader or sole trader below the registration threshold) are NOT covered by the carve-out: from 1 April 2027 the overseas supplier becomes responsible for charging and accounting for any UK VAT on their purchases instead. Private consumers are excluded - the reform does not change business to consumer obligations. Overseas suppliers with no UK establishment are excluded from the normal registration threshold entirely and must register from their first UK taxable supply. The reform does not change the place of supply rules, so services whose place of supply is not the UK, and services that are not liable to UK VAT, are outside it - HMRC states plainly that the reform 'does not mean that every service supplied from overseas to a UK customer attracts UK VAT'. Finally, none of this is law yet: it is excluded from effect unless and until the Finance Bill completes its passage through Parliament.",
+   "from_when": "1 April 2027, subject to the legislation completing its passage through Parliament. HMRC describes Revenue and Customs Brief 17 (2026) as 'an advance notification of the announced change, not a replacement for detailed VAT guidance', and says further guidance will be published ahead of the change.",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim and no application. A wholly exempt business that is already VAT registered because of the reverse charge simply stays registered and keeps declaring the reverse charge VAT on its VAT return. A wholly exempt business not yet registered must register for VAT in the normal way once the reverse charge takes it over the registration test. HMRC's practical point for anyone newly registering: you must account for VAT from your effective date of registration but cannot show VAT on invoices until you receive your VAT number, so you adjust prices to cover the VAT due and reissue the affected invoices once the number arrives."
+  },
+  "notes": "The thing to watch is the direction of travel, which changed twice. Budget 2026 announced that from 1 April 2027 the business to business reverse charge on overseas services would apply only where the UK customer is VAT registered, with overseas suppliers charging UK VAT to everyone else. Businesses asked HMRC what that meant for wholly exempt UK customers whose only registration trigger is the reverse charge. HMRC's answer, added to the brief on 22 December 2026, is that the government has amended the Finance Bill so those businesses remain registrable and keep accounting for the VAT themselves. So a wholly exempt business should not assume the reform lets it deregister or stop self-accounting. HMRC did not change input tax recovery in this brief - recovery still depends on the normal rules, so a wholly exempt business is likely to be bearing this VAT as a cost rather than reclaiming it; check the position against the partial exemption rules rather than assuming. Two further points HMRC added on 22 December: overseas suppliers relying on a UK customer's VAT number are expected to make 'reasonable, proportionate checks' using HMRC's check a UK VAT number service, with HMRC not prescribing how often or how thoroughly; and where VAT has been charged incorrectly because of a misunderstanding about registration status, the existing error correction route in VAT Notice 700/45 generally applies, with more detail promised when the updated reverse charge guidance is published. Nation note: this is a UK-wide VAT measure, identical in England, Wales, Scotland and Northern Ireland - there is no devolved variation, unlike council tax or business rates reliefs.",
+  "used": []
+ },
+ {
+  "id": "sa-notice-to-file-issued-late-three-month-filing-deadline",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "If HMRC sent your tax return notice late, your filing deadline is 3 months from the notice - but the payment deadline is still 31 January",
+  "official_page": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+  "figures": [
+   {
+    "value": "3 months beginning with the date of the notice",
+    "what": "Filing deadline (paper or online) where HMRC gives the notice to file for 2025-26 after 31 October 2026 - TMA 1970 s8(1G), Exception 2",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/8",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "3 months beginning with the date of the notice (paper only); online stays 31 January",
+    "what": "Where the notice is given after 31 July 2026 but on or before 31 October 2026 - TMA 1970 s8(1F), Exception 1",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/8",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "11:59pm on 31 January 2027",
+    "what": "Payment deadline for 2025-26 tax - unchanged even when the filing deadline is extended because you registered after 5 October 2026",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "5 October 2026",
+    "what": "Deadline to tell HMRC you need to file for 2025-26; register after this and HMRC issues a letter or email with a filing deadline 3 months from its date",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "31 October 2026 / 31 January 2027",
+    "what": "The ordinary paper and online deadlines in TMA 1970 s8(1D) that these exceptions displace",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/8",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide (England, Scotland, Wales and Northern Ireland - Self Assessment is a reserved HMRC tax)",
+   "who": "Individuals given a notice to file under TMA 1970 s8, and trustees under s8A, where HMRC issued that notice after 31 July in the year following the tax year - typically people who registered for Self Assessment after 5 October 2026, or whom HMRC brought into Self Assessment late",
+   "excluded": "Anyone whose notice to file was issued on or before 31 July 2026 - they get no extension and the ordinary 31 October 2026 (paper) and 31 January 2027 (online) dates apply. The extension does NOT extend the deadline to pay the tax, which stays 31 January 2027, so late payment interest and the 5% late payment penalties run from the normal dates. It does not extend the 30 December 2026 deadline for having an underpayment coded out through PAYE. Partnership returns are governed separately by TMA 1970 s12AA(4D)-(4E), not by s8.",
+   "from_when": "In force for the 2025-26 return cycle; TMA 1970 s8(1D)-(1G) has applied since Finance Act 2007",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim. The later filing date is set by the notice itself - the letter or email HMRC sends after a late registration states it. Keep that notice: the date on it is what any penalty appeal turns on."
+  },
+  "notes": "This is the point people get wrong in January: the FILING deadline can move, the PAYMENT deadline does not. The two questions are separate. Note also the asymmetry in Exception 1 - a notice issued between 1 August and 31 October gives extra time for a PAPER return only; the online date is still 31 January. Same rule and same wording across all four nations. Trustees of registered pension schemes and non-resident companies have a separate rule entirely: paper return by 31 January 2027, no online filing option (gov.uk deadlines page).",
+  "used": []
+ },
+ {
+  "id": "sa-hmrc-withdrawal-of-notice-to-file-cancels-the-return-and-the-penalty",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "If you no longer need to file, HMRC can withdraw the notice to file - and that can cancel the £100 penalty too",
+  "official_page": "https://www.gov.uk/self-assessment-tax-returns/no-longer-need-to-send-a-tax-return",
+  "figures": [
+   {
+    "value": "2 years beginning with the end of the tax year",
+    "what": "The 'withdrawal period' within which HMRC may withdraw a notice to file - TMA 1970 s8B(6)(a); so for 2025-26 that runs to 5 April 2028, extendable in exceptional circumstances",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/8B",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Cancellation from the date specified in the withdrawal notice",
+    "what": "A s8B withdrawal notice may include provision cancelling liability to a late filing penalty - FA 2009 Sch 55 para 17A",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Before 31 January",
+    "what": "HMRC says it needs time to review the request before the 31 January deadline, and you may get a penalty if you do not tell them early enough",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/no-longer-need-to-send-a-tax-return",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide (England, Scotland, Wales and Northern Ireland)",
+   "who": "Anyone given a notice to file under TMA 1970 s8 (individuals) or s8A (trustees) who no longer meets Self Assessment criteria - for example they have stopped being self-employed, stopped renting out property, or no longer pay the High Income Child Benefit Charge. HMRC may withdraw the notice at the person's request or on its own initiative.",
+   "excluded": "The notice CANNOT be withdrawn if you have already made a return in response to it (TMA 1970 s8B(3)(a)), or if HMRC has already served you with a determination under TMA 1970 s28C (s8B(3)(b)) - so filing a return you did not need, or leaving it until HMRC determines the tax, closes this door. It cannot be withdrawn after the 2-year withdrawal period unless HMRC determines an extended period in exceptional circumstances. Withdrawal does not stop HMRC issuing a fresh notice to file for the same year (s8B(7)). Cancellation of the penalty is discretionary - s8B(8) and Sch 55 para 17A say the withdrawal notice 'may' include it, not must. Agents cannot use the online service and must phone or write to HMRC.",
+   "from_when": "TMA 1970 s8B has applied since Finance Act 2013 Sch 51; amended by Finance Act 2016 s169 to let HMRC withdraw on its own initiative",
+   "automatic": false,
+   "how_to_claim": "Tell HMRC through the online 'no longer need to send a tax return' service at gov.uk (sign in required), or phone or write. HMRC then decides and, if it agrees, gives a written withdrawal notice specifying the date of withdrawal."
+  },
+  "notes": "The practical order matters and is the thing people get backwards: ask for the notice to be withdrawn BEFORE you file, because once a return is made in response to the notice withdrawal is statutorily blocked. Same rule in all four nations. Separately, s8B(8) now also cross-refers to FA 2021 Sch 24 and Sch 25 for taxpayers inside the new points-based penalty regime, so the cancellation route is being re-pointed as Making Tax Digital for Income Tax rolls out from April 2026/April 2027 - worth re-reading the section at that point.",
+  "used": []
+ },
+ {
+  "id": "sa-penalty-special-reduction-what-hmrc-will-not-accept",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Special reduction: the second route to getting a tax penalty cut - and the two things the law says can never count",
+  "official_page": "https://www.gov.uk/hmrc-internal-manuals/compliance-handbook/ch170600",
+  "figures": [
+   {
+    "value": "FA 2009 Sch 55 para 16(1)",
+    "what": "HMRC may reduce a late filing penalty under any paragraph of the Schedule if it thinks it right because of special circumstances",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Ability to pay - excluded by statute",
+    "what": "FA 2009 Sch 55 para 16(2)(a): 'special circumstances' does not include ability to pay",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "One taxpayer's lost revenue balanced by another's overpayment - excluded by statute",
+    "what": "FA 2009 Sch 55 para 16(2)(b)",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Staying the penalty, or a compromise in proceedings",
+    "what": "Forms a 'reduction' can take under FA 2009 Sch 55 para 16(3)",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Specialist Technical Team authority required",
+    "what": "HMRC caseworkers must not give a special reduction without authority from the Specialist Technical Team (CH175000)",
+    "source": "https://www.gov.uk/hmrc-internal-manuals/compliance-handbook/ch170600",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide (England, Scotland, Wales and Northern Ireland)",
+   "who": "Anyone HMRC has charged a penalty under FA 2009 Sch 55 - the £100 late filing penalty, the £10 daily penalties, and the 6-month and 12-month penalties - whose circumstances are genuinely outside what the penalty legislation already provides for, or where applying the penalty law strictly would produce a result contrary to its clear compliance intention",
+   "excluded": "By statute: ability to pay, and a potential loss of revenue from one person being balanced by a potential overpayment by another. By HMRC's own manual (CH170600, CH170900): anything that already amounts to a reasonable excuse, or reasonable care in the case of an inaccuracy - because then no penalty is due at all and there is nothing to reduce; the usual 'telling, helping and giving access' factors already counted in the reduction for quality of disclosure; the fact that a prompted disclosure has been re-classified as unprompted on the same facts; a loss of revenue in one accounting period balanced by an overstatement in another; and the fact that the underlying tax liability has been paid. It is a discretion, not an entitlement - no one is 'eligible' as of right.",
+   "from_when": "FA 2009 Sch 55 para 16 in force for Self Assessment returns since 6 April 2011",
+   "automatic": false,
+   "how_to_claim": "HMRC must consider it when it charges and when it reviews a penalty. In practice you raise it in the appeal or review letter, separately from and in addition to reasonable excuse, setting out why the circumstance is special and not already covered by the penalty rules."
+  },
+  "notes": "This is a genuinely different argument from reasonable excuse and the two should be pleaded separately - reasonable excuse means no penalty arises; special reduction means a penalty arises but is cut. The most common wasted argument in January is 'I could not afford it': the statute rules that out in terms. So does 'but I have paid the tax now' (CH170600). Same rules in all four nations. CH170800 carries HMRC's own worked examples of where special circumstances may exist.",
+  "used": []
+ },
+ {
+  "id": "sa-penalty-30-day-payment-window-and-appeal-postponement",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "A tax penalty is payable within 30 days of the notice - but appealing it postpones paying the penalty (not the tax)",
+  "official_page": "https://www.gov.uk/self-assessment-tax-returns/penalties",
+  "figures": [
+   {
+    "value": "30 days beginning with the day the notification is issued",
+    "what": "Statutory deadline to pay a penalty charged under any paragraph of FA 2009 Sch 55 - para 18(2)",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Within 30 days of the date on the penalty notice",
+    "what": "HMRC's own guidance wording of the same deadline",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/penalties",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "No requirement to pay before the appeal is determined",
+    "what": "FA 2009 Sch 55 para 21(2)(a) - an appeal against a penalty assessment does not require the penalty to be paid before it is determined",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Penalty assessment enforceable as if it were an assessment to tax",
+    "what": "FA 2009 Sch 55 para 18(3)(b) - and it may be combined with an assessment to tax under para 18(3)(c)",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Supplementary and amended assessments",
+    "what": "HMRC may raise a supplementary assessment if the first understated the tax (para 18(4)), and may amend downwards if the liability is found excessive (para 18(5)-(6)) - but an amendment does not change when the penalty must be paid (para 18(7)(a))",
+    "source": "https://www.legislation.gov.uk/ukpga/2009/10/schedule/55",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide (England, Scotland, Wales and Northern Ireland)",
+   "who": "Anyone assessed a Self Assessment late filing penalty under FA 2009 Sch 55, and anyone appealing one under Sch 55 para 20 against either the fact that a penalty is payable or its amount",
+   "excluded": "The postponement in para 21(2)(a) covers ONLY the penalty. It does not postpone the tax itself, the payments on account, late payment interest or the 5% late payment penalties - those keep running while the appeal is open, so appealing a £100 filing penalty buys no time on the tax bill. It does not apply to any other matter expressly provided for by TMA 1970 (para 21(2)(b)). It does not relieve you of filing the outstanding return. A downward amendment of a penalty assessment does not reset the 30-day payment clock (para 18(7)(a)).",
+   "from_when": "FA 2009 Sch 55 paras 18, 20 and 21 in force for Self Assessment since 6 April 2011",
+   "automatic": false,
+   "how_to_claim": "The 30-day payment deadline is automatic from the notice. The postponement follows from making the appeal - appeal in writing to HMRC (form SA370 or online where offered) within the appeal time limit stated on the penalty notice."
+  },
+  "notes": "Two separate clocks people merge in February: the tax was due 31 January 2027 and keeps accruing interest; the penalty is due 30 days from its own notice and stops being payable while an appeal against it is live. HMRC still expects the return to be filed - the daily penalties under Sch 55 para 4 keep building until it is. Same rules across all four nations. Different penalty rules apply to anyone already inside Making Tax Digital for Income Tax.",
+  "used": []
+ },
+ {
+  "id": "partnership-return-deadline-where-a-company-is-a-partner",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "A partnership with a company as a partner does not have a 31 January deadline - it files 12 months from the accounting date",
+  "official_page": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+  "figures": [
+   {
+    "value": "12 months from the accounting date",
+    "what": "Online partnership return deadline where the partnership's accounting date falls between 1 February and 5 April and one of the partners is a limited company",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "9 months from the accounting date",
+    "what": "Paper partnership return deadline in the same case",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Not earlier than the first anniversary of the end of the relevant period",
+    "what": "Statutory floor for the online filing date HMRC may specify for a partnership that includes one or more companies - TMA 1970 s12AA(5B)",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/12AA",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Not earlier than 9 months from the end of the relevant period",
+    "what": "Statutory floor for the paper filing date in the same case - TMA 1970 s12AA(5A)",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/12AA",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "3 months beginning with the date of the notice",
+    "what": "Where HMRC gives the notice more than 9 months after the end of the relevant period, the date specified must be after that 3-month period - TMA 1970 s12AA(5C)",
+    "source": "https://www.legislation.gov.uk/ukpga/1970/9/section/12AA",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide (England, Scotland, Wales and Northern Ireland)",
+   "who": "Partnerships that include one or more companies among the partners - the partnership return (SA800) deadline is set by reference to the partnership's accounting period, not by the 31 October / 31 January calendar",
+   "excluded": "Partnerships whose partners are all individuals - those run on the ordinary TMA 1970 s12AA(4A)-(4B) dates, 31 October 2026 for paper and 31 January 2027 online, with the same two late-notice exceptions as personal returns. The special date applies to the PARTNERSHIP return only: each individual partner's own SA100, including their share of the partnership profit, is still due by 31 January 2027, and each partner is charged a penalty in their own right if the partnership return is late. It does not change any partner's payment date. gov.uk frames the 12-month/9-month rule for accounting dates between 1 February and 5 April, which is where it actually produces a different answer from 31 January.",
+   "from_when": "TMA 1970 s12AA(5)-(5E) in current form since Finance Act 2007; applies to the 2025-26 cycle",
+   "automatic": true,
+   "how_to_claim": "Nothing to claim - the filing date is the one specified in HMRC's notice to file the partnership return, subject to the statutory minimums above. Check the notice rather than assuming 31 January."
+  },
+  "notes": "Mixed partnerships with a corporate member are common in property and construction structures, and the firm-wide assumption that 'everything is due 31 January' is wrong for them. Same rule in all four nations. The trap in the other direction: a late partnership return triggers a penalty for every partner individually, so a missed partnership deadline multiplies rather than sits in one place.",
+  "used": []
+ },
+ {
+  "id": "failure-to-notify-penalty-measured-by-tax-unpaid-on-31-january",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham",
+   "en",
+   "ola"
+  ],
+  "title": "Registered for Self Assessment late? The failure-to-notify penalty is measured by what is still unpaid on 31 January - pay in full and it can be nil",
+  "official_page": "https://www.gov.uk/self-assessment-tax-returns/penalties",
+  "figures": [
+   {
+    "value": "Tax unpaid on 31 January following the tax year",
+    "what": "The 'potential lost revenue' a failure-to-notify penalty is calculated on, for income tax and capital gains tax - FA 2008 Sch 41 para 7(2); for 2025-26 that date is 31 January 2027",
+    "source": "https://www.legislation.gov.uk/ukpga/2008/9/schedule/41",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "30% of potential lost revenue",
+    "what": "Standard category 1 (domestic) penalty for a non-deliberate failure to notify - FA 2008 Sch 41 para 6(2)(c)",
+    "source": "https://www.legislation.gov.uk/ukpga/2008/9/schedule/41",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "70% deliberate, 100% deliberate and concealed",
+    "what": "Standard category 1 penalties - FA 2008 Sch 41 para 6(2)(a)-(b)",
+    "source": "https://www.legislation.gov.uk/ukpga/2008/9/schedule/41",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "0% (case A) / 10% (case B)",
+    "what": "Minimum the 30% penalty can be reduced to for an unprompted disclosure; case A applies where HMRC becomes aware less than 12 months after the tax first became unpaid - FA 2008 Sch 41 para 13(3) Table",
+    "source": "https://www.legislation.gov.uk/ukpga/2008/9/schedule/41",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "10% (case A) / 20% (case B)",
+    "what": "Minimum the 30% penalty can be reduced to for a prompted disclosure - FA 2008 Sch 41 para 13(3) Table",
+    "source": "https://www.legislation.gov.uk/ukpga/2008/9/schedule/41",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Up to 150% (category 2) and 200% (category 3)",
+    "what": "Higher standard penalties where the failure involves an offshore matter or offshore transfer - FA 2008 Sch 41 para 6(3)-(4)",
+    "source": "https://www.legislation.gov.uk/ukpga/2008/9/schedule/41",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Within 30 days of the penalty notice",
+    "what": "Deadline to pay a failure-to-notify penalty once assessed - FA 2008 Sch 41 para 16(2)",
+    "source": "https://www.legislation.gov.uk/ukpga/2008/9/schedule/41",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "Within 12 months after HMRC receives the tax return",
+    "what": "When HMRC says the failure-to-notify penalty will be issued",
+    "source": "https://www.gov.uk/self-assessment-tax-returns/penalties",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "UK-wide (England, Scotland, Wales and Northern Ireland)",
+   "who": "Anyone who became chargeable to income tax or capital gains tax for 2025-26 and did not tell HMRC by 5 October 2026 - new sole traders, new landlords, people newly caught by the High Income Child Benefit Charge, people with a taxable capital gain. This is a separate penalty from the £100 late filing penalty and can be charged on top of it.",
+   "excluded": "People who notified HMRC by 5 October 2026 - no failure, no penalty. People who register late but pay their 2025-26 tax in full by 31 January 2027: the potential lost revenue under Sch 41 para 7(2) is the tax unpaid on that date, so if nothing is unpaid the penalty is nil, which is also how HMRC states it on gov.uk. Non-deliberate failures where there is a reasonable excuse attract no liability at all (Sch 41 para 20(1)) - but an insufficiency of funds is not a reasonable excuse unless caused by events outside your control, and relying on someone else is not a reasonable excuse unless you took reasonable care (para 20(2)). Companies are measured on a different date: corporation tax potential lost revenue is the tax unpaid 12 months after the end of the accounting period (para 7(3)). The reduction to 0% is not available for a prompted disclosure, and not for deliberate failures at all.",
+   "from_when": "FA 2008 Sch 41 in force since 1 April 2010; penalty percentages in their current form from 6 April 2011, offshore categories as amended from 2017",
+   "automatic": false,
+   "how_to_claim": "The penalty is charged by HMRC, not claimed. What you control is the reduction: disclose unprompted, help HMRC quantify the tax, and give access to records (Sch 41 para 12(2)). Reasonable excuse and special reduction are argued in the appeal."
+  },
+  "notes": "The point almost everyone misses in January: this penalty is driven by tax still unpaid at 31 January, not by the lateness of the registration itself. Someone who registered in December 2026 but clears the whole 2025-26 bill by 31 January 2027 has no potential lost revenue to be penalised on, even though they missed 5 October. They can still get the separate late filing penalty if the return itself is late. Same rules across all four nations. Different penalty rules apply to anyone already inside Making Tax Digital for Income Tax.",
+  "used": []
+ },
+ {
+  "id": "fuel-direct-third-party-deductions-energy-arrears",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham"
+  ],
+  "title": "Fuel Direct — paying energy arrears straight from your benefit at a capped rate",
+  "official_page": "https://www.gov.uk/bills-benefits",
+  "figures": [
+   {
+    "value": "5%",
+    "what": "of the Universal Credit payment, the rate deducted per debt under third party deductions",
+    "source": "https://www.gov.uk/bills-benefits",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "£4.80 a week",
+    "what": "the deduction per debt on benefits other than Universal Credit",
+    "source": "https://www.gov.uk/bills-benefits",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "10% to 15%",
+    "what": "the rate deducted from Universal Credit for rent or service charge arrears",
+    "source": "https://www.gov.uk/bills-benefits",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "3",
+    "what": "the maximum number of debts that can be deducted at once",
+    "source": "https://www.gov.uk/bills-benefits",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "15%",
+    "what": "the share of benefit above which a water bill deduction needs your own approval",
+    "source": "https://www.gov.uk/bills-benefits",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "7 days",
+    "what": "the window to object to a Universal Credit rent deduction after you are notified; payments stop until a decision is made",
+    "source": "https://www.gov.uk/bills-benefits",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "England",
+   "who": "People receiving Universal Credit, income-related Employment and Support Allowance, or Pension Credit who are in arrears on gas, electricity, water, rent, Council Tax or court fines. The supplier can also set up deductions covering ongoing gas, electricity or water usage alongside the arrears.",
+   "excluded": "Anyone not on Universal Credit, income-related ESA or Pension Credit — contribution-based ESA, New Style JSA, Carer's Allowance and wages are not covered. It cannot be set up for a fourth debt while three deductions are already running. The benefit office will only agree to it once the organisation has already tried other ways to collect the money, so it is not available on request as a first step. For Fuel Direct you must consent, so it cannot be imposed on you for energy. You cannot pay more than the fixed rate unless the creditor agrees. A water deduction above 15% of benefit cannot be taken without your approval.",
+   "from_when": "Standing scheme, live now.",
+   "automatic": false,
+   "how_to_claim": "The creditor (your energy supplier, water company, landlord or council) applies to DWP; you are told the amount by letter or in your Universal Credit journal. For Fuel Direct you can give consent by phone. Suppliers are usually willing to arrange it for a customer in arrears who asks, so raise it with the supplier rather than waiting."
+  },
+  "notes": "Tagged bham because the gov.uk page does not state its territorial extent and this could not be established at primary source in time; the benefits it rests on are DWP benefits, and Northern Ireland administers its own equivalents through the Department for Communities, so do not present the rates as Northern Ireland figures. Strictly this is debt management, not money you are owed, but it is live winter protection: it keeps the supply on and caps repayment at a fixed rate instead of leaving the supplier to set one. The 5% figure is per debt on Universal Credit, not a total cap across debts — with three debts running the total is higher. Rent and service charges use the higher 10% to 15% band, not 5%.",
+  "used": []
+ },
+ {
+  "id": "nhs-health-cost-refunds-hc5-fp57-three-months",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham"
+  ],
+  "title": "NHS costs you already paid — you have three months to claim the money back",
+  "official_page": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+  "figures": [
+   {
+    "value": "3 months",
+    "what": "the deadline for a refund claim to be received — on HC5 forms (dental, sight tests, glasses and lenses, wigs and fabric supports) and on FP57 for a prescription charge",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "£9.90",
+    "what": "the NHS prescription charge per item in England (in force from 1 May 2024)",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "£27.90 / £76.60 / £332.10",
+    "what": "NHS dental charge Bands 1, 2 and 3 in England from 1 April 2026 — the amounts an HC5(D) refund can recover",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "£16,000",
+    "what": "capital above which the NHS Low Income Scheme gives no help (£23,250 for someone living permanently in a care home)",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "England",
+   "who": "Anyone in England who paid an NHS prescription, dental, sight test, glasses or lenses, wig or fabric support charge, or NHS travel costs, at a time when they were in fact entitled to free or reduced-cost treatment — for example because they were on a qualifying benefit, held a valid exemption or maternity exemption certificate, or qualified under the NHS Low Income Scheme (HC2 for full help, HC3 for partial help). The money is recovered on the HC5 series of forms, or on form FP57 for a prescription charge.",
+   "excluded": "A claim received more than three months after you paid is out of time and gets nothing back, however clear the entitlement was. An FP57 cannot be issued later — it must be asked for from the pharmacy at the moment you pay, so someone who walks out without one has no route to a prescription refund. Pension Credit Savings Credit paid on its own does not entitle you to free NHS prescriptions, so paying while on it is not refundable. Capital over £16,000 (£23,250 if living permanently in a care home) rules out help through the Low Income Scheme entirely. An HC2 or HC3 certificate does not in itself entitle you to NHS treatment — it only covers the charges. Scotland, Wales and Northern Ireland are not covered by this booklet or these England figures.",
+   "from_when": "Dental bands as above apply from 1 April 2026; the prescription charge has applied since 1 May 2024. The booklet is version 30, dated November 2026, and itself warns readers after 1 April 2026 to check whether the capital limits have changed.",
+   "automatic": false,
+   "how_to_claim": "For a prescription, ask the pharmacy for form FP57 at the time you pay — it cannot be issued afterwards. For dental, sight tests, glasses, wigs and fabric supports, use the relevant HC5 form; for travel costs use HC5(T). Keep the receipt. Send the claim so that it is received within three months of payment."
+  },
+  "notes": "Prescription charges differ by nation and this is the single biggest confusion: the £9.90 charge and the HC11 booklet are England only. The booklet gives no Scottish, Welsh or Northern Irish prescription charge and points readers instead to the Scottish Government, the Welsh form suppliers and the Northern Ireland Social Security Office. Tagged bham rather than en or ola because the figures and the booklet are England-only and the equivalent amounts in the other nations cannot be stated in the same row. The NHS Low Income Scheme and the England prescription and dental charges are already banked as their own subjects — what is different here is the refund route and the hard three-month cut-off, which is where the unclaimed money sits. The FP57 timing rule is the most common reason a refund is lost.",
+  "used": []
+ },
+ {
+  "id": "nhs-sight-tests-and-optical-vouchers-england",
+  "verified": "2026-12-22",
+  "recheck_after": "2027-04-06",
+  "brands": [
+   "bham"
+  ],
+  "title": "Free NHS sight tests and the optical voucher towards glasses — England",
+  "official_page": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+  "figures": [
+   {
+    "value": "£42.40 / £64.26 / £94.14 / £212.40",
+    "what": "single vision optical voucher values A, B, C and D in England (from 1 May 2024)",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "£73.10 / £92.72 / £120.48 / £233.56",
+    "what": "bifocal optical voucher values E, F, G and H in England (from 1 May 2024)",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "£217.58 / £61.77",
+    "what": "hospital eye department voucher values I and J",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "2 years",
+    "what": "how long a GOS3 optical voucher form stays valid — but it can only be used if you are still entitled when you order",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   },
+   {
+    "value": "40",
+    "what": "the age from which a parent, brother, sister, son or daughter of a diagnosed glaucoma patient qualifies for a free sight test",
+    "source": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20(V30)%2011.2026.pdf",
+    "read": "2026-12-22"
+   }
+  ],
+  "scope": {
+   "nation": "England",
+   "who": "A free NHS sight test in England goes to: anyone under 16; 16 to 18 year olds in full-time education; anyone aged 60 or over; diagnosed glaucoma patients; anyone an ophthalmologist has advised is at risk of glaucoma; people aged 40 or over who are the parent, brother, sister, son or daughter of a diagnosed glaucoma patient; diagnosed diabetics; people registered severely sight-impaired or partially sighted; people needing complex lenses; patients tested through a hospital eye department; and people on Pension Credit Guarantee Credit, qualifying Universal Credit, or holding an HC2 certificate. An optical voucher towards glasses or contact lenses is worth between £42.40 and £233.56 depending on the prescription.",
+   "excluded": "Anyone outside the listed groups pays for a private sight test — there is no general free test in England on age or income alone. Pension Credit Savings Credit paid on its own does not entitle you to help. An HC3 certificate gives partial help only, not a free test or a full voucher — only HC2 gives full help. A voucher cannot be used once entitlement has ended, even though the GOS3 form is valid for two years, so someone whose circumstances change between test and order loses it. People aged 16 or over must check the separate conditions with their optician before assuming a replacement or repair voucher is available. The booklet and all these amounts are England only — Scotland, Wales and Northern Ireland are not covered by them.",
+   "from_when": "Voucher values in force from 1 May 2024 and still current in the November 2026 (version 30) booklet.",
+   "automatic": false,
+   "how_to_claim": "Tell the optician which group you fall into before the test and sign the GOS form — the optician claims the NHS fee, so you pay nothing for the test. For glasses, the voucher is applied at the point you order; you pay only the difference if you choose frames or lenses costing more than the voucher value. If you paid and were entitled, claim it back on the relevant HC5 form within three months."
+  },
+  "notes": "Eyecare is the quietest of the NHS health costs because people assume the over-60s free test is the only route — in fact the glaucoma family-history rule from age 40 and the diabetes rule catch a large number of working-age people who have never asked. The voucher is a contribution, not a full payment: it covers the prescription band, and anything beyond that is paid by the patient, which is why people wrongly believe they were not entitled. Nation matters: these values and entitlement rules are England only and the HC11 booklet gives nothing for the other nations, pointing instead to the Scottish Government, the Welsh form suppliers and the Northern Ireland Social Security Office. Do not state Scottish arrangements from this source — the booklet is silent on them. Tagged bham because the figures are England-only and cannot be stated cleanly for the whole UK in one row.",
   "used": []
  }
 ]
