@@ -26963,7 +26963,9 @@
    "how_to_claim": "claim online or on form CH2. A family affected by the High Income Child Benefit Charge should still make the claim and opt out of receiving the payments, which keeps the National Insurance credits and the child's National Insurance number, and payments can be restarted at any time"
   },
   "notes": "The point that costs families real money: making the claim at a nil rate still protects the State Pension record, so a higher-earning household should claim and opt out rather than not claim. The 3-month backdating limit means every month of delay is gone for good - it is not like a tax claim with a 4-year window. The claim should normally be in the name of the parent with the weaker National Insurance record, because that is who gets the credit. UK-wide, including Northern Ireland. Not the same as Child Tax Credit or the two-child limit in Universal Credit.",
-  "used": []
+  "used": [
+   "2026-12-23"
+  ]
  },
  {
   "id": "let-property-campaign-disclosure-90-days",
@@ -28257,7 +28259,9 @@
    "how_to_claim": "File on time, tick box 20 in 'Finishing your tax return' on page TR8, and use 'Any other information' to say which figures are provisional, why, and the date by which you expect the final figure. Notify HMRC of the final figure without delay and amend the return."
   },
   "notes": "This is the one that beats a late return: a return with a reasonable provisional figure satisfies the filing requirement and is not treated as unsatisfactory (SAM121190, SALF206), so it avoids the late-filing penalty - filing late does not. But provisional is not a short-cut return: the number and type of boxes completed must be the same as if the final figures were being given, and a restriction on the number of boxes applies only where it is genuinely impossible to provide them (SAM121190). Where an agent files a significant proportion of returns with provisional or estimated figures, HMRC staff are told to inform the Compliance Manager (SAM121190) - worth knowing before using this at volume. MANUALS-ONLY POINT: the client-facing gov.uk page on completing a Self Assessment return says nothing about provisional figures; the rule lives in SAM121190 (updated 7 December 2026), EM5175 (9 December 2026) and SALF206 (13 October 2026). Scotland and Wales: no difference - this is return mechanics under s8 TMA 1970, not rates.",
-  "used": []
+  "used": [
+   "2026-12-23"
+  ]
  },
  {
   "id": "mtd-income-tax-third-quarterly-update-7-february-2027",
@@ -28718,7 +28722,9 @@
    "how_to_claim": "It must be claimed by the creditor. Issue a new invoice for the interest and the fixed recovery sum on top of the debt - gov.uk: 'Send a new invoice if you decide to add interest to the money you're owed'. A supplier can also claim the reasonable costs of each attempt to recover the debt, on top of the fixed sum."
   },
   "notes": "The headline rate moves whenever Bank Rate moves, so any post must either name the 5 November 2026 Bank Rate of 4.00% or state the figure as '8% above base' rather than a fixed 12%. The Bank of England Bank Rate history table is the primary source for any 'X% above base' figure. EASILY CONFUSED with two other things, both different rates and different regimes: HMRC's own late payment interest on unpaid tax, and the Self Assessment late payment penalty percentages. No practical nation differences, though the Act uses separate Scottish wording for hiring of goods at section 2(3)(b) and section 2(5)(c) was repealed for Scotland by S.S.I. 2002/335. NOT INDEPENDENTLY VERIFIED: whether the fixed sums have been uprated since 2013 from the Regulations themselves; gov.uk states them as current and that is the primary source relied on. Statutory reference checked at https://www.legislation.gov.uk/ukpga/1998/20/section/2 on 2026-12-19.",
-  "used": []
+  "used": [
+   "2026-12-23"
+  ]
  },
  {
   "id": "gift-aid-small-donations-scheme-gasds",
